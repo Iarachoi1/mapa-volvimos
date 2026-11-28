@@ -1,7 +1,13 @@
 {
- "actualizado": "28/11 18:33",
+ "actualizado": "28/11 19:31",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "#CopaLibertadores",
+   "url": "https://x.com/search?q=%23CopaLibertadores",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Rojo",
    "url": "https://x.com/search?q=Rojo",
@@ -9,8 +15,8 @@
    "temas": []
   },
   {
-   "tema": "#CopaLibertadores",
-   "url": "https://x.com/search?q=%23CopaLibertadores",
+   "tema": "RamÃ³n Sosa",
+   "url": "https://x.com/search?q=Ram%C3%83%C2%B3n%20Sosa",
    "relevante": false,
    "temas": []
   },
@@ -21,20 +27,14 @@
    "temas": []
   },
   {
+   "tema": "Carrillo",
+   "url": "https://x.com/search?q=Carrillo",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Malvinas",
    "url": "https://x.com/search?q=Malvinas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "GonzÃ¡lez Pirez",
-   "url": "https://x.com/search?q=Gonz%C3%83%C2%A1lez%20Pirez",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Valenzuela",
-   "url": "https://x.com/search?q=Valenzuela",
    "relevante": false,
    "temas": []
   },
@@ -45,8 +45,44 @@
    "temas": []
   },
   {
-   "tema": "Muslera",
-   "url": "https://x.com/search?q=Muslera",
+   "tema": "Boselli",
+   "url": "https://x.com/search?q=Boselli",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pirez",
+   "url": "https://x.com/search?q=Pirez",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gol de Palmeiras",
+   "url": "https://x.com/search?q=Gol%20de%20Palmeiras",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Felipe Melo",
+   "url": "https://x.com/search?q=Felipe%20Melo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Carlos Miguel",
+   "url": "https://x.com/search?q=Carlos%20Miguel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Conmebol",
+   "url": "https://x.com/search?q=Conmebol",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Valenzuela",
+   "url": "https://x.com/search?q=Valenzuela",
    "relevante": false,
    "temas": []
   },
@@ -57,20 +93,26 @@
    "temas": []
   },
   {
-   "tema": "Centenario",
-   "url": "https://x.com/search?q=Centenario",
+   "tema": "Muslera",
+   "url": "https://x.com/search?q=Muslera",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Tribunal del Mar",
-   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
+   "tema": "Alario",
+   "url": "https://x.com/search?q=Alario",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Carrillo",
-   "url": "https://x.com/search?q=Carrillo",
+   "tema": "Alejandro DomÃ­nguez",
+   "url": "https://x.com/search?q=Alejandro%20Dom%C3%83%C2%ADnguez",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Abel Ferreira",
+   "url": "https://x.com/search?q=Abel%20Ferreira",
    "relevante": false,
    "temas": []
   },
@@ -79,138 +121,96 @@
    "url": "https://x.com/search?q=Giay",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "Palmeiras y Estudiantes",
-   "url": "https://x.com/search?q=Palmeiras%20y%20Estudiantes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Jerry",
-   "url": "https://x.com/search?q=Jerry",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#EstudiantesLP",
-   "url": "https://x.com/search?q=%23EstudiantesLP",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pincha",
-   "url": "https://x.com/search?q=Pincha",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Evangelista",
-   "url": "https://x.com/search?q=Evangelista",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chapecoense",
-   "url": "https://x.com/search?q=Chapecoense",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Reino Unido",
-   "url": "https://x.com/search?q=Reino%20Unido",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "milton delgado",
-   "busquedas": "200+",
-   "nota": "Preocupación para Arruabarrena: qué se sabe de las lesiones de Milton Delgado y Williams Alarcón tras la victoria de Boca",
-   "nota_url": "https://www.a24.com/deportes/preocupacion-arruabarrena-que-se-sabe-las-lesiones-milton-delgado-y-williams-alarcon-la-victoria-boca-n1620280",
-   "medio": "A24.com",
+   "tema": "vélez - independiente",
+   "busquedas": "5000+",
+   "nota": "Hora, TV y formaciones: Vélez e Independiente definen al primer semifinalista del Clausura",
+   "nota_url": "https://www.lanueva.com/puntaalta/nota/2026-11-28-5-0-27-hora-tv-y-formaciones-velez-e-independiente-definen-al-primer-semifinalista-del-clausura",
+   "medio": "La Nueva Provincia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "barcelona sc - aucas",
-   "busquedas": "200+",
-   "nota": "Cada punto cuenta en casa | Barcelona SC vs. Aucas",
-   "nota_url": "https://www.barcelonasc.com.ec/2026/11/27/boletos-barcelona-sc-aucas-noviembre-2026/",
-   "medio": "Barcelona Sporting Club",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima san rafael",
+   "tema": "wizards - magic",
    "busquedas": "100+",
-   "nota": "Calor y posibles tormentas en el Sur mendocino: cómo estará el tiempo este jueves",
-   "nota_url": "https://www.minutoya.com.ar/2026/11/26/calor-y-posibles-tormentas-en-el-sur-mendocino-como-estara-el-tiempo-este-jueves",
-   "medio": "MinutoYA",
+   "nota": "Orlando Magic at Washington Wizards (Nov. 28, 2026): 3 Things to Watch, Odds and Prediction",
+   "nota_url": "https://orlandomagicdaily.com/orlando-magic-at-washington-wizards-nov-28-2026-3-things-watch-odds-prediction-01m8fvka0q8t",
+   "medio": "Orlando Magic Daily",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "xuxa",
-   "busquedas": "200+",
-   "nota": "Fazenda em SP que foi visitada por d. Pedro I pode virar resort com novo programa de concessões",
-   "nota_url": "https://www.estadao.com.br/em-alta/sao-paulo/fazenda-em-sp-que-foi-visitada-por-d-pedro-i-pode-virar-resort-com-novo-programa-de-concessoes/",
-   "medio": "Estadão",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lille",
+   "tema": "radar",
    "busquedas": "100+",
-   "nota": "All Nusa's goals and assists",
-   "nota_url": "https://www.bundesliga.com/en/bundesliga/videos/watch/all-nusa-s-goals-and-assists-v3Vs80Kl",
-   "medio": "Bundesliga | official website",
+   "nota": "Un eco de radar sugiere la existencia de un túnel oculto bajo un pozo lunar",
+   "nota_url": "https://lagacetaonline.com.ar/sociedad/un-eco-de-radar-sugiere-la-existencia-de-un-tunel-oculto-bajo-un-pozo-lunar/",
+   "medio": "laGacetaOnline",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "joaquín correa",
+   "tema": "recopa sudamericana",
+   "busquedas": "2000+",
+   "nota": "Si Estudiantes es campeón de la Libertadores, jugará la Recopa Sudamericana contra Boca y ya tiene fechas tentativas",
+   "nota_url": "https://www.infocielo.com/deportes/si-estudiantes-es-campeon-de-la-libertadores-jugara-la-recopa-sudamericana-contra-boca-y-ya-tiene-fechas-tentativas",
+   "medio": "Infocielo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "finales de libertadores",
    "busquedas": "100+",
+   "nota": "Historial de todos los clubes argentinos campeones de la Copa Libertadores",
+   "nota_url": "https://lu17.com/contenido/159563/historial-de-todos-los-clubes-argentinos-campeones-de-la-copa-libertadores",
+   "medio": "LA17",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de psg contra fc lorient",
+   "busquedas": "1000+",
+   "nota": "Licensable picture: Paris Saint-Germain V FC Lorient - Ligue 1",
+   "nota_url": "https://www.reutersconnect.com/item/paris-saint-germain-v-fc-lorient-ligue-1/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBCOFJDMVU",
+   "medio": "Reuters Connect",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de inter milan contra genoa",
+   "busquedas": "1000+",
+   "nota": "Inter, Chivu: \"We're all waiting for Jones, Stankovic remains an option. Lapses don't do us any good\"",
+   "nota_url": "https://www.goal.com/en/news/inter-chivu-we-re-all-waiting-for-jones-stankovic-remains-an-option-lapses-don-t-do-us-any-good/blta89c493517e914cf",
+   "medio": "Goal.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "la liga",
+   "busquedas": "1000+",
+   "nota": "La Liga 2026: Follow Real Madrid vs Deportivo Alaves live on Foot Africa!",
+   "nota_url": "https://foot-africa.com/en/news/la-liga-2026-follow-real-madrid-vs-deportivo-alaves-live-on-foot-africa-1434539/",
+   "medio": "Foot-Africa.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de macará contra liga de quito",
+   "busquedas": "500+",
+   "nota": "Liga de Quito venció a Macará, ¿qué pasa ahora con la Libertadores?",
+   "nota_url": "https://www.elcomercio.com/deportes/futbol/liga-quito-macara-clasificacion-copa-libertadores/",
+   "medio": "El Comercio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "joaquin correa",
+   "busquedas": "500+",
    "nota": "Correa se puso los botines y encendió la ilusión",
    "nota_url": "https://diariohoy.net/el-clasico/correa-se-puso-los-botines-y-encendio-la-ilusion-290610",
    "medio": "Diario Hoy En la noticia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "carlos miguel",
-   "busquedas": "200+",
-   "nota": "'Sempre tivemos esperança': tias de Carlos Miguel relembram superações de goleiro do Palmeiras em carta emocionante",
-   "nota_url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17554456/tias-carlos-miguel-relembram-superacoes-goleiro-palmeiras-carta-emocionante",
-   "medio": "ESPN Brasil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "sosa palmeiras",
-   "busquedas": "1000+",
-   "nota": "Globo comete gafe e exibe chamada para programa dizendo que Palmeiras perdeu final da Libertadores",
-   "nota_url": "https://www.terra.com.br/esportes/globo-comete-gafe-e-exibe-chamada-para-programa-dizendo-que-palmeiras-perdeu-final-da-libertadores,c04bf5089db44330c7cbbf257fd0e7a1i9kwqaqr.html",
-   "medio": "Terra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tomas palacios",
-   "busquedas": "200+",
-   "nota": "Pese al interés de River, el Pincha quiere retener a Tomás Palacios",
-   "nota_url": "https://diariohoy.net/el-clasico/pese-al-interes-de-river-el-pincha-quiere-retener-a-tomas-palacios-290640",
-   "medio": "Diario Hoy En la noticia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "joaquín piquerez",
-   "busquedas": "500+",
-   "nota": "La salida de Palmeiras al campo de juego para realizar la entrada en calor antes de la final de la Libertadores",
-   "nota_url": "https://www.clarin.com/videos/salida-palmeiras-campo-juego-realizar-entrada-calor-final-libertadores_3_cS8vMjChRM.html",
-   "medio": "Clarin.com",
    "relevante": false,
    "temas": []
   }
