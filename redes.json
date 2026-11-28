@@ -1,52 +1,10 @@
 {
- "actualizado": "28/11 14:33",
+ "actualizado": "28/11 15:32",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Malvinas",
    "url": "https://x.com/search?q=Malvinas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bonelli",
-   "url": "https://x.com/search?q=Bonelli",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#GMMTVStarlympics2026",
-   "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Tribunal del Mar",
-   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Reino Unido",
-   "url": "https://x.com/search?q=Reino%20Unido",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Sea Lion",
-   "url": "https://x.com/search?q=Sea%20Lion",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pochettino",
-   "url": "https://x.com/search?q=Pochettino",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Cocos",
-   "url": "https://x.com/search?q=Cocos",
    "relevante": false,
    "temas": []
   },
@@ -57,8 +15,14 @@
    "temas": []
   },
   {
-   "tema": "Javier Lozano",
-   "url": "https://x.com/search?q=Javier%20Lozano",
+   "tema": "Pochettino",
+   "url": "https://x.com/search?q=Pochettino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Tribunal del Mar",
+   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
    "relevante": false,
    "temas": []
   },
@@ -69,38 +33,8 @@
    "temas": []
   },
   {
-   "tema": "#sabadodeplp",
-   "url": "https://x.com/search?q=%23sabadodeplp",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Maguire",
-   "url": "https://x.com/search?q=Maguire",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "AfganistÃ¡n",
-   "url": "https://x.com/search?q=Afganist%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#TheGrimLoverEP1",
-   "url": "https://x.com/search?q=%23TheGrimLoverEP1",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chile",
-   "url": "https://x.com/search?q=Chile",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lisandro",
-   "url": "https://x.com/search?q=Lisandro",
+   "tema": "Reino Unido",
+   "url": "https://x.com/search?q=Reino%20Unido",
    "relevante": false,
    "temas": []
   },
@@ -111,106 +45,172 @@
    "temas": []
   },
   {
-   "tema": "THE GRIM LOVER CHAPTER 1",
-   "url": "https://x.com/search?q=THE%20GRIM%20LOVER%20CHAPTER%201",
+   "tema": "Dalot",
+   "url": "https://x.com/search?q=Dalot",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#QatarGP",
-   "url": "https://x.com/search?q=%23QatarGP",
+   "tema": "Sea Lion",
+   "url": "https://x.com/search?q=Sea%20Lion",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Maguire",
+   "url": "https://x.com/search?q=Maguire",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Old Trafford",
+   "url": "https://x.com/search?q=Old%20Trafford",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "El United",
+   "url": "https://x.com/search?q=El%20United",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Lisandro",
+   "url": "https://x.com/search?q=Lisandro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Javier Lozano",
+   "url": "https://x.com/search?q=Javier%20Lozano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#GMMTVStarlympics2026",
+   "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Championship",
+   "url": "https://x.com/search?q=Championship",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#sabadodeplp",
+   "url": "https://x.com/search?q=%23sabadodeplp",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Inglaterra",
+   "url": "https://x.com/search?q=Inglaterra",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Bonelli",
+   "url": "https://x.com/search?q=Bonelli",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Laura Di Marco",
+   "url": "https://x.com/search?q=Laura%20Di%20Marco",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "angers - lens",
+   "tema": "stuttgart - frankfurt",
    "busquedas": "100+",
-   "nota": "Angers - Lens : sur quelle chaîne et à quelle heure suivre le match des Sang et Or",
-   "nota_url": "https://www.lavoixdunord.fr/1759003/article/2026-11-28/angers-lens-sur-quelle-chaine-et-quelle-heure-suivre-le-match-des-sang-et-or",
-   "medio": "La Voix du Nord",
+   "nota": "VfB empfängt Frankfurt - Topspiel in Freiburg",
+   "nota_url": "https://www.zvw.de/vfb-stuttgart/vfb-empf%C3%A4ngt-frankfurt-topspiel-in-freiburg_arid-1106902",
+   "medio": "Zeitungsverlag Waiblingen",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "premier league",
-   "busquedas": "2000+",
-   "nota": "Manchester United 0-4 Brentford, Leeds 3-0 Coventry, and more: football clockwatch – live",
-   "nota_url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
-   "medio": "The Guardian",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "edlp",
+   "tema": "lazio vs",
    "busquedas": "100+",
-   "nota": "CONMEBOL projects a $70 million economic impact from the final in Montevideo",
-   "nota_url": "https://sportinsider.com.br/en/notas/conmebol-projects-a-70-million-economic-impact-from-the-final-in-montevideo/",
-   "medio": "Sport Insider",
+   "nota": "Torino vs. Lazio juegan hoy: todo lo que tenés que saber del partido",
+   "nota_url": "https://www.directvsports.com/futbol/torino-vs.-lazio-juegan-hoy-todo-lo-que-tenes-que-saber-del-partido--20261125-0016.html",
+   "medio": "DSports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "elche c. f. - atlético madrid",
-   "busquedas": "5000+",
-   "nota": "Neto vuelve a la titularidad ante un Atlético al que regresan Barrios, Giuliano y Hjulmand",
-   "nota_url": "https://www.infobae.com/espana/agencias/2026/11/28/neto-vuelve-a-la-titularidad-ante-un-atletico-al-que-regresan-barrios-giuliano-y-hjulmand/",
-   "medio": "Infobae",
+   "tema": "alerta amarilla",
+   "busquedas": "100+",
+   "nota": "Alerta amarilla por tormentas este sábado: cuáles son las provincias afectadas",
+   "nota_url": "https://www.ellitoral.com/nacionales/smn-alertaamarilla-tormentas-granizo-precipitaciones-pronostico-jujuy-lapampa-buenosaires-mendoza-salta-tucuman_0_NLLfxNLIYR.html",
+   "medio": "El Litoral",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ipswich - aston villa",
-   "busquedas": "1000+",
-   "nota": "Why Alysson holds the key to prolonging Unai Emery streak in Ipswich vs Aston Villa",
-   "nota_url": "https://sports.yahoo.com/articles/why-alysson-holds-key-prolonging-121641626.html",
-   "medio": "Yahoo Sports",
+   "tema": "psv",
+   "busquedas": "200+",
+   "nota": "Kostic helpt PSV na moeizame start aan voorsprong • Excelsior boekt tweede zege op rij",
+   "nota_url": "https://nos.nl/liveblog/2641380-kostic-helpt-psv-na-moeizame-start-aan-voorsprong-excelsior-boekt-tweede-zege-op-rij",
+   "medio": "NOS",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "posiciones de hamburgo s.v. contra bayern",
-   "busquedas": "1000+",
-   "nota": "Kimmich sees red as Bayern Munich held, Paderborn thump Schalke",
-   "nota_url": "https://www.reuters.com/sports/soccer/kimmich-sees-red-bayern-munich-held-paderborn-thump-schalke-2026-11-28/",
-   "medio": "Reuters",
+   "tema": "charlotte fc - chicago fire",
+   "busquedas": "100+",
+   "nota": "Charlotte FC can clinch historic playoff series win Saturday",
+   "nota_url": "https://www.thecharlotteledger.com/p/charlotte-fc-chicago-fire-mls-playoffs-game-2",
+   "medio": "https://www.thecharlotteledger.com/",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "torino - lazio",
+   "tema": "clima tandil",
+   "busquedas": "200+",
+   "nota": "Doble alerta meteorológico, tormentas para esta tarde y altas temperaturas para los próximos tres días",
+   "nota_url": "https://www.lavozdetandil.com.ar/nota-doble-alerta-meteorologico--tormentas-para-esta-tarde-y-altas-temperaturas-para-los-proximos-tres-dias-126875",
+   "medio": "La Voz de Tandil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "atletico madrid",
    "busquedas": "500+",
-   "nota": "Mostrano a Gennaro Gattuso in diretta le immagini del passato con Ignazio Abate: \"Mi fanno impressione\"",
-   "nota_url": "https://www.fanpage.it/sport/calcio/mostrano-a-gennaro-gattuso-in-diretta-le-immagini-del-passato-con-ignazio-abate-mi-fanno-impressione/",
-   "medio": "Fanpage",
+   "nota": "Simeone rotates: Marc Pubill returns to Atlético's XI vs Elche",
+   "nota_url": "https://www.tufutbolero.com/en/news/simeone-rotates-marc-pubill-returns-to-atletico-s-xi-vs-dda6d9",
+   "medio": "Tu Futbolero",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "liga inglesa",
-   "busquedas": "100+",
-   "nota": "Pochettino rompió el silencio tras su complicado arranque en Manchester United",
-   "nota_url": "https://www.tycsports.com/premier-league/pochettino-manchester-united-rompio-el-silencio-id772992.html",
-   "medio": "TyC Sports",
+   "tema": "adolfo cambiaso",
+   "busquedas": "200+",
+   "nota": "133° Abierto Argentino de Polo: se vienen las jornadas definitivas, y con una Zona B al rojo vivo",
+   "nota_url": "https://prensapolo.com/2026/11/27/133-abierto-argentino-de-polo-definicion-zonas/",
+   "medio": "Prensa Polo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "inglaterra - nueva zelanda",
+   "tema": "premier",
    "busquedas": "1000+",
-   "nota": "\"Estamos decepcionados\": Dave Rennie, head coach de los All Blacks, sobre la derrota con Inglaterra",
-   "nota_url": "https://www.espn.com.pa/rugby/nota/_/id/17564964/rugby-all-blacks-nations-championship-dave-rennie-final-inglaterra",
-   "medio": "ESPN Panamá",
+   "nota": "Ipswich Town vs. Aston Villa, por la Premier League 2026: día, hora y cómo seguir online",
+   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/ipswich-town-vs-aston-villa-por-la-premier-league-2026-dia-hora-y-como-seguir-online-nid27112026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "noche de los templos",
-   "busquedas": "100+",
-   "nota": "Zonas privadas y joyas históricas: los imperdibles de la Noche de los Templos, que se realizará el sábado en la ciudad",
-   "nota_url": "https://www.lanacion.com.ar/sociedad/zonas-privadas-joyas-historicas-y-coros-los-imperdibles-de-la-noche-de-los-templos-que-se-realizara-nid27112026/",
-   "medio": "La Nación",
+   "tema": "angers - lens",
+   "busquedas": "200+",
+   "nota": "VIDEO - Angers-Lens : le CSC totalement improbable des Lensois, la crise continue",
+   "nota_url": "https://www.onzemondial.com/ligue-1/video-angers-lens-le-csc-totalement-improbable-des-lensois-la-crise-continue-1011971",
+   "medio": "Onze Mondial",
    "relevante": false,
    "temas": []
   }
