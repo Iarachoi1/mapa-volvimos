@@ -1,5 +1,5 @@
 {
- "actualizado": "28/11 16:42",
+ "actualizado": "28/11 17:36",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,8 +9,14 @@
    "temas": []
   },
   {
-   "tema": "Quirno",
-   "url": "https://x.com/search?q=Quirno",
+   "tema": "#CopaLibertadores",
+   "url": "https://x.com/search?q=%23CopaLibertadores",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Muslera",
+   "url": "https://x.com/search?q=Muslera",
    "relevante": false,
    "temas": []
   },
@@ -21,32 +27,26 @@
    "temas": []
   },
   {
-   "tema": "Pochettino",
-   "url": "https://x.com/search?q=Pochettino",
+   "tema": "Quirno",
+   "url": "https://x.com/search?q=Quirno",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Manchester United",
-   "url": "https://x.com/search?q=Manchester%20United",
+   "tema": "Centenario",
+   "url": "https://x.com/search?q=Centenario",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#QatarGP",
-   "url": "https://x.com/search?q=%23QatarGP",
+   "tema": "Jerry",
+   "url": "https://x.com/search?q=Jerry",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Reino Unido",
-   "url": "https://x.com/search?q=Reino%20Unido",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "George Russell",
-   "url": "https://x.com/search?q=George%20Russell",
+   "tema": "Marcos Rojo",
+   "url": "https://x.com/search?q=Marcos%20Rojo",
    "relevante": false,
    "temas": []
   },
@@ -57,20 +57,20 @@
    "temas": []
   },
   {
-   "tema": "Chile",
-   "url": "https://x.com/search?q=Chile",
+   "tema": "Manchester United",
+   "url": "https://x.com/search?q=Manchester%20United",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Brentford",
-   "url": "https://x.com/search?q=Brentford",
+   "tema": "Pochettino",
+   "url": "https://x.com/search?q=Pochettino",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#telemetrico",
-   "url": "https://x.com/search?q=%23telemetrico",
+   "tema": "Reino Unido",
+   "url": "https://x.com/search?q=Reino%20Unido",
    "relevante": false,
    "temas": []
   },
@@ -81,136 +81,136 @@
    "temas": []
   },
   {
-   "tema": "Javier Lozano",
-   "url": "https://x.com/search?q=Javier%20Lozano",
+   "tema": "#QatarGP",
+   "url": "https://x.com/search?q=%23QatarGP",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Sea Lion",
-   "url": "https://x.com/search?q=Sea%20Lion",
+   "tema": "Lopez",
+   "url": "https://x.com/search?q=Lopez",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Old Trafford",
-   "url": "https://x.com/search?q=Old%20Trafford",
+   "tema": "Pincha",
+   "url": "https://x.com/search?q=Pincha",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Di Marco",
-   "url": "https://x.com/search?q=Di%20Marco",
+   "tema": "Chapecoense",
+   "url": "https://x.com/search?q=Chapecoense",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Dalot",
-   "url": "https://x.com/search?q=Dalot",
+   "tema": "#EstudiantesLP",
+   "url": "https://x.com/search?q=%23EstudiantesLP",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "El United",
-   "url": "https://x.com/search?q=El%20United",
+   "tema": "Brentford",
+   "url": "https://x.com/search?q=Brentford",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Maguire",
-   "url": "https://x.com/search?q=Maguire",
+   "tema": "George Russell",
+   "url": "https://x.com/search?q=George%20Russell",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "julián alvarez",
+   "tema": "alexis castro",
    "busquedas": "200+",
-   "nota": "Atlético de Madrid venció 3-2 a Elche, por la Liga de España",
-   "nota_url": "https://www.lanacion.com.ar/deportes/canchallena/atletico-de-madrid-vencio-3-2-a-elche-por-la-liga-de-espana-nid28112026/",
-   "medio": "La Nación",
+   "nota": "Alexis Castro repasa su camino hasta la final de la Libertadores con Estudiantes",
+   "nota_url": "https://elintransigente.com/2026/11/27/alexis-castro-repasa-camino-final-libertadores-estudiantes/",
+   "medio": "El Intransigente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "real madrid - alavés",
-   "busquedas": "5000+",
-   "nota": "Real Madrid vs Alavés, en vivo, por La Liga de España: minuto a minuto y qué canal pasa el partido por TV",
-   "nota_url": "https://tn.com.ar/deportes/futbol/2026/11/28/real-madrid-vs-alaves-en-vivo-por-la-fecha-14-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima santa rosa",
-   "busquedas": "100+",
-   "nota": "Clima en Santa Rosa hoy: cuál es el pronóstico del tiempo para el 28 de noviembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/la-pampa/clima-en-santa-rosa-hoy-cual-es-el-pronostico-del-tiempo-para-el-28-de-noviembre-de-2026-nid27112026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "inter - genoa",
-   "busquedas": "1000+",
-   "nota": "Inter Genoa in tv e streaming: dove vedere la partita",
-   "nota_url": "https://sport.sky.it/calcio/serie-a/2026/11/28/inter-genoa-dove-vedere-tv-streaming",
-   "medio": "Sky Sport",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "psg - lorient",
-   "busquedas": "1000+",
-   "nota": "DIRECT. Paris SG - FC Lorient : suivez le match de la 12e journée de Ligue 1 en live",
-   "nota_url": "https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-paris-sg-fc-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-0dc58fdd-1d79-497e-ab71-fb76256701db",
-   "medio": "Ouest-France",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "macará - ldu quito",
+   "tema": "gustavo gomez",
    "busquedas": "200+",
-   "nota": "Macará vs LDU Quito: pronóstico, cuotas y alineaciones probables | LigaPro",
-   "nota_url": "https://www.mundodeportivo.com/us/apuestas-latam/ec/pronosticos/macara-vs-ldu-quito-pronostico-cuotas-y-alineaciones-probables-ligapro-28-11-26/",
-   "medio": "Mundo Deportivo",
+   "nota": "Gustavo Gómez: \"Palmeiras merece estar en esta final\"",
+   "nota_url": "https://www.infobae.com/america/agencias/2026/11/27/gustavo-gomez-palmeiras-merece-estar-en-esta-final/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "meteored",
-   "busquedas": "2000+",
-   "nota": "El Niño rompió todos los récords en el Pacífico y dejó una calma inédita en los huracanes del Atlántico",
-   "nota_url": "https://www.perfil.com/ciencia-y-tecnologia/temporada-de-huracanes-2026-record-historico-en-el-pacifico-y-calma-en-el-atlantico-a50-bgd-akCpO6e30w0k",
-   "medio": "Perfil",
+   "tema": "clima montevideo",
+   "busquedas": "200+",
+   "nota": "Viernes de calor: las temperaturas llegarán a los 30 °C y habrá neblinas en algunas zonas",
+   "nota_url": "https://www.telenoche.com.uy/sociedad/viernes-calor-las-temperaturas-llegaran-los-30-c-y-habra-neblinas-algunas-zonas-n5407819",
+   "medio": "Telenoche",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "final de libertadores",
+   "tema": "le mans football club - losc",
    "busquedas": "100+",
-   "nota": "Estudiantes pode dar à Argentina domínio inédito do continente",
-   "nota_url": "https://jornaldebrasilia.com.br/torcida/estudiantes-pode-dar-a-argentina-dominio-inedito-do-continente/",
-   "medio": "Jornal de Brasília",
+   "nota": "Ligue 1 : compos probables pour Le Mans – Lille, à 20h45, avec Ethan Mbappé en pointe, Ueda en soutien et un promu qui sort d'un exploit à Marseille",
+   "nota_url": "https://www.sport.fr/football/ligue-1-compos-probables-pour-le-mans-lille-a-20h45-avec-ethan-mbappe-en-pointe-ueda-en-soutien-et-un-promu-qui-sort-dun-exploit-a-marseille-1505704.shtm",
+   "medio": "Sport.fr",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "crear stickers whatsapp",
-   "busquedas": "100+",
-   "nota": "Quiénes pueden usar los nuevos stickers con audio de WhatsApp",
-   "nota_url": "https://www.eltrecetv.com.ar/videos/arriba-argentinos/2026/11/26/quienes-pueden-usar-los-nuevos-stickers-con-audio-de-whatsapp/",
-   "medio": "eltrecetv",
+   "tema": "disney",
+   "busquedas": "1000+",
+   "nota": "‘Hexed’ Review: A Disney Movie in Need of Magic",
+   "nota_url": "https://www.wsj.com/arts-culture/film/hexed-review-a-disney-movie-in-need-of-magic-9a3f6a15",
+   "medio": "WSJ",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fabián mazzei",
+   "tema": "abel ferreira",
    "busquedas": "500+",
-   "nota": "Operaron de urgencia a Fabian Mazzei en el Hospital Italiano",
-   "nota_url": "https://holasalta.com/post/operaron-de-urgencia-a-fabian-mazzei-el-actor-arrastraba-dolores-tras-un-accidente-domestico/",
-   "medio": "HolaSalta Noticias",
+   "nota": "La salida de Palmeiras al campo de juego para realizar la entrada en calor antes de la final de la Libertadores",
+   "nota_url": "https://www.clarin.com/videos/salida-palmeiras-campo-juego-realizar-entrada-calor-final-libertadores_3_cS8vMjChRM.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "gustavo gómez",
+   "busquedas": "200+",
+   "nota": "Después de Aníbal Moreno, River aceleró por un titular de Palmeiras",
+   "nota_url": "https://elintransigente.com/2026/11/26/gustavo-gomez-despues-anibal-moreno-river-acelero-titular-palmeiras/",
+   "medio": "El Intransigente",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "psg vs",
+   "busquedas": "200+",
+   "nota": "Luis Enrique Highlights PSG Set Piece Improvement",
+   "nota_url": "https://www.limapagi.id/en/luis-enrique-psg-set-piece-improvement",
+   "medio": "Limapagi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "chapecoense",
+   "busquedas": "500+",
+   "nota": "Torino homenageia Chapecoense nos 10 anos de acidente aéreo com 71 mortos",
+   "nota_url": "https://ansabrasil.com.br/brasil/noticias/esporte/2026/11/28/torino-homenageia-chapecoense-nos-10-anos-de-acidente-aereo-com-71-mortos_b6b03e38-2366-4c5e-9699-2b18062f5a74.html",
+   "medio": "ANSA Brasil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "carlos miguel dos santos pereira",
+   "busquedas": "200+",
+   "nota": "Flaco López x Carrillo: números na Libertadores 2026",
+   "nota_url": "https://www.365scores.com/pt-br/news/magazine/flaco-lopez-carrillo-numeros-libertadores-2026/",
+   "medio": "365Scores",
    "relevante": false,
    "temas": []
   }
