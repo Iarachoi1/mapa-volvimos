@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 11:40",
+ "actualizado": "29/11 12:33",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -27,20 +27,20 @@
    "temas": []
   },
   {
-   "tema": "Marcos Rojo",
-   "url": "https://x.com/search?q=Marcos%20Rojo",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Instituto",
    "url": "https://x.com/search?q=Instituto",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#BuenDomingo",
-   "url": "https://x.com/search?q=%23BuenDomingo",
+   "tema": "Marcos Rojo",
+   "url": "https://x.com/search?q=Marcos%20Rojo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Independiente",
+   "url": "https://x.com/search?q=Independiente",
    "relevante": false,
    "temas": []
   },
@@ -57,20 +57,8 @@
    "temas": []
   },
   {
-   "tema": "Tribunal del Mar",
-   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#EsteFinde",
-   "url": "https://x.com/search?q=%23EsteFinde",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "EspÃ­ndola",
-   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
+   "tema": "tribunal del mar",
+   "url": "https://x.com/search?q=tribunal%20del%20mar",
    "relevante": false,
    "temas": []
   },
@@ -81,14 +69,20 @@
    "temas": []
   },
   {
-   "tema": "Isak",
-   "url": "https://x.com/search?q=Isak",
+   "tema": "Damon",
+   "url": "https://x.com/search?q=Damon",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Frimpong",
-   "url": "https://x.com/search?q=Frimpong",
+   "tema": "EspÃ­ndola",
+   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Los Pumas",
+   "url": "https://x.com/search?q=Los%20Pumas",
    "relevante": false,
    "temas": []
   },
@@ -99,37 +93,115 @@
    "temas": []
   },
   {
+   "tema": "Otamendi",
+   "url": "https://x.com/search?q=Otamendi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "EspaÃ±a",
+   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenDomingo",
+   "url": "https://x.com/search?q=%23BuenDomingo",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Abel Ferreira",
    "url": "https://x.com/search?q=Abel%20Ferreira",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Damon",
-   "url": "https://x.com/search?q=Damon",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "RamÃ³n Sosa",
-   "url": "https://x.com/search?q=Ram%C3%83%C2%B3n%20Sosa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#FelizDomingo",
-   "url": "https://x.com/search?q=%23FelizDomingo",
+   "tema": "#FoolInLoveEP16",
+   "url": "https://x.com/search?q=%23FoolInLoveEP16",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
+   "tema": "carrera f1",
+   "busquedas": "1000+",
+   "nota": "McLaren pide \"directrices claras\" mientras Pirelli mantiene el límite de vueltas por stint en Qatar",
+   "nota_url": "https://lat.motorsport.com/f1/news/mclaren-pide-directrices-claras-mientras-pirelli-mantiene-limite-de-vueltas-en-qatar/10878980/",
+   "medio": "Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "hull city",
+   "busquedas": "100+",
+   "nota": "Crystal Palace Hull City maçı hangi kanalda, saat kaçta, Crystal Palace Hull City CANLI izleme linki var mı?",
+   "nota_url": "https://www.haberler.com/haber/crystal-palace-hull-city-maci-hangi-kanalda-saat-20473817-haberi/",
+   "medio": "Haberler",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "el pais",
+   "busquedas": "100+",
+   "nota": "¿Estamos ante una Tormenta Perfecta de los Sistemas Informáticos?",
+   "nota_url": "https://www.itsitio.com/seguridad/estamos-ante-una-tormenta-perfecta-de-los-sistemas-informaticos/",
+   "medio": "ITSitio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "carlos bilardo",
+   "busquedas": "100+",
+   "nota": "La foto de Carlos Bilardo viendo la final de Estudiantes que emocionó a todos los hinchas",
+   "nota_url": "https://www.0221.com.ar/estudiantes/la-foto-carlos-bilardo-viendo-la-final-estudiantes-que-emociono-todos-los-hinchas-n138229",
+   "medio": "0221",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "selección de futbol sub-17 de méxico",
+   "busquedas": "100+",
+   "nota": "Mundial Sub-17 de Qatar: se definieron los cruces de 16vos de final y Argentina tendrá revancha ante México",
+   "nota_url": "https://www.clarin.com/deportes/mundial-sub-17-qatar-definieron-cruces-16vos-final-argentina-revancha-mexico_0_CtRhdiFnXU.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "brighton",
+   "busquedas": "200+",
+   "nota": "Alphadjo Cisse working with AC Milan over new contract",
+   "nota_url": "https://thehardtackle.com/transfer-news/2026/11/28/alphadjo-cisse-working-with-ac-milan-over-new-contract/",
+   "medio": "TheHardTackle.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "felicidad",
+   "busquedas": "100+",
+   "nota": "Arthur Brooks, experto en felicidad de Harvard, habla del síndrome del impostor: “Vas a sentirte como un perdedor cuando todos los demás te ven como un ganador”",
+   "nota_url": "https://www.lanacion.com.ar/sociedad/arthur-brooks-experto-en-felicidad-de-harvard-habla-del-sindrome-del-impostor-vas-a-sentirte-como-un-nid29112026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "copa davis 2026",
+   "busquedas": "100+",
+   "nota": "Un historial en contra y una revancha pendiente: Carlos Alcaraz lidera a España ante una Italia sin Sinner en la final de la Copa Davis",
+   "nota_url": "https://www.infobae.com/espana/deportes/2026/11/29/un-historial-en-contra-y-una-revancha-pendiente-carlos-alcaraz-lidera-a-espana-ante-una-italia-sin-sinner-en-la-final-de-la-copa-davis/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "deportivo - barcelona",
-   "busquedas": "20000+",
-   "nota": "Deportivo - Barcelona en directo | Última hora de LALIGA EA Sports en vivo hoy",
-   "nota_url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-barcelona/2026/11/29/01_0101_20261129_180_178-directo.html",
-   "medio": "MARCA",
+   "busquedas": "10000+",
+   "nota": "Deportivo vs Barcelona, EN VIVO: dónde y a qué hora ver en México el partido de la Jornada 14 de LaLiga 2026",
+   "nota_url": "https://www.infobae.com/mexico/deportes/2026/11/28/deportivo-vs-barcelona-en-vivo-donde-y-a-que-hora-ver-en-mexico-el-partido-de-la-jornada-14-de-laliga-2026/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
@@ -139,78 +211,6 @@
    "nota": "Al menos ocho militares mueren y uno resulta herido al estrellarse un helicóptero de las Fuerzas Aéreas",
    "nota_url": "https://www.infobae.com/america/agencias/2026/11/28/al-menos-ocho-militares-mueren-y-uno-resulta-herido-al-estrellarse-un-helicoptero-de-las-fuerzas-aereas/",
    "medio": "Infobae",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "scotland vs argentina",
-   "busquedas": "500+",
-   "nota": "France vs South Africa LIVE! Nations Championship Grand Final updates, latest scores, team news, commentary from Allianz Stadium Twickenham",
-   "nota_url": "https://www.skysports.com/rugby-union/live-blog/13617585/france-vs-south-africa-live-nations-championship-grand-final-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham",
-   "medio": "Sky Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "liga inglesa",
-   "busquedas": "1000+",
-   "nota": "Arsenal vs Manchester City Pronóstico y Apuestas Premier League | 29/11/26",
-   "nota_url": "https://www.goal.com/es-ar/apuestas/pronosticos/arsenal-vs-manchester-city-pronostico-apuestas-29-11-26/A%3Abltafa1ab3b59212b05",
-   "medio": "Goal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "crystal palace - hull city",
-   "busquedas": "200+",
-   "nota": "Crystal Palace Team News for Hull",
-   "nota_url": "https://dave.sport/news/crystal-palace-vs-hull-line-ups-29-november-2026/",
-   "medio": "Dave.Sport",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "napoli",
-   "busquedas": "100+",
-   "nota": "Sassuolo-Napoli, le formazioni. Un solo cambio, gioca Anguissa",
-   "nota_url": "https://www.radiomarte.it/sassuolo-napoli-le-formazioni-un-solo-cambio-gioca-anguissa/",
-   "medio": "Radio Marte",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "anses cuando cobro",
-   "busquedas": "100+",
-   "nota": "ANSeS cuándo cobro: el calendario de pagos completo de diciembre de 2026",
-   "nota_url": "https://www.clarin.com/informacion-general/anses-cobro-calendario-pagos-completo-diciembre-2026_0_o3bx0ukoJU.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fulham - bournemouth",
-   "busquedas": "200+",
-   "nota": "Fulham vs Bournemouth predictions: Chris Sutton on Premier League game",
-   "nota_url": "https://www.bbc.co.uk/sport/football/articles/c67027qyz1kwo",
-   "medio": "BBC",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "motogp",
-   "busquedas": "200+",
-   "nota": "Can Pedro Acosta become MotoGP's next global superstar?",
-   "nota_url": "https://grandepremio.com/en/motogp/pedro-acosta-next-motogp-global-superstar-after-marc-marquez/",
-   "medio": "Grande Prêmio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "feyenoord - ajax",
-   "busquedas": "200+",
-   "nota": "LIVE eredivisie | Feyenoord jaagt na gelijkmaker Luciano Valente op voorsprong in spannende Klassieker tegen Ajax",
-   "nota_url": "https://www.bndestem.nl/hoeksche-waard/live-eredivisie-feyenoord-jaagt-na-gelijkmaker-luciano-valente-op-voorsprong-in-spannende-klassieker-tegen-ajax~a73bb496/",
-   "medio": "BN DeStem",
    "relevante": false,
    "temas": []
   }
