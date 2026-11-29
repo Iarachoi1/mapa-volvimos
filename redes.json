@@ -1,7 +1,19 @@
 {
- "actualizado": "29/11 13:35",
+ "actualizado": "29/11 14:33",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Alpine",
+   "url": "https://x.com/search?q=Alpine",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Franco",
+   "url": "https://x.com/search?q=Franco",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "River",
    "url": "https://x.com/search?q=River",
@@ -27,6 +39,18 @@
    "temas": []
   },
   {
+   "tema": "Ferrari",
+   "url": "https://x.com/search?q=Ferrari",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gasly",
+   "url": "https://x.com/search?q=Gasly",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Instituto",
    "url": "https://x.com/search?q=Instituto",
    "relevante": false,
@@ -45,14 +69,26 @@
    "temas": []
   },
   {
-   "tema": "Copa Libertadores",
-   "url": "https://x.com/search?q=Copa%20Libertadores",
+   "tema": "Russell",
+   "url": "https://x.com/search?q=Russell",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "Damon",
    "url": "https://x.com/search?q=Damon",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Leclerc",
+   "url": "https://x.com/search?q=Leclerc",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Copa Libertadores",
+   "url": "https://x.com/search?q=Copa%20Libertadores",
    "relevante": false,
    "temas": []
   },
@@ -81,137 +117,101 @@
    "temas": []
   },
   {
-   "tema": "Los Pumas",
-   "url": "https://x.com/search?q=Los%20Pumas",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Otamendi",
    "url": "https://x.com/search?q=Otamendi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bonelli",
-   "url": "https://x.com/search?q=Bonelli",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "EspaÃ±a",
-   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Maddison",
-   "url": "https://x.com/search?q=Maddison",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Abel Ferreira",
-   "url": "https://x.com/search?q=Abel%20Ferreira",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#telemetrico",
-   "url": "https://x.com/search?q=%23telemetrico",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "sudáfrica - francia",
-   "busquedas": "500+",
-   "nota": "Cómo comprar entradas para el Rugby Nations Championship 2026: calendario del fin de semana de finales, Inglaterra contra Nueva Zelanda, Sudáfrica contra Francia, precios en Twickenham y más",
-   "nota_url": "https://www.goal.com/es-ar/entradas-viajes/competici%C3%B3n/como-comprar-entradas-para-el-rugby-nations-championship-2026-calendario-del-fin-de-semana-de-finales-inglaterra-contra-nueva-zelanda-sudafrica-contra-francia-precios-en-twickenham-y-mas/A~bltd7fcb55dcb34ccc6",
-   "medio": "Goal.com",
+   "tema": "kimi antonelli",
+   "busquedas": "200+",
+   "nota": "Formula 1 Becomes Theme of LEGO League 2027-28 Season",
+   "nota_url": "https://wisevoter.com/world/2026/11/27/formula-1-lego-league-stem-education-2027",
+   "medio": "Wisevoter",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "roma - monza",
-   "busquedas": "500+",
-   "nota": "Roma, Gasperini insegue la vetta: col Monza rilancia Dybala dal 1'",
-   "nota_url": "https://www.gazzetta.it/Calcio/Serie-A/Roma/29-11-2026/roma-la-probabile-formazione-contro-il-monza-gasperini-rilancia-dybala-nel-tridente.shtml",
-   "medio": "La Gazzetta dello Sport",
+   "tema": "lamine yamal",
+   "busquedas": "200+",
+   "nota": "Dani Olmo marcó un gol y medio en Deportivo La Coruña – Barcelona",
+   "nota_url": "https://www.vermouth-deportivo.com.ar/dani-olmo-marco-un-gol-y-medio-en-deportivo-la-coruna-barcelona/",
+   "medio": "Vermouth Deportivo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "f1 en vivo",
-   "busquedas": "2000+",
-   "nota": "McLaren pide \"directrices claras\" mientras Pirelli mantiene el límite de vueltas por stint en Qatar",
-   "nota_url": "https://lat.motorsport.com/f1/news/mclaren-pide-directrices-claras-mientras-pirelli-mantiene-limite-de-vueltas-en-qatar/10878980/",
-   "medio": "Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "arsenal - manchester city",
-   "busquedas": "5000+",
-   "nota": "Every word of Mikel Arteta's pre-Man City press conference",
-   "nota_url": "https://www.arsenal.com/news/every-word-of-artetas-pre-city-press-conference-aLDWA2M6QpnC",
-   "medio": "Arsenal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "karina milei",
+   "tema": "rio ferdinand",
    "busquedas": "100+",
-   "nota": "\"Nunca podrán persuadirnos\" | La Arena - Noticias de La Pampa y el país",
-   "nota_url": "https://www.laarena.com.ar/la-pampa/nunca-podran-persuadirnos-20261129060",
-   "medio": "La Arena",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "pierre emerick aubameyang",
-   "busquedas": "200+",
-   "nota": "Aubameyang Escapes Injury in Ferrari Crash in Spain",
-   "nota_url": "https://cwibc.co.id/en/aubameyang-ferrari-crash-spain",
-   "medio": "cwibc.co.id",
+   "nota": "Tielemans: We need to be together",
+   "nota_url": "https://www.manutd.com/en/news/tielemans-we-need-to-be-together-after-brentford-defeat-nov-2026",
+   "medio": "Manchester United",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "barca",
+   "tema": "central vs barracas",
+   "busquedas": "200+",
+   "nota": "Central da pelea, no quiere sacarse los guantes y sueña con el título",
+   "nota_url": "https://www.lacapital.com.ar/ovacion/central-da-pelea-no-quiere-sacarse-los-guantes-y-suena-el-titulo-n10294680.html",
+   "medio": "La Capital",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "roma fc",
    "busquedas": "500+",
-   "nota": "Diportista morto durante la regata a Genova",
-   "nota_url": "https://www.lidentita.it/morto-regata-genova-veleggiata/",
-   "medio": "L'Identità",
+   "nota": "Roma-Monza: Roma second, Monza with five absences or doubts",
+   "nota_url": "https://www.tufutbolero.com/en/news/roma-monza-roma-second-monza-with-five-absences-or-doubts-feb444",
+   "medio": "Tu Futbolero",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "rugby nations championship",
+   "tema": "fenerbahçe",
+   "busquedas": "200+",
+   "nota": "Fenerbahçe'de stoper krizi! - Fenerbahçe - Spor Haberleri",
+   "nota_url": "https://www.milliyet.com.tr/skorer/fenerbahcede-stoper-krizi-mac-oncesi-kritik-karar-7710529",
+   "medio": "Milliyet",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "antonelli",
+   "busquedas": "200+",
+   "nota": "Mercedes, Russell conferma la bontà degli aggiornamenti della Malesia. Antonelli arrabbiato per una scelta del team",
+   "nota_url": "https://autoracer.it/qualifiche-gp-qatar-russell-antonelli/",
+   "medio": "AutoRacer.it",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "city vs",
+   "busquedas": "200+",
+   "nota": "Arsenal's answer to Cherki has to replace Tzolis vs Man City",
+   "nota_url": "https://www.footballfancast.com/arsenal-answer-to-cherki-eze-has-to-replace-tzolis/",
+   "medio": "Football FanCast",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "hamilton",
    "busquedas": "100+",
-   "nota": "South Africa explain 'amazing' hybrid player's move amid injury to Bok legend",
-   "nota_url": "https://www.rugbypass.com/news/south-africa-explain-amazing-hybrid-players-move-amid-injury-to-bok-legend/",
-   "medio": "Rugbypass.com",
+   "nota": "Hamilton volvió a elogiar a la Argentina: \"Quiero pasar tiempo de verdad\"",
+   "nota_url": "https://www.tycsports.com/automovilismo/hamilton-volvio-a-elogiar-a-la-argentina-quiero-pasar-tiempo-de-verdad-id773129.html",
+   "medio": "TyC Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "hull city",
-   "busquedas": "200+",
-   "nota": "Crystal Palace-Hull City Premier Lig maçı 29 Kasım'da beIN SPORTS 5'te",
-   "nota_url": "https://www.haber.tr/crystal-palace-hull-city-premier-lig-maci-29-kasimda-bein-sports-5te",
-   "medio": "Haber TR",
+   "tema": "celta de vigo - villarreal",
+   "busquedas": "500+",
+   "nota": "«Estamos mejor que el año pasado en muchas cosas, salvo en número de goles»",
+   "nota_url": "https://www.lavozdegalicia.es/noticia/gradario/2026/11/29/mejor-ano-pasado-salvo-numero-goles/0003_202611V29P47991.htm",
+   "medio": "La Voz de Galicia",
    "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "elecciones españa 2026",
-   "busquedas": "200+",
-   "nota": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
-   "nota_url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
-   "medio": "EL PAÍS",
-   "relevante": true,
    "temas": []
   }
  ],
