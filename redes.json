@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 12:33",
+ "actualizado": "29/11 13:35",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -33,8 +33,8 @@
    "temas": []
   },
   {
-   "tema": "Marcos Rojo",
-   "url": "https://x.com/search?q=Marcos%20Rojo",
+   "tema": "Rojo",
+   "url": "https://x.com/search?q=Rojo",
    "relevante": false,
    "temas": []
   },
@@ -51,14 +51,8 @@
    "temas": []
   },
   {
-   "tema": "Correa",
-   "url": "https://x.com/search?q=Correa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tribunal del mar",
-   "url": "https://x.com/search?q=tribunal%20del%20mar",
+   "tema": "Damon",
+   "url": "https://x.com/search?q=Damon",
    "relevante": false,
    "temas": []
   },
@@ -69,8 +63,14 @@
    "temas": []
   },
   {
-   "tema": "Damon",
-   "url": "https://x.com/search?q=Damon",
+   "tema": "Tribunal del Mar",
+   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Correa",
+   "url": "https://x.com/search?q=Correa",
    "relevante": false,
    "temas": []
   },
@@ -87,14 +87,14 @@
    "temas": []
   },
   {
-   "tema": "Bonelli",
-   "url": "https://x.com/search?q=Bonelli",
+   "tema": "Otamendi",
+   "url": "https://x.com/search?q=Otamendi",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
+   "tema": "Bonelli",
+   "url": "https://x.com/search?q=Bonelli",
    "relevante": false,
    "temas": []
   },
@@ -105,8 +105,8 @@
    "temas": []
   },
   {
-   "tema": "#BuenDomingo",
-   "url": "https://x.com/search?q=%23BuenDomingo",
+   "tema": "Maddison",
+   "url": "https://x.com/search?q=Maddison",
    "relevante": false,
    "temas": []
   },
@@ -117,16 +117,34 @@
    "temas": []
   },
   {
-   "tema": "#FoolInLoveEP16",
-   "url": "https://x.com/search?q=%23FoolInLoveEP16",
+   "tema": "#telemetrico",
+   "url": "https://x.com/search?q=%23telemetrico",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "carrera f1",
-   "busquedas": "1000+",
+   "tema": "sudáfrica - francia",
+   "busquedas": "500+",
+   "nota": "Cómo comprar entradas para el Rugby Nations Championship 2026: calendario del fin de semana de finales, Inglaterra contra Nueva Zelanda, Sudáfrica contra Francia, precios en Twickenham y más",
+   "nota_url": "https://www.goal.com/es-ar/entradas-viajes/competici%C3%B3n/como-comprar-entradas-para-el-rugby-nations-championship-2026-calendario-del-fin-de-semana-de-finales-inglaterra-contra-nueva-zelanda-sudafrica-contra-francia-precios-en-twickenham-y-mas/A~bltd7fcb55dcb34ccc6",
+   "medio": "Goal.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "roma - monza",
+   "busquedas": "500+",
+   "nota": "Roma, Gasperini insegue la vetta: col Monza rilancia Dybala dal 1'",
+   "nota_url": "https://www.gazzetta.it/Calcio/Serie-A/Roma/29-11-2026/roma-la-probabile-formazione-contro-il-monza-gasperini-rilancia-dybala-nel-tridente.shtml",
+   "medio": "La Gazzetta dello Sport",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "f1 en vivo",
+   "busquedas": "2000+",
    "nota": "McLaren pide \"directrices claras\" mientras Pirelli mantiene el límite de vueltas por stint en Qatar",
    "nota_url": "https://lat.motorsport.com/f1/news/mclaren-pide-directrices-claras-mientras-pirelli-mantiene-limite-de-vueltas-en-qatar/10878980/",
    "medio": "Motorsport.com Latinoamérica | F1, MotoGP, Nascar, Rally",
@@ -134,84 +152,66 @@
    "temas": []
   },
   {
+   "tema": "arsenal - manchester city",
+   "busquedas": "5000+",
+   "nota": "Every word of Mikel Arteta's pre-Man City press conference",
+   "nota_url": "https://www.arsenal.com/news/every-word-of-artetas-pre-city-press-conference-aLDWA2M6QpnC",
+   "medio": "Arsenal.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "karina milei",
+   "busquedas": "100+",
+   "nota": "\"Nunca podrán persuadirnos\" | La Arena - Noticias de La Pampa y el país",
+   "nota_url": "https://www.laarena.com.ar/la-pampa/nunca-podran-persuadirnos-20261129060",
+   "medio": "La Arena",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "pierre emerick aubameyang",
+   "busquedas": "200+",
+   "nota": "Aubameyang Escapes Injury in Ferrari Crash in Spain",
+   "nota_url": "https://cwibc.co.id/en/aubameyang-ferrari-crash-spain",
+   "medio": "cwibc.co.id",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "barca",
+   "busquedas": "500+",
+   "nota": "Diportista morto durante la regata a Genova",
+   "nota_url": "https://www.lidentita.it/morto-regata-genova-veleggiata/",
+   "medio": "L'Identità",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rugby nations championship",
+   "busquedas": "100+",
+   "nota": "South Africa explain 'amazing' hybrid player's move amid injury to Bok legend",
+   "nota_url": "https://www.rugbypass.com/news/south-africa-explain-amazing-hybrid-players-move-amid-injury-to-bok-legend/",
+   "medio": "Rugbypass.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "hull city",
-   "busquedas": "100+",
-   "nota": "Crystal Palace Hull City maçı hangi kanalda, saat kaçta, Crystal Palace Hull City CANLI izleme linki var mı?",
-   "nota_url": "https://www.haberler.com/haber/crystal-palace-hull-city-maci-hangi-kanalda-saat-20473817-haberi/",
-   "medio": "Haberler",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "el pais",
-   "busquedas": "100+",
-   "nota": "¿Estamos ante una Tormenta Perfecta de los Sistemas Informáticos?",
-   "nota_url": "https://www.itsitio.com/seguridad/estamos-ante-una-tormenta-perfecta-de-los-sistemas-informaticos/",
-   "medio": "ITSitio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "carlos bilardo",
-   "busquedas": "100+",
-   "nota": "La foto de Carlos Bilardo viendo la final de Estudiantes que emocionó a todos los hinchas",
-   "nota_url": "https://www.0221.com.ar/estudiantes/la-foto-carlos-bilardo-viendo-la-final-estudiantes-que-emociono-todos-los-hinchas-n138229",
-   "medio": "0221",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "selección de futbol sub-17 de méxico",
-   "busquedas": "100+",
-   "nota": "Mundial Sub-17 de Qatar: se definieron los cruces de 16vos de final y Argentina tendrá revancha ante México",
-   "nota_url": "https://www.clarin.com/deportes/mundial-sub-17-qatar-definieron-cruces-16vos-final-argentina-revancha-mexico_0_CtRhdiFnXU.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "brighton",
    "busquedas": "200+",
-   "nota": "Alphadjo Cisse working with AC Milan over new contract",
-   "nota_url": "https://thehardtackle.com/transfer-news/2026/11/28/alphadjo-cisse-working-with-ac-milan-over-new-contract/",
-   "medio": "TheHardTackle.com",
+   "nota": "Crystal Palace-Hull City Premier Lig maçı 29 Kasım'da beIN SPORTS 5'te",
+   "nota_url": "https://www.haber.tr/crystal-palace-hull-city-premier-lig-maci-29-kasimda-bein-sports-5te",
+   "medio": "Haber TR",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "felicidad",
-   "busquedas": "100+",
-   "nota": "Arthur Brooks, experto en felicidad de Harvard, habla del síndrome del impostor: “Vas a sentirte como un perdedor cuando todos los demás te ven como un ganador”",
-   "nota_url": "https://www.lanacion.com.ar/sociedad/arthur-brooks-experto-en-felicidad-de-harvard-habla-del-sindrome-del-impostor-vas-a-sentirte-como-un-nid29112026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "copa davis 2026",
-   "busquedas": "100+",
-   "nota": "Un historial en contra y una revancha pendiente: Carlos Alcaraz lidera a España ante una Italia sin Sinner en la final de la Copa Davis",
-   "nota_url": "https://www.infobae.com/espana/deportes/2026/11/29/un-historial-en-contra-y-una-revancha-pendiente-carlos-alcaraz-lidera-a-espana-ante-una-italia-sin-sinner-en-la-final-de-la-copa-davis/",
-   "medio": "Infobae",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "deportivo - barcelona",
-   "busquedas": "10000+",
-   "nota": "Deportivo vs Barcelona, EN VIVO: dónde y a qué hora ver en México el partido de la Jornada 14 de LaLiga 2026",
-   "nota_url": "https://www.infobae.com/mexico/deportes/2026/11/28/deportivo-vs-barcelona-en-vivo-donde-y-a-que-hora-ver-en-mexico-el-partido-de-la-jornada-14-de-laliga-2026/",
-   "medio": "Infobae",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "helicóptero",
+   "tema": "elecciones españa 2026",
    "busquedas": "200+",
-   "nota": "Al menos ocho militares mueren y uno resulta herido al estrellarse un helicóptero de las Fuerzas Aéreas",
-   "nota_url": "https://www.infobae.com/america/agencias/2026/11/28/al-menos-ocho-militares-mueren-y-uno-resulta-herido-al-estrellarse-un-helicoptero-de-las-fuerzas-aereas/",
-   "medio": "Infobae",
-   "relevante": false,
+   "nota": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+   "nota_url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+   "medio": "EL PAÍS",
+   "relevante": true,
    "temas": []
   }
  ],
