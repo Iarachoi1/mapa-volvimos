@@ -1,10 +1,23 @@
 {
  "semana": "29 de noviembre de 2026",
  "fecha": "2026-11-29",
- "actualizado": "29/11 06:44",
+ "actualizado": "29/11 11:40",
  "items": {
   "NACIONAL": {
    "top3": [
+    {
+     "titulo": "Daniel Hadad contó que no será candidato a presidente y le vendió parte de Infobae a José Luis Manzano",
+     "medio": "Bardeo (columnas de Manu Jove)",
+     "fecha": "29/11/2026",
+     "url": "https://bardeo.news/politica/daniel-hadad-conto-que-no-sera-candidato-a-presidente-y-le-vendio-parte-de-infobae-a-jose-luis-manzano_a6b0c3060c34cf90c9c060ee5"
+    },
+    {
+     "titulo": "Elección en Estados Unidos: el voto micro",
+     "medio": "Cenital - Off the record (Iván Schargrodsky)",
+     "fecha": "29/11/2026",
+     "url": "https://cenital.com/eleccion-en-estados-unidos-el-voto-micro/",
+     "tag": "También en Cenital - Sistema 2 (Pablo Ibáñez)"
+    },
     {
      "titulo": "La estrategia de Karina contra Patricia y el tiro en el pie del peronismo",
      "medio": "Bardeo (columnas de Manu Jove)",
@@ -16,6 +29,13 @@
   },
   "CABA": {
    "top3": [
+    {
+     "titulo": "Milei adelantó que no felicitará a Sánchez si gana las elecciones en España",
+     "medio": "El Destape",
+     "fecha": "29/11/2026",
+     "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042",
+     "tag": "Calendario electoral"
+    },
     {
      "titulo": "El fallo adverso en el Tribunal del Mar amenaza con agravar las peleas internas del Gobierno",
      "medio": "Infobae",
@@ -29,13 +49,6 @@
      "fecha": "29/11/2026",
      "url": "https://www.infobae.com/politica/2026/11/29/obras-sociales-un-llamado-urgente-del-gobierno-para-negociar-y-el-colapso-del-sistema-si-no-aparecen-50-mil-millones-antes-de-fines-de-ano/",
      "tag": "Ciudad"
-    },
-    {
-     "titulo": "¿Adónde irán los 200 millones de dólares que el Gobierno se ahorrará por las PASO?",
-     "medio": "El Parlamentario",
-     "fecha": "29/11/2026",
-     "url": "https://www.parlamentario.com/2026/11/29/adonde-iran-los-200-millones-de-dolares-que-el-gobierno-se-ahorrara-por-las-paso/",
-     "tag": "Calendario electoral"
     },
     {
      "titulo": "Entrevista exclusiva Jonathan Morel, de Revolución Federal: “Le pedí disculpas a Rosana Caputo” Hoy 01:58 ⁞ Giselle Leclercq",
@@ -59,11 +72,32 @@
      "tag": "Política"
     },
     {
+     "titulo": "Javier Milei y sus medidas",
+     "medio": "Clarín",
+     "fecha": "29/11/2026",
+     "url": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-presenta-nuevo-libro-moral-politica-estado_0_E7rM6N21Cw.html",
+     "tag": "Política"
+    },
+    {
+     "titulo": "Milei volvió a atacar a Lula: lo llamó “corrupto” y descartó asistir a su asunción",
+     "medio": "El Destape",
+     "fecha": "29/11/2026",
+     "url": "https://www.eldestapeweb.com/politica/milei-volvio-atacar-lula-llamo-corrupto-descarto-asistir-asuncion-20261129111438",
+     "tag": "Política"
+    },
+    {
      "titulo": "Milei aplica el manual de supervivencia política: China y el pragmatismo de caja chica",
      "medio": "Infobae",
      "fecha": "29/11/2026",
      "url": "https://www.infobae.com/politica/2026/11/29/milei-aplica-el-manual-de-supervivencia-politica-china-y-el-pragmatismo-de-caja-chica/",
      "tag": "Política"
+    },
+    {
+     "titulo": "¿Adónde irán los 200 millones de dólares que el Gobierno se ahorrará por las PASO?",
+     "medio": "El Parlamentario",
+     "fecha": "29/11/2026",
+     "url": "https://www.parlamentario.com/2026/11/29/adonde-iran-los-200-millones-de-dolares-que-el-gobierno-se-ahorrara-por-las-paso/",
+     "tag": "Calendario electoral"
     }
    ],
    "imagen": [
@@ -72,12 +106,6 @@
      "medio": "Infobae",
      "fecha": "29/11/2026",
      "url": "https://www.infobae.com/politica/2026/11/29/las-encuestas-que-preocupan-al-gobierno-bullrich-se-consolida-y-villarruel-mejora-su-imagen/"
-    },
-    {
-     "titulo": "Opinión pública Encuesta: qué \"outsiders\" de la política obtienen más apoyo en la Ciudad de Buenos Aires Hoy 06:30 ⁞ Eduardo Menegazzi",
-     "medio": "Perfil",
-     "fecha": "29/11/2026",
-     "url": "https://www.perfil.com/politica/encuesta-que-outsiders-de-la-politica-obtienen-mas-apoyo-en-la-ciudad-de-buenos-aires-aql3K9K5ufFi"
     }
    ]
   },
@@ -90,10 +118,16 @@
      "url": "https://www.infobae.com/politica/2026/11/29/el-armado-de-kicillof-busca-un-acuerdo-para-su-candidatura-presidencial-y-el-kirchnerismo-exige-definiciones/"
     },
     {
-     "titulo": "Con Nicolás Kreplak como vocero, el espacio de Kicillof convocó desde Córdoba a un acuerdo federal de salud",
-     "medio": "Infobae",
+     "titulo": "Deudores alimentarios afuera de la cancha y los recitales: Diputados dio media sanción al veto en espectáculos pagos",
+     "medio": "Info Cielo",
      "fecha": "29/11/2026",
-     "url": "https://www.infobae.com/politica/2026/11/29/con-nicolas-kreplak-como-vocero-el-espacio-de-kicillof-convoco-desde-cordoba-a-un-acuerdo-federal-de-salud/"
+     "url": "https://www.infocielo.com/politica-y-economia/deudores-alimentarios-afuera-de-la-cancha-y-los-recitales-diputados-dio-media-sancion-al-veto-en-espectaculos-pagos"
+    },
+    {
+     "titulo": "Buenos Aires y el dilema electoral: Kicillof evalúa cómo convocar a las urnas en 2027 PLANIFICACIóN",
+     "medio": "La Tecla",
+     "fecha": "29/11/2026",
+     "url": "https://www.latecla.info/171497-la-oposicion-ensayo-en-la-uba-su-cordon-sanitario-contra-milei-sin-candidatos-ni-frente-a-la-vista"
     }
    ],
    "imagen": []
@@ -107,10 +141,33 @@
      "url": "https://www.elancasti.com.ar/politica-y-economia/la-ucr-cuestiono-el-voto-del-senador-fama-y-le-pidio-explicaciones-n627010"
     },
     {
-     "titulo": "Según el Instituto Argentino de Análisis Fiscal Catamarca pierde más fondos nacionales de lo que recauda por Ingresos Brutos",
+     "titulo": "Reclamos por fondos para discapacidad Ni la visita del Papa logró destrabar la deuda del Estado con el Don Orione",
      "medio": "El Ancasti",
      "fecha": "29/11/2026",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/catamarca-pierde-mas-fondos-nacionales-lo-que-recauda-ingresos-brutos-n627008"
+     "url": "https://www.elancasti.com.ar/politica-y-economia/ni-la-visita-del-papa-logro-destrabar-la-deuda-del-estado-el-don-orione-n627016"
+    }
+   ],
+   "imagen": []
+  },
+  "Chubut": {
+   "top3": [
+    {
+     "titulo": "Todo listo para la elección de vocales en Seros",
+     "medio": "Diario Jornada",
+     "fecha": "29/11/2026",
+     "url": "https://www.diariojornada.com.ar/427900/politica/todo_listo_para_la_eleccion_de_vocales_en_seros"
+    },
+    {
+     "titulo": "Revelan gastos de funcionarios de Adorni con tarjetas públicas: compras gamer, efectivo y casi $11 millones",
+     "medio": "ADN Sur",
+     "fecha": "29/11/2026",
+     "url": "https://www.adnsur.com.ar/politica/revelan-gastos-de-funcionarios-de-adorni-con-tarjetas-publicas--compras-gamer--efectivo-y-casi--11-millones_a6b0c225f0c00c3cae307463b"
+    },
+    {
+     "titulo": "Qué hará Santa Cruz con la estancia de Lázaro Báez: los tres proyectos que anunció Claudio Vidal",
+     "medio": "ADN Sur",
+     "fecha": "29/11/2026",
+     "url": "https://www.adnsur.com.ar/politica/que-hara-santa-cruz-con-la-estancia-de-lazaro-baez--los-tres-proyectos-que-anuncio-claudio-vidal_a6b0c07bc0c00c3cae304ed03"
     }
    ],
    "imagen": []
@@ -124,39 +181,99 @@
      "url": "https://www.infobae.com/politica/2026/11/29/la-libertad-avanza-suma-tension-para-definir-el-candidato-a-gobernador-en-cordoba-el-rol-de-patricia-bullrich/"
     },
     {
-     "titulo": "Con Nicolás Kreplak como vocero, el espacio de Kicillof convocó desde Córdoba a un acuerdo federal de salud",
-     "medio": "Infobae",
+     "titulo": "Elecciones presidenciales. Más de 38 millones de españoles van a las urnas con cuatro candidatos a gobernar",
+     "medio": "Cadena3",
      "fecha": "29/11/2026",
-     "url": "https://www.infobae.com/politica/2026/11/29/con-nicolas-kreplak-como-vocero-el-espacio-de-kicillof-convoco-desde-cordoba-a-un-acuerdo-federal-de-salud/"
+     "url": "https://www.cadena3.com/noticia/elecciones-en-espana-2026/mas-de-38-millones-de-espanoles-van-a-las-urnas-con-cuatro-candidatos-a-gobernar_617369"
+    },
+    {
+     "titulo": "Elecciones en España. La tajante reacción de Pedro Sánchez cuando Cadena 3 le preguntó por la futura relación con Milei",
+     "medio": "Cadena3",
+     "fecha": "29/11/2026",
+     "url": "https://www.cadena3.com/noticia/elecciones-en-espana-2026/la-tajante-reaccion-de-pedro-sanchez-cuando-cadena-3-le-pregunto-por-la-futura-relacion-con-milei_617585"
     }
    ],
    "imagen": []
   },
+  "Corrientes": {
+   "top3": [
+    {
+     "titulo": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
+     "medio": "El Litoral",
+     "fecha": "29/11/2026",
+     "url": "https://www.ellitoral.com.ar/actualidad/2026-11-29-8-21-0-gustavo-valdes-continuara-conduciendo-la-ucr-de-corrientes-con-una-lista-de-unidad"
+    },
+    {
+     "titulo": "Juan Pablo Valdés confirmó que evalúan un bono navideño para estatales de Corrientes",
+     "medio": "El Litoral",
+     "fecha": "29/11/2026",
+     "url": "https://www.ellitoral.com.ar/actualidad/2026-11-29-8-53-0-juan-pablo-valdes-confirmo-que-evaluan-un-bono-navideno-para-estatales-de-corrientes"
+    }
+   ],
+   "imagen": []
+  },
+  "Entre Ríos": {
+   "top3": [
+    {
+     "titulo": "Elecciones 2027: qué provincias definieron su calendario y cuándo votarán",
+     "medio": "El Once",
+     "fecha": "29/11/2026",
+     "url": "https://www.elonce.com/politica/elecciones-2027-que-provincias-definieron-su-calendario-y-cuando-votaran.htm"
+    },
+    {
+     "titulo": "Un sepelio básico puede superar los $2 millones y crece la elección de la cremación",
+     "medio": "El Once",
+     "fecha": "29/11/2026",
+     "url": "https://www.elonce.com/sociedad/un-sepelio-basico-puede-superar-los-2-millones-y-crece-la-eleccion-de-la-cremacion.htm",
+     "tag": "También en Ahora"
+    },
+    {
+     "titulo": "La Defensoría del Pueblo de Paraná asumió la presidencia del Foro de Defensorías de la Región Centro",
+     "medio": "AFP Digital",
+     "fecha": "29/11/2026",
+     "url": "https://www.apfdigital.com.ar/noticias/2026/11/29/481161-la-defensoria-del-pueblo-de-parana-asumio-la-presidencia-del-foro-de-defensorias-de-la-region-centro"
+    }
+   ],
+   "imagen": [
+    {
+     "titulo": "Imágenes satelitales muestran cómo avanza la crecida del Paraná en zona del Delta",
+     "medio": "Ahora",
+     "fecha": "29/11/2026",
+     "url": "https://ahora.com.ar/sociedad/crecida-rio-parana-avanza-delta-imagenes-satelitales"
+    }
+   ]
+  },
   "Jujuy": {
    "top3": [
+    {
+     "titulo": "Cronograma electoral: qué provincias ya anunciaron sus elecciones y quiénes son los candidatos",
+     "medio": "Somos Jujuy",
+     "fecha": "29/11/2026",
+     "url": "https://www.somosjujuy.com.ar/nacionales/cronograma-electoral-provincias-ya-anunciaron-sus-elecciones-quienes-son-candidatos-n127921"
+    },
+    {
+     "titulo": "Coparticipación municipal: el proyecto podría tratarse en la Legislatura entre marzo y abril",
+     "medio": "Somos Jujuy",
+     "fecha": "29/11/2026",
+     "url": "https://www.somosjujuy.com.ar/jujuy/coparticipacion-municipal-proyecto-podria-tratarse-legislatura-marzo-abril-n127922"
+    },
     {
      "titulo": "El gobernador Sadir participó de la inauguración del Hotel Amérian",
      "medio": "El Tribuno",
      "fecha": "29/11/2026",
      "url": "https://eltribunodejujuy.com/informacion-general/2026-11-29-0-0-0-el-gobernador-sadir-participo-de-la-inauguracion-del-hotel-amerian"
-    },
-    {
-     "titulo": "ATE Jujuy anunció un paro provincial de 24 horas",
-     "medio": "El Tribuno",
-     "fecha": "29/11/2026",
-     "url": "https://eltribunodejujuy.com/informacion-general/2026-11-29-0-48-0-ate-jujuy-anuncio-un-paro-provincial-de-24-horas"
-    },
-    {
-     "titulo": "El plan de Caputo para pagar el abultado vencimiento deuda de enero: qué efecto tendrá sobre las reservas del Central",
-     "medio": "Jujuy al día",
-     "fecha": "29/11/2026",
-     "url": "https://www.jujuyaldia.com.ar/2026/11/29/el-plan-de-caputo-para-pagar-el-abultado-vencimiento-deuda-de-enero-que-efecto-tendra-sobre-las-reservas-del-central/"
     }
    ],
    "imagen": []
   },
   "La Pampa": {
    "top3": [
+    {
+     "titulo": "Intendentes de distintos partidos piden frenar el aumento de concejales en los municipios",
+     "medio": "El Diario de La Pampa",
+     "fecha": "29/11/2026",
+     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/83826/intendentes-de-distintos-partidos-piden-frenar-el-aumento-de-concejales-en-los-municipios"
+    },
     {
      "titulo": "El referente radical Pedro Salas publicó un mensaje crítico tras el acuerdo electoral que reunió a la Unión Cívica Radical con La Libertad Avanza, CO, el MID y ...",
      "medio": "La Arena",
@@ -170,31 +287,45 @@
      "url": "https://www.laarena.com.ar/la-pampa/el-pro-cerro-filas-detras-de-mac-allister-para-2027-20261129060"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Luciano di Nápoli anunció que será candidato a gobernador en 2027",
+     "medio": "El Diario de La Pampa",
+     "fecha": "29/11/2026",
+     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/83842/luciano-di-napoli-anuncio-que-sera-candidato-a-gobernador-en-2027",
+     "tag": "También en La Arena"
+    }
+   ]
   },
   "Mendoza": {
    "top3": [
     {
-     "titulo": "Quincho: una baja por el corte de agua, el \"ReposeraGate\" y el dilema de Cornejo",
+     "titulo": "El PRO Mendoza eligió a sus negociadores para armar las alianzas electorales",
      "medio": "Mendoza Post",
      "fecha": "29/11/2026",
-     "url": "https://www.mendozapost.com/politica/quincho-una-baja-por-el-corte-de-agua-el-reposeragate-y-el-dilema-de-cornejo/"
+     "url": "https://www.mendozapost.com/politica/el-pro-mendoza-eligio-a-sus-negociadores-para-armar-las-alianzas-electorales-203/"
     },
     {
-     "titulo": "El período de intensificación de saberes se desarrollará entre el 30 de noviembre y el 18 de diciembre",
-     "medio": "Prensa oficial de Mendoza",
+     "titulo": "Cornejo postergó la definición de su candidato, se arman dos frentes y los motivos de Rufeil",
+     "medio": "Diario UNO - MDZ",
      "fecha": "29/11/2026",
-     "url": "https://prensa.mendoza.gob.ar/el-periodo-de-intensificacion-de-saberes-se-desarrollara-entre-el-30-de-noviembre-y-el-18-de-diciembre/"
+     "url": "https://www.diariouno.com.ar/politica/cornejo-postergo-la-definicion-su-candidato-se-arman-dos-frentes-y-los-motivos-rufeil-n1620713"
     },
     {
-     "titulo": "Los particulares compran dólares por las dudas",
-     "medio": "Memo",
+     "titulo": "¿Se caen las PASO mendocinas? Complejo ajedrez político para resolver las candidaturas",
+     "medio": "Diario UNO - MDZ",
      "fecha": "29/11/2026",
-     "url": "https://www.memo.com.ar/opinion/perspectivas-cavagnaro-dolares-compra-particulares/",
-     "tag": "También en Mendoza Post"
+     "url": "https://www.diariouno.com.ar/politica/se-caen-las-paso-mendocinas-complejo-ajedrez-politico-resolver-las-candidaturas-n1620767"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Daniel Hadad no será candidato a presidente en 2027",
+     "medio": "Mendoza Post",
+     "fecha": "29/11/2026",
+     "url": "https://www.mendozapost.com/politica/daniel-hadad-no-sera-candidato-a-presidente-en-2027/"
+    }
+   ]
   },
   "Misiones": {
    "top3": [
@@ -209,6 +340,36 @@
      "medio": "El Territorio",
      "fecha": "29/11/2026",
      "url": "https://www.elterritorio.com.ar/noticias/2026/11/29/930255-blindaje-y-rediseno-electoral"
+    },
+    {
+     "titulo": "Misiones y sus deudas educativas: una radiografía poco alentadora",
+     "medio": "La Voz - Misiones",
+     "fecha": "29/11/2026",
+     "url": "https://lavozdemisiones.com/opinion/misiones-y-sus-deudas-educativas-una-radiografia-poco-alentadora"
+    }
+   ],
+   "imagen": []
+  },
+  "Neuquén": {
+   "top3": [
+    {
+     "titulo": "Créditos no bancarios Neuquén Habita: en seis meses, hay 1.000 adjudicados y otras 1.300 solicitudes preaprobadas",
+     "medio": "Prensa oficial de Neuquén",
+     "fecha": "29/11/2026",
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/29/267978-neuquen-habita-en-seis-meses-hay-1000-adjudicados-y-otras-1300-solicitudes-preaprobadas",
+     "tag": "También en Noticias NQN"
+    },
+    {
+     "titulo": "Clasificado a los Panamericanos Matías Contreras: “Sin el apoyo del Gobierno provincial dejaba de remar”",
+     "medio": "Prensa oficial de Neuquén",
+     "fecha": "29/11/2026",
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/29/267975-matias-contreras-sin-el-apoyo-del-gobierno-provincial-dejaba-de-remar"
+    },
+    {
+     "titulo": "Neuquén proyecta tres nuevos centros de convenciones en Chos Malal, Villa Pehuenia y San Martín de los Andes",
+     "medio": "Noticias NQN",
+     "fecha": "29/11/2026",
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/29/362673-neuquen-proyecta-tres-nuevos-centros-de-convenciones-en-chos-malal-villa-pehuenia-y-san-martin-de-los-andes"
     }
    ],
    "imagen": []
@@ -216,16 +377,23 @@
   "Río Negro": {
    "top3": [
     {
-     "titulo": "Weretilneck-Soria: lo posible y lo imposible de un vínculo en el centro de la política de Río Negro",
+     "titulo": "De cara a las elecciones 2027, LLA reunió más de 600 jóvenes de Neuquén y Río Negro y puso en marcha su armado político",
      "medio": "Diario Rio Negro",
      "fecha": "29/11/2026",
-     "url": "https://www.rionegro.com.ar/politica/weretilneck-soria-lo-posible-y-lo-imposible-de-un-vinculo-en-el-centro-de-la-politica-de-rio-negro/"
+     "url": "https://www.rionegro.com.ar/politica/de-cara-a-las-elecciones-2027-la-lla-reunio-mas-de-600-jovenes-de-neuquen-y-rio-negro-y-puso-en-marcha-su-armado-politico-4818317/"
     },
     {
-     "titulo": "Neuquén lidera el crecimiento del empleo privado en Argentina: sumó 13.583 puestos de trabajo",
+     "titulo": "El campo ovino puso en común su calendario de trabajo en la Región Sur",
+     "medio": "Prensa oficial de Río Negro",
+     "fecha": "29/11/2026",
+     "url": "https://prensa.rionegro.gov.ar/articulo/63184/el-campo-ovino-puso-en-comun-su-calendario-de-trabajo-en-la-region-sur",
+     "tag": "También en AN Roca, LCR y 1 más"
+    },
+    {
+     "titulo": "Elecciones 2027: qué provincias ya definieron la fecha y cuáles lo harán separada de la votación nacional",
      "medio": "Diario Rio Negro",
      "fecha": "29/11/2026",
-     "url": "https://www.rionegro.com.ar/politica/neuquen-lidera-el-crecimiento-del-empleo-privado-en-argentina-sumo-13-583-puestos-de-trabajo/"
+     "url": "https://www.rionegro.com.ar/politica/elecciones-2027-que-provincias-ya-definieron-la-fecha-y-cuales-lo-haran-separada-de-la-votacion-nacional-4818252/"
     }
    ],
    "imagen": []
@@ -233,16 +401,76 @@
   "Salta": {
    "top3": [
     {
+     "titulo": "Elecciones en España: quiénes son y qué proponen los cuatro candidatos presidenciales",
+     "medio": "Que Pasa Salta",
+     "fecha": "29/11/2026",
+     "url": "https://www.quepasasalta.com.ar/politica/elecciones-espana-2026-sanchez-feijoo-candidatos-resultados/"
+    },
+    {
      "titulo": "El PJ de Salta amplió la mesa de decisiones de cara al 2027",
      "medio": "El Tribuno",
      "fecha": "29/11/2026",
      "url": "https://www.eltribuno.com/salta/2026-11-29-0-0-0-el-pj-de-salta-amplio-la-mesa-de-decisiones-de-cara-al-2027"
     },
     {
-     "titulo": "Sin las PASO, se profundiza la interna del peronismo",
+     "titulo": "Colonias de verano 2026-2027 en Salta: cuándo y dónde inscribirse",
      "medio": "El Tribuno",
      "fecha": "29/11/2026",
-     "url": "https://www.eltribuno.com/nacionales/2026-11-29-0-0-0-sin-las-paso-se-profundiza-la-interna-del-peronismo"
+     "url": "https://www.eltribuno.com/salta/2026-11-29-9-45-0-colonias-de-verano-2026-2027-en-salta-cuando-y-donde-inscribirse"
+    }
+   ],
+   "imagen": []
+  },
+  "San Juan": {
+   "top3": [
+    {
+     "titulo": "10:43 Extraordinarias al rojo vivo: el plan de Milei para enterrar las PASO, frenar el gasto universitario y blindar la economía de cara a 2027",
+     "medio": "Diario de Cuyo",
+     "fecha": "29/11/2026",
+     "url": "https://www.diariodecuyo.com.ar/politica/extraordinarias-al-rojo-vivo-el-plan-milei-enterrar-las-paso-frenar-el-gasto-universitario-y-blindar-la-economia-cara-2027-n6589879"
+    },
+    {
+     "titulo": "Elecciones en España: los principales candidatos ya votaron en una jornada clave",
+     "medio": "0264 Noticias",
+     "fecha": "29/11/2026",
+     "url": "https://www.0264noticias.com.ar/noticias/2026/11/29/118929-elecciones-en-espana-los-principales-candidatos-ya-votaron-en-una-jornada-clave",
+     "tag": "También en Tiempo de San Juan"
+    },
+    {
+     "titulo": "Castañeda, ¿apuesta a un armado propio en Calingasta o irá con el peronismo?",
+     "medio": "Tiempo de San Juan",
+     "fecha": "29/11/2026",
+     "url": "https://www.tiempodesanjuan.com/politica/castaneda-apuesta-a-un-armado-propio-en-calingasta-o-ira-con-el-peronismo_1795917080"
+    }
+   ],
+   "imagen": [
+    {
+     "titulo": "Un solo candidato, el desafío del oficialismo para armar el 2027 con los aliados en algunos departamentos Por Fernando Ortiz",
+     "medio": "Diario de Cuyo",
+     "fecha": "29/11/2026",
+     "url": "https://www.diariodecuyo.com.ar/politica/un-solo-candidato-el-desafio-del-oficialismo-armar-el-2027-los-aliados-algunos-departamentos-n6589849"
+    }
+   ]
+  },
+  "San Luis": {
+   "top3": [
+    {
+     "titulo": "‘Sanluiseña’: los tráilers recorrerán cinco localidades de la provincia este lunes",
+     "medio": "Prensa oficial de San Luis",
+     "fecha": "29/11/2026",
+     "url": "https://agenciasanluis.com/2026/11/29/1236773-sanluisena-los-trailers-recorreran-cinco-localidades-de-la-provincia-este-lunes/"
+    },
+    {
+     "titulo": "Los colectivos oftalmológicos llegarán a nueve localidades la próxima semana",
+     "medio": "Prensa oficial de San Luis",
+     "fecha": "29/11/2026",
+     "url": "https://agenciasanluis.com/2026/11/29/1237136-los-colectivos-oftalmologicos-llegaran-a-nueve-localidades-la-proxima-semana/"
+    },
+    {
+     "titulo": "Elecciones en España: Sánchez y Feijóo votaron en Madrid en una jornada clave",
+     "medio": "San Luis 24",
+     "fecha": "29/11/2026",
+     "url": "https://sanluis24.com.ar/elecciones-en-espana-sanchez-y-feijoo-votaron-en-madrid-en-una-jornada-clave/"
     }
    ],
    "imagen": []
@@ -250,10 +478,16 @@
   "Santa Cruz": {
    "top3": [
     {
-     "titulo": "Bienes recuperados. El gobierno tomó posesión de la estancia Alquinta: tendrá un destino productivo y educativo",
+     "titulo": "Compartir Bienes recuperados. El gobierno tomó posesión de la estancia Alquinta: tendrá un destino productivo y educativo",
      "medio": "Winfo",
      "fecha": "29/11/2026",
      "url": "https://winfo.ar/politica/2026/11/el-gobierno-tomo-posesion-de-la-estancia-alquinta-tendra-un-destino-productivo-y-educativo"
+    },
+    {
+     "titulo": "Investigación. El 80% de los gobiernos provinciales maneja fondos por fuera de los controles habituales",
+     "medio": "Winfo",
+     "fecha": "29/11/2026",
+     "url": "https://winfo.ar/informes/2026/11/el-80-de-los-gobiernos-provinciales-maneja-fondos-por-fuera-de-los-controles-habituales"
     }
    ],
    "imagen": []
@@ -265,29 +499,82 @@
      "medio": "Perfil",
      "fecha": "29/11/2026",
      "url": "https://www.perfil.com/politica/cristina-axel-y-las-variables-que-faltan-para-ordenar-el-peronismo-frente-al-desafio-de-2027-apkFp6q3QUUx"
+    },
+    {
+     "titulo": "El Poder Judicial de Santa Fe encara, a partir de esta semana, una nueva era",
+     "medio": "La Capital",
+     "fecha": "29/11/2026",
+     "url": "https://www.lacapital.com.ar/politica/el-poder-judicial-santa-fe-encara-partir-esta-semana-una-nueva-era-n10294708.html",
+     "tag": "También en UNO - SF"
+    },
+    {
+     "titulo": "Santa Fe Crecida del río Paraná: llegaron los primeros módulos para el tercer centro de asistencia",
+     "medio": "Aire",
+     "fecha": "29/11/2026",
+     "url": "https://www.airedesantafe.com.ar/santa-fe/crecida-del-rio-parana-llegaron-los-primeros-modulos-el-tercer-centro-asistencia-n678458",
+     "tag": "También en Agencia Fe, UNO - SF"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "La carrera a la Casa Rosada restó un candidato: un importante empresario se bajó de las elecciones 2027",
+     "medio": "UNO - SF",
+     "fecha": "29/11/2026",
+     "url": "https://www.unosantafe.com.ar/politica/la-carrera-la-casa-rosada-resto-un-candidato-un-importante-empresario-se-las-elecciones-2027-n10294794.html"
+    }
+   ]
   },
   "Santiago del Estero": {
    "top3": [
     {
-     "titulo": "Elecciones en España: más de 38 millones de ciudadanos acuden a las urnas para definir el rumbo del país",
+     "titulo": "Milei activa su plan de reelección en medio de tensiones con Patricia Bullrich y un clima económico complejo",
+     "medio": "El Liberal",
+     "fecha": "29/11/2026",
+     "url": "https://www.elliberal.com.ar/nota/99456/2026/11/milei-activa-su-plan-de-reeleccion-en-medio-de-tensiones-con-patricia-bullrich-y-un-clima-economico-complejo"
+    },
+    {
+     "titulo": "Elecciones en España: quiénes son y qué proponen los cuatro candidatos",
+     "medio": "Info del Estero",
+     "fecha": "29/11/2026",
+     "url": "https://infodelestero.com/2026/11/29/elecciones-generales-en-espana-quienes-son-y-que-proponen-los-cuatro-candidatos-que-compiten-por"
+    },
+    {
+     "titulo": "Elecciones en España: Abascal votó, pidió participación y citó a Milei",
+     "medio": "El Liberal",
+     "fecha": "29/11/2026",
+     "url": "https://www.elliberal.com.ar/nota/99464/2026/11/elecciones-en-espana--abascal-voto-pidio-participacion-y-cito-a-milei"
+    }
+   ],
+   "imagen": [
+    {
+     "titulo": "Las encuestas que preocupan al Gobierno: Bullrich se consolida y Villarruel mejora su imagen",
      "medio": "Diario Panorama",
      "fecha": "29/11/2026",
-     "url": "https://www.diariopanorama.com/noticia/574527/elecciones-espana-mas-38-millones-ciudadanos-acuden-urnas-para-definir-rumbo-pais"
+     "url": "https://www.diariopanorama.com/noticia/574545/encuestas-preocupan-al-gobierno-bullrich-se-consolida-villarruel-mejora-imagen"
+    }
+   ]
+  },
+  "Tucumán": {
+   "top3": [
+    {
+     "titulo": "La mujer de Pablo Toviggino cobra desde 2023 una comisión por las entradas de la Selección en el país",
+     "medio": "Los Primeros",
+     "fecha": "29/11/2026",
+     "url": "https://www.losprimeros.tv/politica/la-mujer-de-pablo-toviggino-cobra-desde-2023-una-comision-por-las-entradas-de-la-seleccion-en-el-pais_a6b0c2ee1c34cf90c9c05f703",
+     "tag": "También en Contexto"
     },
     {
-     "titulo": "El dilema económico 2027: entre el superávit externo, el fiscal, el riesgo político y \"el no hacer nada\"",
-     "medio": "El Liberal",
+     "titulo": "Tucumán encabeza la zafra 2026 con más de 17,7 millones de toneladas de caña molida",
+     "medio": "El Tucumano",
      "fecha": "29/11/2026",
-     "url": "https://www.elliberal.com.ar/nota/99427/2026/11/el-dilema-economico-2027--entre-el-superavit-externo-el-fiscal-el-riesgo-politico-y-el-no-hacer-nada"
+     "url": "https://www.eltucumano.com/noticia/actualidad/328514/tucuman-encabeza-la-zafra-2026-con-mas-de-177-millones-de-toneladas-de-cana-molida?dnd=slider&src=tit&pos=2&dis=desk",
+     "tag": "También en Los Primeros"
     },
     {
-     "titulo": "El Colegio de Psicopedagogos homenajeó a profesionales y definió nuevos objetivos para 2027",
-     "medio": "El Liberal",
+     "titulo": "Últimos dos días para reclamar: revisá el padrón electoral provisorio para corroborar datos",
+     "medio": "El Tucumano",
      "fecha": "29/11/2026",
-     "url": "https://www.elliberal.com.ar/nota/99426/2026/11/el-colegio-de-psicopedagogos-homenajeo-a-profesionales-y-definio-nuevos-objetivos-para-2027"
+     "url": "https://www.eltucumano.com/noticia/libre/328511/ultimos-dos-dias-para-reclamar-revisa-el-padron-electoral-provisorio-para-corroborar-datos?dnd=slider&src=tit&pos=3&dis=desk"
     }
    ],
    "imagen": []
@@ -310,7 +597,6 @@
   "https://www.diarionorte.com/",
   "https://lmdiario.com.ar/",
   "https://www.elcomercial.com.ar/",
-  "https://www.xn--lamaanaonline-lkb.com.ar/",
   "https://www.elindependiente.com.ar/",
   "https://www.fenix951.com.ar/",
   "https://www.mdzol.com/mendoza",
