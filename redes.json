@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 06:44",
+ "actualizado": "29/11 07:44",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -21,14 +21,14 @@
    "temas": []
   },
   {
-   "tema": "Marcos Rojo",
-   "url": "https://x.com/search?q=Marcos%20Rojo",
+   "tema": "Malvinas",
+   "url": "https://x.com/search?q=Malvinas",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Malvinas",
-   "url": "https://x.com/search?q=Malvinas",
+   "tema": "Marcos Rojo",
+   "url": "https://x.com/search?q=Marcos%20Rojo",
    "relevante": false,
    "temas": []
   },
@@ -57,14 +57,20 @@
    "temas": []
   },
   {
-   "tema": "EspÃ­ndola",
-   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
+   "tema": "#BeckyRunawayConcert",
+   "url": "https://x.com/search?q=%23BeckyRunawayConcert",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Bonelli",
-   "url": "https://x.com/search?q=Bonelli",
+   "tema": "REBECCA RUNAWAY CONCERT 2026",
+   "url": "https://x.com/search?q=REBECCA%20RUNAWAY%20CONCERT%202026",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "EspÃ­ndola",
+   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
    "relevante": false,
    "temas": []
   },
@@ -77,6 +83,12 @@
   {
    "tema": "RamÃ³n Sosa",
    "url": "https://x.com/search?q=Ram%C3%83%C2%B3n%20Sosa",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Bonelli",
+   "url": "https://x.com/search?q=Bonelli",
    "relevante": false,
    "temas": []
   },
@@ -109,36 +121,60 @@
    "url": "https://x.com/search?q=Magallan",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "Damon",
-   "url": "https://x.com/search?q=Damon",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "mike love",
+   "tema": "marte",
+   "busquedas": "100+",
+   "nota": "Bob Nightengale on MLB’s Free Agency Rush & Logan Webb + Ketel Marte Trade Buzz",
+   "nota_url": "https://bvmsports.com/2026/11/23/bob-nightengale-on-mlbs-free-agency-rush-logan-webb-ketel-marte-trade-buzz/",
+   "medio": "BVM Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mendoza",
+   "busquedas": "1000+",
+   "nota": "Clima en Mendoza hoy domingo 29 de noviembre: lluvia moderada y calor",
+   "nota_url": "https://tn.com.ar/clima/alertas/2026/11/29/clima-en-mendoza-hoy-domingo-29-de-noviembre-lluvia-moderada-y-calor/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "guillermo barros schelotto",
    "busquedas": "200+",
-   "nota": "John Stamos mourns Beach Boys legend Mike Love after bandmate’s death at 85: ‘Tonight, I’ll cry myself to sleep’",
-   "nota_url": "https://pagesix.com/2026/11/29/celebrity-news/mike-love-death-john-stamos-mourns-beach-boys-musician-after-his-passing-at-85/",
-   "medio": "Page Six",
+   "nota": "El motivo que aleja a Guillermo Schelotto de ser DT de Racing en el mercado de pases",
+   "nota_url": "https://www.eldestapeweb.com/centroatras/futbol/motivo-aleja-guillermo-schelotto-ser-dt-racing-mercado-pases-2026112785459",
+   "medio": "El Destape",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "el niño",
+   "busquedas": "2000+",
+   "nota": "Perú y Ecuador, azotados por inundaciones gigantescas atribuidas a El Niño",
+   "nota_url": "https://radiomitre.cienradios.com/internacionales/peru-y-ecuador-azotados-por-inundaciones-gigantescas-atribuidas-a-el-nino/",
+   "medio": "Radio Mitre",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mike love",
+   "busquedas": "500+",
+   "nota": "John Stamos Speaks Out After the Death of His Friend Mike Love",
+   "nota_url": "https://www.imdb.com/it/news/ni66132349/?ref_=nwc_art_perm",
+   "medio": "IMDb",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "plantium s.a.",
-   "busquedas": "2000+",
-   "nota": "Silencio, gente inventando",
-   "nota_url": "https://www.clarin.com/rural/silencio-gente-inventando_0_ODMW9srdEN.html",
-   "medio": "Clarin.com",
+   "busquedas": "5000+",
+   "nota": "Gentec-Plantium: cuatro semanas de lucha contra los despidos y una política que golpea a los trabajadores",
+   "nota_url": "https://www.laizquierdadiario.com/Gentec-Plantium-cuatro-semanas-de-lucha-contra-los-despidos-y-una-politica-que-golpea-a-los",
+   "medio": "La Izquierda Diario",
    "relevante": false,
    "temas": []
   },
@@ -154,9 +190,9 @@
   {
    "tema": "radio",
    "busquedas": "100+",
-   "nota": "El Gobierno reemplaza al interventor de medios públicos y designa a Fernando Subirats",
-   "nota_url": "https://www.filo.news/noticia/2026/11/27/el-gobierno-reemplaza-al-interventor-de-medios-publicos-y-designa-a-fernando-subirats",
-   "medio": "Filo News",
+   "nota": "Renuncia clave en el Gobierno de cara a las Elecciones 2027: se va el interventor de medios públicos",
+   "nota_url": "https://www.minutouno.com/politica/renuncia-clave-el-gobierno-cara-las-elecciones-2027-se-va-el-interventor-medios-publicos-n6350333",
+   "medio": "MinutoUno",
    "relevante": true,
    "temas": []
   },
@@ -172,45 +208,9 @@
   {
    "tema": "loto plus",
    "busquedas": "500+",
-   "nota": "Un apostador argentino gana más de $3.198 millones en la modalidad Desquite de Loto Plus",
-   "nota_url": "https://www.gamingintelligence.com/es/informacion-general/76554-argentino-ganador-lotba/",
-   "medio": "GI Español",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ferrocarril",
-   "busquedas": "500+",
-   "nota": "La logística, un desafío para el crecimiento de la agroindustria argentina",
-   "nota_url": "https://www.ellitoral.com/campolitoral/fada-caminosrurales-granrosario-puertos-infraestructura-logistica-ferrocarril-bolsadecomercioderosario-direccionnacionaldevialidad-competitividad_0_C37wdllnzU.html",
-   "medio": "El Litoral",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "américa - monterrey",
-   "busquedas": "500+",
-   "nota": "América vs. Monterrey, EN VIVO: dónde verlo por TV y ONLINE",
-   "nota_url": "https://www.tycsports.com/mexico/liga-mx/america-vs-monterrey-en-vivo-donde-ver-por-tv-y-online-id773311.html",
-   "medio": "TyC Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "boca mañana",
-   "busquedas": "200+",
-   "nota": "De quedar libre en Boca a jugar la final de la Libertadores: la reinvención de Eros Mancuso",
-   "nota_url": "https://elintransigente.com/2026/11/27/quedar-libre-boca-jugar-final-libertadores-reinvencion-eros-mancuso/",
-   "medio": "El Intransigente",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "river id",
-   "busquedas": "500+",
-   "nota": "River Plate Pursue Bounou and Tagliafico Amid Transfer Uncertainty",
-   "nota_url": "https://demokratis.co.id/en/river-plate-transfer-targets-bounou-tagliafico",
-   "medio": "Demokratis.co.id",
+   "nota": "Resultados del Loto Hoy, sábado 28 de noviembre de 2026",
+   "nota_url": "https://radiomitre.cienradios.com/sociedad/loto-los-resultados-de-hoy-sabado-28-de-noviembre-de-2026/",
+   "medio": "Radio Mitre",
    "relevante": false,
    "temas": []
   }
