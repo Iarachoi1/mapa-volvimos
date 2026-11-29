@@ -1,7 +1,13 @@
 {
- "actualizado": "29/11 05:05",
+ "actualizado": "29/11 06:44",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Driussi",
+   "url": "https://x.com/search?q=Driussi",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "River",
    "url": "https://x.com/search?q=River",
@@ -15,8 +21,14 @@
    "temas": []
   },
   {
-   "tema": "Driussi",
-   "url": "https://x.com/search?q=Driussi",
+   "tema": "Marcos Rojo",
+   "url": "https://x.com/search?q=Marcos%20Rojo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Malvinas",
+   "url": "https://x.com/search?q=Malvinas",
    "relevante": false,
    "temas": []
   },
@@ -27,14 +39,20 @@
    "temas": []
   },
   {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
+   "tema": "Independiente",
+   "url": "https://x.com/search?q=Independiente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Almada",
-   "url": "https://x.com/search?q=Almada",
+   "tema": "Copa Libertadores",
+   "url": "https://x.com/search?q=Copa%20Libertadores",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Correa",
+   "url": "https://x.com/search?q=Correa",
    "relevante": false,
    "temas": []
   },
@@ -45,14 +63,20 @@
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
+   "tema": "Bonelli",
+   "url": "https://x.com/search?q=Bonelli",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Independiente",
-   "url": "https://x.com/search?q=Independiente",
+   "tema": "Abel Ferreira",
+   "url": "https://x.com/search?q=Abel%20Ferreira",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "RamÃ³n Sosa",
+   "url": "https://x.com/search?q=Ram%C3%83%C2%B3n%20Sosa",
    "relevante": false,
    "temas": []
   },
@@ -63,20 +87,20 @@
    "temas": []
   },
   {
-   "tema": "Damon",
-   "url": "https://x.com/search?q=Damon",
+   "tema": "Tribunal del Mar",
+   "url": "https://x.com/search?q=Tribunal%20del%20Mar",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Monumental",
-   "url": "https://x.com/search?q=Monumental",
+   "tema": "#GMMTVStarlympics2026",
+   "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "GalvÃ¡n",
-   "url": "https://x.com/search?q=Galv%C3%83%C2%A1n",
+   "tema": "Lopez",
+   "url": "https://x.com/search?q=Lopez",
    "relevante": false,
    "temas": []
   },
@@ -87,38 +111,14 @@
    "temas": []
   },
   {
-   "tema": "Meza",
-   "url": "https://x.com/search?q=Meza",
+   "tema": "Damon",
+   "url": "https://x.com/search?q=Damon",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Guillermo",
-   "url": "https://x.com/search?q=Guillermo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gorillaz",
-   "url": "https://x.com/search?q=Gorillaz",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "BeltrÃ¡n",
-   "url": "https://x.com/search?q=Beltr%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Jadson",
-   "url": "https://x.com/search?q=Jadson",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Marchiori",
-   "url": "https://x.com/search?q=Marchiori",
+   "tema": "Otamendi",
+   "url": "https://x.com/search?q=Otamendi",
    "relevante": false,
    "temas": []
   }
@@ -126,16 +126,16 @@
  "google": [
   {
    "tema": "mike love",
-   "busquedas": "100+",
-   "nota": "John Stamos Speaks Out After the Death of His Friend Mike Love",
-   "nota_url": "https://www.imdb.com/it/news/ni66132349/?ref_=nwc_art_perm",
-   "medio": "IMDb",
+   "busquedas": "200+",
+   "nota": "John Stamos mourns Beach Boys legend Mike Love after bandmate’s death at 85: ‘Tonight, I’ll cry myself to sleep’",
+   "nota_url": "https://pagesix.com/2026/11/29/celebrity-news/mike-love-death-john-stamos-mourns-beach-boys-musician-after-his-passing-at-85/",
+   "medio": "Page Six",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "plantium s.a.",
-   "busquedas": "500+",
+   "busquedas": "2000+",
    "nota": "Silencio, gente inventando",
    "nota_url": "https://www.clarin.com/rural/silencio-gente-inventando_0_ODMW9srdEN.html",
    "medio": "Clarin.com",
@@ -144,7 +144,7 @@
   },
   {
    "tema": "ministro de economía",
-   "busquedas": "100+",
+   "busquedas": "200+",
    "nota": "Rumores de renuncia: los secretos del vínculo entre Luis Caputo y Milei",
    "nota_url": "https://noticias.perfil.com/noticias/politica/rumores-de-renuncia-los-secretos-del-vinculo-entre-luis-caputo-y-milei.phtml",
    "medio": "Revista Noticias",
@@ -161,8 +161,17 @@
    "temas": []
   },
   {
+   "tema": "los ángeles",
+   "busquedas": "1000+",
+   "nota": "Avión suspende aterrizaje momentos antes de tocar tierra durante sismo",
+   "nota_url": "https://cnnespanol.cnn.com/2026/11/28/eeuu/video/avion-suspende-aterrizaje-sismo-trax",
+   "medio": "CNN en Español",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "loto plus",
-   "busquedas": "200+",
+   "busquedas": "500+",
    "nota": "Un apostador argentino gana más de $3.198 millones en la modalidad Desquite de Loto Plus",
    "nota_url": "https://www.gamingintelligence.com/es/informacion-general/76554-argentino-ganador-lotba/",
    "medio": "GI Español",
@@ -175,15 +184,6 @@
    "nota": "La logística, un desafío para el crecimiento de la agroindustria argentina",
    "nota_url": "https://www.ellitoral.com/campolitoral/fada-caminosrurales-granrosario-puertos-infraestructura-logistica-ferrocarril-bolsadecomercioderosario-direccionnacionaldevialidad-competitividad_0_C37wdllnzU.html",
    "medio": "El Litoral",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "terremoto",
-   "busquedas": "1000+",
-   "nota": "Video: el dramático aterrizaje de un avión en Los Ángeles mientras un terremoto sacudía la ciudad",
-   "nota_url": "https://tn.com.ar/internacional/2026/11/28/video-el-dramatico-aterrizaje-de-un-avion-en-los-angeles-mientras-un-terremoto-sacudia-la-ciudad/",
-   "medio": "TN",
    "relevante": false,
    "temas": []
   },
