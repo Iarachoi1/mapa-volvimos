@@ -1,7 +1,7 @@
 {
  "semana": "28 de noviembre de 2026",
  "fecha": "2026-11-28",
- "actualizado": "28/11 16:42",
+ "actualizado": "28/11 21:38",
  "items": {
   "NACIONAL": {
    "top3": [
@@ -65,6 +65,13 @@
      "tag": "Política"
     },
     {
+     "titulo": "La crisis Milei-Lula llega al Congreso: un senador brasileño visita a la oposición argentina y no verá al Gobierno",
+     "medio": "Infobae",
+     "fecha": "28/11/2026",
+     "url": "https://www.infobae.com/politica/2026/11/28/la-crisis-milei-lula-llega-al-congreso-un-senador-brasileno-visita-a-la-oposicion-argentina-y-el-gobierno-no-lo-vera/",
+     "tag": "Política"
+    },
+    {
      "titulo": "Un amplio espectro opositor acercó posiciones y coincidió en armar un proyecto para ganarle a Milei en 2027",
      "medio": "Infobae",
      "fecha": "28/11/2026",
@@ -86,17 +93,10 @@
      "tag": "Gestión"
     },
     {
-     "titulo": "COMBATIENDO EN CAPITAL Peronismo porteño: cuáles son las claves de la reforma que implementa el voto indirecto para la interna Por Francisco Basualdo",
-     "medio": "Letra P",
+     "titulo": "El vocero de Milei propuso armar un frente para desafiar al peronismo en La Pampa",
+     "medio": "El Destape",
      "fecha": "28/11/2026",
-     "url": "https://www.letrap.com.ar/politica/peronismo-porteno-cuales-son-las-claves-la-reforma-que-implementa-el-voto-indirecto-la-interna-n5428583",
-     "tag": "Política"
-    },
-    {
-     "titulo": "Elecciones 2027 Maslatón: \"Milei va a llegar reventado a las elecciones y no las va a ganar\" Hoy 14:11 ⁞ José Pérez",
-     "medio": "Perfil",
-     "fecha": "28/11/2026",
-     "url": "https://www.perfil.com/nea/maslaton-milei-va-a-llegar-reventado-a-las-elecciones-y-no-las-va-a-ganar-aVQ9A0R6dr0f",
+     "url": "https://www.eldestapeweb.com/politica/adrian-ravier-encabezo-acto-opositor-pampa-propuso-desafiar-peronismo-2026112819131",
      "tag": "Política"
     }
    ],
@@ -105,25 +105,32 @@
   "Buenos Aires": {
    "top3": [
     {
+     "titulo": "Con críticas a Milei, el gobierno de Axel Kicillof rechazó el fallo del Tribunal del Mar por Malvinas",
+     "medio": "Infobae",
+     "fecha": "28/11/2026",
+     "url": "https://www.infobae.com/politica/2026/11/28/con-criticas-a-milei-el-gobierno-de-axel-kicillof-rechazo-el-fallo-del-tribunal-del-mar-por-malvinas/"
+    },
+    {
+     "titulo": "Kicillofistas, cristinistas, massistas y radicales hablaron de una gran coalición contra Milei ROSCA 2027",
+     "medio": "La Tecla",
+     "fecha": "28/11/2026",
+     "url": "https://www.latecla.info/171493-kicillofistas-cristinistas-massistas-y-radicales-hablaron-de-una-gran-coalicion-contra-milei"
+    },
+    {
      "titulo": "TEMPORADA DE ROSCA Quiénes integran el quinteto del peronismo que le pone el cuerpo a la visita de Kicillof a Santa Fe Por Agustín Vissio",
      "medio": "Letra P",
      "fecha": "28/11/2026",
      "url": "https://www.letrap.com.ar/politica/santa-fe-quienes-integran-el-quinteto-del-peronismo-que-le-pone-el-cuerpo-la-visita-axel-kicillof-n5428569"
-    },
-    {
-     "titulo": "Malvinas: Milei puso la Ley de Soberanía Nacional al frente de las extraordinarias tras el fallo adverso por el petróleo",
-     "medio": "Noticia 1",
-     "fecha": "28/11/2026",
-     "url": "https://www.lanoticia1.com/noticia/malvinas-milei-puso-la-ley-de-soberania-nacional-al-frente-de-las-extraordinarias-tras-el-fallo-adverso-por-el-petroleo"
-    },
-    {
-     "titulo": "Katopodis ya piensa en 2027 y puso una condición para el próximo gobierno: crear cientos de miles de empleos bien pagos",
-     "medio": "Noticia 1",
-     "fecha": "28/11/2026",
-     "url": "https://www.lanoticia1.com/noticia/katopodis-ya-piensa-en-2027-y-puso-una-condicion-para-el-proximo-gobierno-crear-cientos-de-miles-de-empleos-bien-pagos"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Daniel Hadad no será candidato en 2027: “Mi vocación está intacta”",
+     "medio": "Info Cielo",
+     "fecha": "28/11/2026",
+     "url": "https://www.infocielo.com/politica-y-economia/daniel-hadad-no-sera-candidato-en-2027-mi-vocacion-esta-intacta"
+    }
+   ]
   },
   "Catamarca": {
    "top3": [
@@ -145,23 +152,23 @@
   "Chubut": {
    "top3": [
     {
-     "titulo": "Malvinas: el Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera",
+     "titulo": "Malvinas: tras el fallo contrario, el Gobierno colocó en primer lugar el proyecto Soberanía en las sesiones extraordinarias",
      "medio": "ADN Sur",
      "fecha": "28/11/2026",
-     "url": "https://www.adnsur.com.ar/politica/malvinas--el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera_a6b0ac5770c00c3cae3e84e15",
-     "tag": "También en Diario Jornada, El Chubut"
+     "url": "https://www.adnsur.com.ar/politica/malvinas--tras-el-fallo-contrario--el-gobierno-coloco-en-primer-lugar-el-proyecto-soberania-en-las-sesiones-extraordinarias_a6b0b34170c00c3cae3f2c535"
+    },
+    {
+     "titulo": "Lagunita Salada celebró sus 87 años con obras",
+     "medio": "Diario Jornada",
+     "fecha": "28/11/2026",
+     "url": "https://www.diariojornada.com.ar/427892/politica/lagunita_salada_celebro_sus_87_anos_con_obras",
+     "tag": "También en ADN Sur, El Chubut"
     },
     {
      "titulo": "PJ Chubut: hubo \"debate fraterno\" pero la unidad debe esperar",
      "medio": "Diario Jornada",
      "fecha": "28/11/2026",
      "url": "https://www.diariojornada.com.ar/427860/politica/pj_chubut_hubo_debate_fraterno_pero_la_unidad_debe_esperar"
-    },
-    {
-     "titulo": "Cumbre del PJ Chubut: sin definiciones, los precandidatos a gobernador volverán a reunirse",
-     "medio": "El Chubut",
-     "fecha": "28/11/2026",
-     "url": "https://www.elchubut.com.ar/regionales/2026-11-28-10-23-0-cumbre-del-pj-chubut-sin-definiciones-los-precandidatos-a-gobernador-volveran-a-reunirse"
     }
    ],
    "imagen": []
@@ -196,12 +203,6 @@
      "medio": "El Litoral",
      "fecha": "28/11/2026",
      "url": "https://www.ellitoral.com.ar/sociedad/2026-11-28-10-31-0-milei-acordo-avanzar-con-una-nueva-represa-hidroelectrica-en-corrientes"
-    },
-    {
-     "titulo": "Mujeres Radicales de Corrientes participaron del Encuentro Nacional en Chubut",
-     "medio": "El Litoral",
-     "fecha": "28/11/2026",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-11-28-11-9-0-mujeres-radicales-de-corrientes-participaron-del-encuentro-nacional-en-chubut"
     }
    ],
    "imagen": []
@@ -209,34 +210,43 @@
   "Entre Ríos": {
    "top3": [
     {
-     "titulo": "El Gobierno convocó a sesiones extraordinarias para tratar el Presupuesto 2027 y las PASO",
-     "medio": "El Once",
+     "titulo": "Nación oficializó el llamado a Sesiones Extraordinarias para tratar el Presupuesto 2027 y la suspensión de las PASO",
+     "medio": "Ahora",
      "fecha": "28/11/2026",
-     "url": "https://www.elonce.com/politica/convocaron-a-sesiones-extraordinarias-para-tratar-presupuesto-y-paso.htm",
-     "tag": "También en Ahora"
+     "url": "https://ahora.com.ar/politica/nacion-oficializo-el-llamado-a-sesiones-extraordinarias-para-tratar-el-presupuesto-2027-y-la-suspension-de-las-paso"
     },
     {
-     "titulo": "El FICER se transformó en \"un hecho social y cultural de Entre Ríos\", dijo Troncoso",
-     "medio": "El Once",
-     "fecha": "28/11/2026",
-     "url": "https://www.elonce.com/politica/el-ficer-se-transformo-en-un-hecho-social-y-cultural-de-entre-rios-dijo-troncoso.htm",
-     "tag": "También en Ahora, AFP Digital"
-    },
-    {
-     "titulo": "Entre Ríos abrió la temporada de verano 2027 en Federación",
+     "titulo": "El Radicalismo Auténtico de Entre Ríos busca construir una propuesta electoral propia para 2027",
      "medio": "AFP Digital",
      "fecha": "28/11/2026",
-     "url": "https://www.apfdigital.com.ar/noticias/2026/11/28/481134-entre-rios-abrio-la-temporada-de-verano-2027-en-federacion"
+     "url": "https://www.apfdigital.com.ar/noticias/2026/11/28/481152-el-radicalismo-autentico-de-entre-rios-busca-construir-una-propuesta-electoral-propia-para-2027"
+    },
+    {
+     "titulo": "El Gobierno convocó al Congreso a sesiones extraordinarias con una agenda de 11 temas",
+     "medio": "AFP Digital",
+     "fecha": "28/11/2026",
+     "url": "https://www.apfdigital.com.ar/noticias/2026/11/28/481101-el-gobierno-convoco-al-congreso-a-sesiones-extraordinarias-con-una-agenda-de-11-temas",
+     "tag": "También en UNO ER"
     }
    ],
-   "imagen": [
+   "imagen": []
+  },
+  "Formosa": {
+   "top3": [
     {
-     "titulo": "Elecciones España 2026: El debate, las últimas encuestas y las noticias del 29-N",
-     "medio": "AFP Digital",
+     "titulo": "El Gobierno oficializó el llamado a Sesiones Extraordinarias para tratar el Presupuesto 2027 y la suspensión de las PASO",
+     "medio": "La Mañana",
      "fecha": "28/11/2026",
-     "url": "https://www.apfdigital.com.ar/noticias/2026/11/28/481104-elecciones-espana-2026-el-debate-las-ultimas-encuestas-y-las-noticias-del-29-n"
+     "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109078/el-gobierno-oficializ-el-llamado-a-sesiones-extraordinarias-para-tratar-el-presupuesto-2027-y-la-suspensin-de-las-paso/"
+    },
+    {
+     "titulo": "Invitan a jóvenes de 20 años en adelante al retiro espiritual “Alianza”",
+     "medio": "La Mañana",
+     "fecha": "28/11/2026",
+     "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109102/invitan-a-jvenes-de-20-aos-enadelante-al-retiro-espiritual-alianza/"
     }
-   ]
+   ],
+   "imagen": []
   },
   "Jujuy": {
    "top3": [
@@ -248,17 +258,18 @@
      "tag": "También en El Tribuno"
     },
     {
-     "titulo": "Sadir recibió un reconocimiento por su liderazgo y compromiso con la integración regional",
-     "medio": "Prensa oficial de Jujuy",
-     "fecha": "28/11/2026",
-     "url": "https://prensa.jujuy.gob.ar/gobierno-jujuy/sadir-recibio-un-reconocimiento-su-liderazgo-y-compromiso-la-integracion-regional-n126161",
-     "tag": "También en Somos Jujuy"
-    },
-    {
      "titulo": "El Gobierno cuestionó el fallo del Tribunal del Mar por Malvinas y anunció nuevas medidas contra la explotación petrolera",
      "medio": "Somos Jujuy",
      "fecha": "28/11/2026",
-     "url": "https://www.somosjujuy.com.ar/politica/el-gobierno-cuestiono-fallo-tribunal-mar-malvinas-anuncio-nuevas-medidas-explotacion-petrolera-n127892"
+     "url": "https://www.somosjujuy.com.ar/politica/el-gobierno-cuestiono-fallo-tribunal-mar-malvinas-anuncio-nuevas-medidas-explotacion-petrolera-n127892",
+     "tag": "También en Todo Jujuy"
+    },
+    {
+     "titulo": "La XIX Marcha del Orgullo convocó a una multitud en Jujuy",
+     "medio": "El Tribuno",
+     "fecha": "28/11/2026",
+     "url": "https://eltribunodejujuy.com/informacion-general/2026-11-28-21-17-0-la-xix-marcha-del-orgullo-convoco-a-una-multitud-en-jujuy",
+     "tag": "También en Somos Jujuy, Todo Jujuy"
     }
    ],
    "imagen": []
@@ -272,16 +283,16 @@
      "url": "https://www.letrap.com.ar/politica/la-pampa-ziliotto-cambia-el-chip-electoral-y-el-peronismo-muestra-unidad-general-pico-n5428582"
     },
     {
+     "titulo": "El vocero de Milei propuso armar un frente para desafiar al peronismo en La Pampa",
+     "medio": "El Destape",
+     "fecha": "28/11/2026",
+     "url": "https://www.eldestapeweb.com/politica/adrian-ravier-encabezo-acto-opositor-pampa-propuso-desafiar-peronismo-2026112819131"
+    },
+    {
      "titulo": "Elecciones: Ziliotto no descartó que el PJ vaya a internas",
      "medio": "La Arena",
      "fecha": "28/11/2026",
      "url": "https://www.laarena.com.ar/la-pampa/elecciones-ziliotto-no-descarto-que-el-pj-vaya-a-internas-20261128040"
-    },
-    {
-     "titulo": "El PRO cerró filas detrás de Marita Mac Allister para 2027",
-     "medio": "La Arena",
-     "fecha": "28/11/2026",
-     "url": "https://www.laarena.com.ar/la-pampa/el-pro-cerro-filas-detras-de-marita-mac-allister-para-2027-202611281530"
     }
    ],
    "imagen": []
@@ -289,16 +300,16 @@
   "La Rioja": {
    "top3": [
     {
+     "titulo": "Daniel Hadad anunció que no será candidato",
+     "medio": "Nueva Rioja",
+     "fecha": "28/11/2026",
+     "url": "https://nuevarioja.com.ar/politica/daniel-hadad-anuncio-que-no-sera-candidato.htm"
+    },
+    {
      "titulo": "Tras el revés en el Tribunal del Mar, el Gobierno ampliará las sanciones a las petroleras que participan del proyecto Sea Lion",
      "medio": "Nueva Rioja",
      "fecha": "28/11/2026",
      "url": "https://nuevarioja.com.ar/politica/tras-el-reves-en-el-tribunal-del-mar-el-gobierno-ampliara-las-sanciones-a-las-petroleras-que-participan-del-proyecto-sea-lion.htm"
-    },
-    {
-     "titulo": "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frenar la explotación petrolera en Malvinas",
-     "medio": "Nueva Rioja",
-     "fecha": "28/11/2026",
-     "url": "https://nuevarioja.com.ar/politica/el-tribunal-del-mar-rechazo-por-18-votos-contra-3-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas.htm"
     }
    ],
    "imagen": []
@@ -306,7 +317,13 @@
   "Mendoza": {
    "top3": [
     {
-     "titulo": "Tras el revés por Malvinas, Milei apura al Congreso por una ley clave",
+     "titulo": "El PRO designó a Gabriel Pradines y Esteban Allasino para conformar los frentes electorales de cara a 2027",
+     "medio": "Diario UNO - MDZ",
+     "fecha": "28/11/2026",
+     "url": "https://www.diariouno.com.ar/politica/el-pro-designo-gabriel-pradines-y-esteban-allasino-conformar-los-frentes-electorales-cara-2027-n1620876"
+    },
+    {
+     "titulo": "Tras el revés por Malvinas, Milei apura al Congreso para que sancione una ley clave",
      "medio": "Mendoza Post",
      "fecha": "28/11/2026",
      "url": "https://www.mendozapost.com/politica/tras-el-reves-por-malvinas-milei-apura-al-congreso-para-que-sancione-una-ley-clave-6719/"
@@ -316,24 +333,19 @@
      "medio": "Prensa oficial de Mendoza",
      "fecha": "28/11/2026",
      "url": "https://prensa.mendoza.gob.ar/el-club-sportivo-la-consulta-renovo-la-iluminacion-de-su-cancha-con-el-acompanamiento-del-gobierno-de-mendoza/"
-    },
-    {
-     "titulo": "El Tribunal del Mar rechazó frenar la explotación petrolera en Malvinas, pero Quirno habló de un \"paso histórico\"",
-     "medio": "Diario UNO - MDZ",
-     "fecha": "28/11/2026",
-     "url": "https://www.diariouno.com.ar/politica/el-tribunal-del-mar-rechazo-frenar-la-explotacion-petrolera-malvinas-pero-quirno-hablo-un-paso-historico-n1620834"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Daniel Hadad no será candidato a presidente en 2027: \"Sin PASO, no hay armado posible\"",
+     "medio": "Diario UNO - MDZ",
+     "fecha": "28/11/2026",
+     "url": "https://www.diariouno.com.ar/politica/daniel-hadad-no-sera-candidato-presidente-2027-sin-paso-no-hay-armado-posible-n1620887"
+    }
+   ]
   },
   "Misiones": {
    "top3": [
-    {
-     "titulo": "Presupuesto, PASO y Ley Malvinas: los once temas que el Congreso debatirá en extraordinarias",
-     "medio": "Primera Edición",
-     "fecha": "28/11/2026",
-     "url": "https://www.primeraedicion.com.ar/nota/101164460/sesiones-extraordinarias-diciembre-2026-congreso-once-proyectos/"
-    },
     {
      "titulo": "SE PICÓ Misiones: Arjol acusa a Stelatto de usar el debate por las cámaras de la policía para \"apretar al gobernador\" Por Lucio Di Giuseppe",
      "medio": "Letra P",
@@ -341,33 +353,54 @@
      "url": "https://www.letrap.com.ar/politica/misiones-arjol-acusa-stelatto-usar-el-debate-las-camaras-la-policia-apretar-al-gobernador-n5428551"
     },
     {
-     "titulo": "Fernando Meza confirmó su candidatura a intendente de Posadas",
+     "titulo": "Meza será candidato a intendente de Posadas y ratificó su apoyo a Passalacqua",
+     "medio": "El Territorio",
+     "fecha": "28/11/2026",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/11/28/930165-meza-sera-candidato-a-intendente-de-posadas-y-ratifico-su-apoyo-a-passalacqua"
+    },
+    {
+     "titulo": "El Gobierno reconoció demoras en las privatizaciones y revisa su plan para conseguir dólares en 2027",
      "medio": "Primera Edición",
      "fecha": "28/11/2026",
-     "url": "https://www.primeraedicion.com.ar/nota/101164462/fernando-meza-confirmo-candidatura-intendente-posadas-2027/"
+     "url": "https://www.primeraedicion.com.ar/nota/101164629/el-gobierno-reconocio-demoras-en-las-privatizaciones-y-revisa-su-plan-para-conseguir-dolares-en-2027/"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Safrán respaldó la candidatura de Passalacqua a gobernador para 2027",
+     "medio": "Primera Edición",
+     "fecha": "28/11/2026",
+     "url": "https://www.primeraedicion.com.ar/nota/101164552/safran-respaldo-la-candidatura-de-passalacqua-a-gobernador-para-2027/"
+    },
+    {
+     "titulo": "Daniel Hadad confirmó que no será candidato a presidente en 2027",
+     "medio": "El Territorio",
+     "fecha": "28/11/2026",
+     "url": "https://www.elterritorio.com.ar/noticias/2026/11/28/930171-daniel-hadad-confirmo-que-no-sera-candidato-a-presidente-en-2027"
+    }
+   ]
   },
   "Neuquén": {
    "top3": [
     {
-     "titulo": "Neuquén: Figueroa busca conquistar San Martín de los Andes con un candidato sin pasado político",
-     "medio": "Letra P",
-     "fecha": "28/11/2026",
-     "url": "https://www.letrap.com.ar/neuquen-figueroa-busca-conquistar-san-martin-los-andes-un-candidato-pasado-politico-n5428570"
-    },
-    {
-     "titulo": "Milei convocó al Congreso a sesiones extraordinarias con una agenda de 11 temas",
+     "titulo": "El PJ neuquino quedó en un cuarto intermedio tras no alcanzar los votos para definir su estrategia electoral",
      "medio": "Noticias NQN",
      "fecha": "28/11/2026",
-     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/28/362640-milei-convoco-al-congreso-a-sesiones-extraordinarias-con-una-agenda-de-11-temas"
+     "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/28/362667-el-pj-neuquino-quedo-en-un-cuarto-intermedio-tras-no-alcanzar-los-votos-para-definir-su-estrategia-electoral"
     },
     {
      "titulo": "Calidad de vida Figueroa: “Estamos enfocados en las políticas públicas para adultos mayores”",
      "medio": "Prensa oficial de Neuquén",
      "fecha": "28/11/2026",
-     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/28/268080-figueroa-estamos-enfocados-en-las-politicas-publicas-para-adultos-mayores"
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/28/268080-figueroa-estamos-enfocados-en-las-politicas-publicas-para-adultos-mayores",
+     "tag": "También en Neuquén al Instante"
+    },
+    {
+     "titulo": "Laboratorio Confirman caso importado de sarampión y refuerzan la vacunación en la provincia",
+     "medio": "Prensa oficial de Neuquén",
+     "fecha": "28/11/2026",
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/28/268083-confirman-caso-importado-de-sarampion-y-refuerzan-la-vacunacion-en-la-provincia",
+     "tag": "También en Neuquén al Instante"
     }
    ],
    "imagen": []
@@ -382,18 +415,17 @@
      "tag": "También en AN Roca, LCR y 1 más"
     },
     {
-     "titulo": "VMOS: trabajo rionegrino y tecnología para llevar el petróleo al mundo",
+     "titulo": "Dina Huapi: Weretilneck recorrió las obras del nuevo hospital y el Plan Director de Agua",
      "medio": "Prensa oficial de Río Negro",
      "fecha": "28/11/2026",
-     "url": "https://prensa.rionegro.gov.ar/articulo/63176/vmos-trabajo-rionegrino-y-tecnologia-para-llevar-el-petroleo-al-mundo",
+     "url": "https://prensa.rionegro.gov.ar/articulo/63135/dina-huapi-weretilneck-recorrio-las-obras-del-nuevo-hospital-y-el-plan-director-de-agua",
      "tag": "También en AN Roca, LCR y 1 más"
     },
     {
-     "titulo": "El tiempo en Río Negro: sábado caluroso y con cielo parcialmente nublado",
-     "medio": "AN Roca",
+     "titulo": "Chubut: entre el silencio libertario y los gritos del PJ",
+     "medio": "Diario Rio Negro",
      "fecha": "28/11/2026",
-     "url": "https://www.anroca.com.ar/noticias/2026/11/28/234696-el-tiempo-en-rio-negro-sabado-caluroso-y-con-cielo-parcialmente-nublado",
-     "tag": "También en LCR, Noticias Net"
+     "url": "https://www.rionegro.com.ar/politica/chubut-entre-el-silencio-libertario-y-los-gritos-del-pj-4818113/"
     }
    ],
    "imagen": [
@@ -420,10 +452,11 @@
      "url": "https://www.quepasasalta.com.ar/politica/salta-aseguro-el-financiamiento-del-ramal-c-15-que-dice-el-articulo-clave-del-presupuesto-2027/"
     },
     {
-     "titulo": "El PJ de Salta comienza a definir su estrategia electoral para 2027",
-     "medio": "El Tribuno",
+     "titulo": "Histórico: Salta aseguró el financiamiento para el tramo C15 del Belgrano Cargas",
+     "medio": "Prensa oficial de Salta",
      "fecha": "28/11/2026",
-     "url": "https://www.eltribuno.com/salta/2026-11-28-0-0-0-el-pj-de-salta-comienza-a-definir-su-estrategia-electoral-para-2027"
+     "url": "https://www.salta.gob.ar/prensa/noticias/historico-salta-aseguro-el-financiamiento-para-el-tramo-c15-del-belgrano-cargas-111342",
+     "tag": "También en Informate Salta"
     }
    ],
    "imagen": []
@@ -431,23 +464,23 @@
   "San Juan": {
    "top3": [
     {
+     "titulo": "05 Tras el anuncio del gobernador Orrego, comenzó la repavimentación de calle Abraham Tapia, en Rawson",
+     "medio": "El Zonda",
+     "fecha": "28/11/2026",
+     "url": "https://www.diarioelzondasj.com.ar/politica/tras-el-anuncio-del-gobernador-orrego-comenzo-la-repavimentacion-de-calle-abraham-tapia-en-rawson",
+     "tag": "También en Tiempo de San Juan, San Juan 8 y 1 más"
+    },
+    {
+     "titulo": "Los no negociables del oficialismo en el proyecto de reforma electoral de San Juan",
+     "medio": "Tiempo de San Juan",
+     "fecha": "28/11/2026",
+     "url": "https://www.tiempodesanjuan.com/politica/los-no-negociables-del-oficialismo-en-el-proyecto-de-reforma-electoral-de-san-juan_1795835118"
+    },
+    {
      "titulo": "El Gobierno oficializó el llamado a Sesiones Extraordinarias para tratar el Presupuesto 2027 y la suspensión de las PASO",
      "medio": "0264 Noticias",
      "fecha": "28/11/2026",
      "url": "https://www.0264noticias.com.ar/noticias/2026/11/28/118866-el-gobierno-oficializo-el-llamado-a-sesiones-extraordinarias-para-tratar-el-presupuesto-2027-y-la-suspension-de-las-paso"
-    },
-    {
-     "titulo": "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frenar la explotación petrolera en Malvinas",
-     "medio": "Tiempo de San Juan",
-     "fecha": "28/11/2026",
-     "url": "https://www.tiempodesanjuan.com/politica/el-tribunal-del-mar-rechazo-por-18-votos-contra-3-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas_1795867856",
-     "tag": "También en 0264 Noticias, Diario de Cuyo y 1 más"
-    },
-    {
-     "titulo": "Milei convocó a extraordinarias con 11 proyectos y Presupuesto 2027",
-     "medio": "El Zonda",
-     "fecha": "28/11/2026",
-     "url": "https://www.diarioelzondasj.com.ar/nacionales/milei-convoco-a-extraordinarias-con-11-proyectos-y-presupuesto-2027"
     }
    ],
    "imagen": []
@@ -472,10 +505,10 @@
   "Santa Cruz": {
    "top3": [
     {
-     "titulo": "Sesiones Extraordinarias El Gobierno oficializó el llamado a para tratar Presupuesto y PASO",
+     "titulo": "Rumbo al 2027 Joaquín Serra: “Quiero ser intendente de San Julián\"",
      "medio": "Tiempo Sur",
      "fecha": "28/11/2026",
-     "url": "https://www.tiemposur.com.ar/info-general/el-gobierno-oficializo-el-llamado-a-para-tratar-presupuesto-y-paso"
+     "url": "https://www.tiemposur.com.ar/politica/joaquin-serra-quiero-ser-intendente-de-san-julian"
     },
     {
      "titulo": "Sesiones Extraordinarias Malvinas: tras el fallo contrario, el Gobierno colocó en primer lugar el proyecto Soberanía",
@@ -484,17 +517,24 @@
      "url": "https://www.tiemposur.com.ar/politica/malvinas-tras-el-fallo-contrario-el-gobierno-coloco-en-primer-lugar-el-proyecto-soberania"
     },
     {
-     "titulo": "Claudio Vidal mostró las estancias de Lázaro Báez que administrará Santa Cruz: “Vuelven a los santacruceños”",
-     "medio": "La Opinión Austral",
+     "titulo": "Boggio y Elmiger acompañaron a 28 de Noviembre en su 67° aniversario",
+     "medio": "Prensa oficial de Santa Cruz",
      "fecha": "28/11/2026",
-     "url": "https://laopinionaustral.com.ar/politica-y-economia/claudio-vidal-mostro-las-estancias-de-lazaro-baez-que-administrara-santa-cruz-vuelven-a-los-santacrucenos-737089.html",
-     "tag": "También en El Diario Nuevo Día"
+     "url": "https://noticias.santacruz.gob.ar/organismos/gobernacion/boggio-y-elmiger-acompanaron-a-28-de-noviembre-en-su-67-aniversario",
+     "tag": "También en El Diario Nuevo Día, Tiempo Sur"
     }
    ],
    "imagen": []
   },
   "Santa Fe": {
    "top3": [
+    {
+     "titulo": "El gobierno advirtió que el fallo sobre Sea Lion en Malvinas",
+     "medio": "La Capital",
+     "fecha": "28/11/2026",
+     "url": "https://www.lacapital.com.ar/politica/el-gobierno-advirtio-que-el-fallo-sea-lion-malvinas-no-legitima-el-saqueo-n10294693.html",
+     "tag": "También en Rosario3"
+    },
     {
      "titulo": "TEMPORADA DE ROSCA Quiénes integran el quinteto del peronismo que le pone el cuerpo a la visita de Kicillof a Santa Fe Por Agustín Vissio",
      "medio": "Letra P",
@@ -506,38 +546,47 @@
      "medio": "Letra P",
      "fecha": "28/11/2026",
      "url": "https://www.letrap.com.ar/politica/santa-fe-la-recaudacion-el-piso-los-municipios-buscan-donde-rascar-pagar-aguinaldos-n5428527"
-    },
-    {
-     "titulo": "El gobierno advirtió que el fallo sobre Sea Lion en Malvinas",
-     "medio": "La Capital",
-     "fecha": "28/11/2026",
-     "url": "https://www.lacapital.com.ar/politica/el-gobierno-advirtio-que-el-fallo-sea-lion-malvinas-no-legitima-el-saqueo-n10294693.html"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "La carrera a la Casa Rosada restó un candidato: un importante empresario se bajó de las elecciones 2027",
+     "medio": "La Capital",
+     "fecha": "28/11/2026",
+     "url": "https://www.lacapital.com.ar/politica/la-carrera-la-casa-rosada-resto-un-candidato-un-importante-empresario-se-las-elecciones-2027-n10294737.html"
+    }
+   ]
   },
   "Santiago del Estero": {
    "top3": [
     {
-     "titulo": "Milei prepara su estrategia electoral para 2027 y descarta cambios en el rumbo económico",
+     "titulo": "Boca ya tiene rival para la Recopa Sudamericana 2027: cuándo se juega",
      "medio": "Diario Panorama",
      "fecha": "28/11/2026",
-     "url": "https://www.diariopanorama.com/noticia/574449/milei-prepara-estrategia-electoral-para-2027-descarta-cambios-rumbo-economico"
+     "url": "https://www.diariopanorama.com/noticia/574505/boca-ya-tiene-rival-para-recopa-sudamericana-2027-cuando-se-juega",
+     "tag": "También en Info del Estero"
     },
     {
-     "titulo": "El Gobierno convocó al Congreso a sesiones extraordinarias durante todo diciembre: los 11 temas que buscará tratar",
-     "medio": "Diario Panorama",
+     "titulo": "La tensión entre Milei y Lula suma un nuevo capítulo: un senador brasileño se reunirá con la oposición argentina",
+     "medio": "El Liberal",
      "fecha": "28/11/2026",
-     "url": "https://www.diariopanorama.com/noticia/574463/gobierno-convoco-al-congreso-sesiones-extraordinarias-durante-todo-diciembre-11-temas-buscara-tratar"
+     "url": "https://www.elliberal.com.ar/nota/99413/2026/11/la-tension-entre-milei-y-lula-suma-un-nuevo-capitulo--un-senador-brasileno-se-reunira-con-la-oposicion-argentina"
     },
     {
-     "titulo": "Lavalle celebró su 138° aniversario con la entrega de viviendas y la inauguración de obras",
-     "medio": "Prensa oficial de Santiago del Estero",
+     "titulo": "El Pais Milei rechazó ir a la asunción de Lula, lo acusó de operar para 2027 y dijo que el comercio sigue hace 1 h",
+     "medio": "Nuevo Diario Web",
      "fecha": "28/11/2026",
-     "url": "https://sde.gob.ar/2026/11/28/lavalle-celebro-su-138-aniversario-con-la-entrega-de-viviendas-y-la-inauguracion-de-obras/"
+     "url": "https://nuevodiarioweb.com.ar/el-pais/milei-rechazo-ir-a-la-asuncion-de-lula-lo-acuso-de-operar-para-2027-y-dijo-que-el-comercio-sigue.htm"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Daniel Hadad descartó ser candidato en 2027 sin PASO y alertó por el impacto de la IA en el empleo",
+     "medio": "Nuevo Diario Web",
+     "fecha": "28/11/2026",
+     "url": "https://nuevodiarioweb.com.ar/el-pais/daniel-hadad-descarto-ser-candidato-en-2027-sin-paso-y-alerto-por-el-impacto-de-la-ia-en-el-empleo.htm"
+    }
+   ]
   },
   "Tierra del Fuego": {
    "top3": [
@@ -560,17 +609,16 @@
      "tag": "También en LV12"
     },
     {
+     "titulo": "La oposición cuestionó la estrategia de Milei en la causa Malvinas y pidió la renuncia de Quirno: “Debería dar un paso al costado”",
+     "medio": "La Gaceta - Tucumán",
+     "fecha": "28/11/2026",
+     "url": "https://www.lagaceta.com.ar/nota/1164745/politica/oposicion-cuestiono-estrategia-milei-causa-malvinas-pidio-renuncia-quirno-deberia-dar-paso-al-costado.html"
+    },
+    {
      "titulo": "El Gobierno convocó a sesiones extraordinarias: qué proyectos buscará aprobar el Congreso en diciembre",
      "medio": "La Gaceta - Tucumán",
      "fecha": "28/11/2026",
      "url": "https://www.lagaceta.com.ar/nota/1164695/politica/gobierno-convoco-sesiones-extraordinarias-proyectos-buscara-aprobar-congreso-diciembre.html"
-    },
-    {
-     "titulo": "Malvinas: por qué el Tribunal del Mar rechazó el pedido argentino para frenar el proyecto Sea Lion",
-     "medio": "La Gaceta - Tucumán",
-     "fecha": "28/11/2026",
-     "url": "https://www.lagaceta.com.ar/nota/1164715/politica/malvinas-tribunal-mar-rechazo-pedido-argentino-para-frenar-proyecto-sea-lion.html",
-     "tag": "También en Los Primeros, LV12"
     }
    ],
    "imagen": []
@@ -593,7 +641,6 @@
   "https://www.diarionorte.com/",
   "https://lmdiario.com.ar/",
   "https://www.elcomercial.com.ar/",
-  "https://www.xn--lamaanaonline-lkb.com.ar/",
   "https://www.elindependiente.com.ar/",
   "https://www.fenix951.com.ar/",
   "https://riojavirtual.com.ar/",
