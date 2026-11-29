@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 02:48",
+ "actualizado": "29/11 03:49",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -39,14 +39,14 @@
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
+   "tema": "EspÃ­ndola",
+   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "EspÃ­ndola",
-   "url": "https://x.com/search?q=Esp%C3%83%C2%ADndola",
+   "tema": "Ponzio",
+   "url": "https://x.com/search?q=Ponzio",
    "relevante": false,
    "temas": []
   },
@@ -63,6 +63,12 @@
    "temas": []
   },
   {
+   "tema": "Damon",
+   "url": "https://x.com/search?q=Damon",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Monumental",
    "url": "https://x.com/search?q=Monumental",
    "relevante": false,
@@ -75,26 +81,8 @@
    "temas": []
   },
   {
-   "tema": "Guillermo",
-   "url": "https://x.com/search?q=Guillermo",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Magallan",
    "url": "https://x.com/search?q=Magallan",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Damon",
-   "url": "https://x.com/search?q=Damon",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "BeltrÃ¡n",
-   "url": "https://x.com/search?q=Beltr%C3%83%C2%A1n",
    "relevante": false,
    "temas": []
   },
@@ -105,14 +93,8 @@
    "temas": []
   },
   {
-   "tema": "Marchiori",
-   "url": "https://x.com/search?q=Marchiori",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Jadson Viera",
-   "url": "https://x.com/search?q=Jadson%20Viera",
+   "tema": "Guillermo",
+   "url": "https://x.com/search?q=Guillermo",
    "relevante": false,
    "temas": []
   },
@@ -121,11 +103,29 @@
    "url": "https://x.com/search?q=Gorillaz",
    "relevante": false,
    "temas": []
+  },
+  {
+   "tema": "BeltrÃ¡n",
+   "url": "https://x.com/search?q=Beltr%C3%83%C2%A1n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Jadson",
+   "url": "https://x.com/search?q=Jadson",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Marchiori",
+   "url": "https://x.com/search?q=Marchiori",
+   "relevante": false,
+   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "loto plus",
+   "tema": "sorteo loto plus",
    "busquedas": "200+",
    "nota": "Un apostador argentino gana más de $3.198 millones en la modalidad Desquite de Loto Plus",
    "nota_url": "https://www.gamingintelligence.com/es/informacion-general/76554-argentino-ganador-lotba/",
@@ -134,20 +134,38 @@
    "temas": []
   },
   {
-   "tema": "los ángeles",
-   "busquedas": "500+",
-   "nota": "Videos captan un sismo de magnitud 5,0 en la zona de Los Ángeles",
-   "nota_url": "https://cnnespanol.cnn.com/2026/11/28/eeuu/video/video-terremoto-5-los-angeles-trax",
-   "medio": "CNN en Español",
+   "tema": "plantium s.a.",
+   "busquedas": "200+",
+   "nota": "Silencio, gente inventando",
+   "nota_url": "https://www.clarin.com/rural/silencio-gente-inventando_0_ODMW9srdEN.html",
+   "medio": "Clarin.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "los angeles",
-   "busquedas": "200+",
-   "nota": "How much stronger is a 5.2 earthquake than a 5.0? About twice the energy, by USGS math",
-   "nota_url": "https://www.nacionale.com/en/articles/how-much-stronger-is-5-2-earthquake-than-5-0-richter-scale-la-manhattan-beach",
-   "medio": "Nacionale",
+   "tema": "ministro de economía",
+   "busquedas": "100+",
+   "nota": "Rumores de renuncia: los secretos del vínculo entre Luis Caputo y Milei",
+   "nota_url": "https://noticias.perfil.com/noticias/politica/rumores-de-renuncia-los-secretos-del-vinculo-entre-luis-caputo-y-milei.phtml",
+   "medio": "Revista Noticias",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "radio",
+   "busquedas": "100+",
+   "nota": "El Gobierno reemplaza al interventor de medios públicos y designa a Fernando Subirats",
+   "nota_url": "https://www.filo.news/noticia/2026/11/27/el-gobierno-reemplaza-al-interventor-de-medios-publicos-y-designa-a-fernando-subirats",
+   "medio": "Filo News",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "los ángeles",
+   "busquedas": "1000+",
+   "nota": "Video: el dramático aterrizaje de un avión en Los Ángeles mientras un terremoto sacudía la ciudad",
+   "nota_url": "https://tn.com.ar/internacional/2026/11/28/video-el-dramatico-aterrizaje-de-un-avion-en-los-angeles-mientras-un-terremoto-sacudia-la-ciudad/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
@@ -163,18 +181,18 @@
   {
    "tema": "boca gimnasia",
    "busquedas": "200+",
-   "nota": "Con una ausencia importante, Arruabarrena presentó los convocados de Boca para enfrentar a Gimnasia por los cuartos de final del Torneo Clausura",
-   "nota_url": "https://tn.com.ar/deportes/futbol/2026/11/28/boca-confirmo-la-lista-de-convocados-para-enfrentar-a-gimnasia-y-tendra-una-ausencia-importante/",
-   "medio": "TN",
+   "nota": "El Vasco apuesta a Ascacibar por Delgado",
+   "nota_url": "https://www.eldia.com/deportes/el-vasco-apuesta-a-ascacibar-por-delgado-deportes_1795842476",
+   "medio": "Diario El Día de La Plata",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "américa - monterrey",
    "busquedas": "500+",
-   "nota": "¡RAYADOS, POR EL BOLETO A SEMIFINALES!",
-   "nota_url": "https://www.rayados.com/es/noticias/21709/rayados-por-el-boleto-a-semifinales",
-   "medio": "Rayados",
+   "nota": "América vs. Monterrey, EN VIVO: dónde verlo por TV y ONLINE",
+   "nota_url": "https://www.tycsports.com/mexico/liga-mx/america-vs-monterrey-en-vivo-donde-ver-por-tv-y-online-id773311.html",
+   "medio": "TyC Sports",
    "relevante": false,
    "temas": []
   },
@@ -191,26 +209,8 @@
    "tema": "river id",
    "busquedas": "500+",
    "nota": "River Plate Pursue Bounou and Tagliafico Amid Transfer Uncertainty",
-   "nota_url": "https://www.limapagi.id/en/river-plate-transfer-targets-2026",
-   "medio": "Limapagi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ph podemos hablar",
-   "busquedas": "100+",
-   "nota": "Quiénes serán los invitados de \"PH, Podemos Hablar\" con Andy Kusnetzoff para el sábado 28 de noviembre: import...",
-   "nota_url": "https://exitoina.perfil.com/noticias/television/quienes-seran-invitados-ph-podemos-hablar-andy-kusnetzoff-sabado-28-noviembre-importantes-figuras.phtml",
-   "medio": "Exitoina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "afganistan",
-   "busquedas": "200+",
-   "nota": "Talibanes prohíben el uso de nombres de mujer en documentos oficiales en Afganistán: ahora son Cabra, Vaca, Vieja",
-   "nota_url": "https://www.airedesantafe.com.ar/internacionales/talibanes-prohiben-el-uso-nombres-mujer-documentos-oficiales-afganistan-ahora-son-cabra-vaca-vieja-n678337",
-   "medio": "Aire de Santa Fe",
+   "nota_url": "https://demokratis.co.id/en/river-plate-transfer-targets-bounou-tagliafico",
+   "medio": "Demokratis.co.id",
    "relevante": false,
    "temas": []
   }
