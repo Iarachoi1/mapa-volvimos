@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 01:55",
+ "actualizado": "29/11 02:48",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -27,14 +27,20 @@
    "temas": []
   },
   {
+   "tema": "Otamendi",
+   "url": "https://x.com/search?q=Otamendi",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Almada",
    "url": "https://x.com/search?q=Almada",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
+   "tema": "Ponzio",
+   "url": "https://x.com/search?q=Ponzio",
    "relevante": false,
    "temas": []
   },
@@ -51,26 +57,8 @@
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "VÃ©lez",
    "url": "https://x.com/search?q=V%C3%83%C2%A9lez",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "GalvÃ¡n",
-   "url": "https://x.com/search?q=Galv%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Magallan",
-   "url": "https://x.com/search?q=Magallan",
    "relevante": false,
    "temas": []
   },
@@ -81,8 +69,26 @@
    "temas": []
   },
   {
+   "tema": "GalvÃ¡n",
+   "url": "https://x.com/search?q=Galv%C3%83%C2%A1n",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Guillermo",
    "url": "https://x.com/search?q=Guillermo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Magallan",
+   "url": "https://x.com/search?q=Magallan",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Damon",
+   "url": "https://x.com/search?q=Damon",
    "relevante": false,
    "temas": []
   },
@@ -105,25 +111,37 @@
    "temas": []
   },
   {
-   "tema": "Alta CÃ³rdoba",
-   "url": "https://x.com/search?q=Alta%20C%C3%83%C2%B3rdoba",
+   "tema": "Jadson Viera",
+   "url": "https://x.com/search?q=Jadson%20Viera",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Jadson",
-   "url": "https://x.com/search?q=Jadson",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pereyra",
-   "url": "https://x.com/search?q=Pereyra",
+   "tema": "Gorillaz",
+   "url": "https://x.com/search?q=Gorillaz",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
+  {
+   "tema": "loto plus",
+   "busquedas": "200+",
+   "nota": "Un apostador argentino gana más de $3.198 millones en la modalidad Desquite de Loto Plus",
+   "nota_url": "https://www.gamingintelligence.com/es/informacion-general/76554-argentino-ganador-lotba/",
+   "medio": "GI Español",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "los ángeles",
+   "busquedas": "500+",
+   "nota": "Videos captan un sismo de magnitud 5,0 en la zona de Los Ángeles",
+   "nota_url": "https://cnnespanol.cnn.com/2026/11/28/eeuu/video/video-terremoto-5-los-angeles-trax",
+   "medio": "CNN en Español",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "los angeles",
    "busquedas": "200+",
@@ -143,29 +161,20 @@
    "temas": []
   },
   {
-   "tema": "terremoto",
-   "busquedas": "500+",
-   "nota": "Videos captan un sismo de magnitud 5,0 en la zona de Los Ángeles",
-   "nota_url": "https://cnnespanol.cnn.com/2026/11/28/eeuu/video/video-terremoto-5-los-angeles-trax",
-   "medio": "CNN en Español",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "boca gimnasia",
    "busquedas": "200+",
-   "nota": "El Vasco apuesta a Ascacibar por Delgado",
-   "nota_url": "https://www.eldia.com/deportes/el-vasco-apuesta-a-ascacibar-por-delgado-deportes_1795842476",
-   "medio": "Diario El Día de La Plata",
+   "nota": "Con una ausencia importante, Arruabarrena presentó los convocados de Boca para enfrentar a Gimnasia por los cuartos de final del Torneo Clausura",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/11/28/boca-confirmo-la-lista-de-convocados-para-enfrentar-a-gimnasia-y-tendra-una-ausencia-importante/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "américa - monterrey",
    "busquedas": "500+",
-   "nota": "Sigue EN VIVO América 0-0 Rayados: Fidel Ambriz reventó el poste y se salvan las Águilas",
-   "nota_url": "https://bolavip.com/mx/ligamx/sigue-gratis-y-en-vivo-america-vs-rayados-por-la-liguilla-del-apertura-2026-transmision-minuto-a-minuto",
-   "medio": "Bolavip México",
+   "nota": "¡RAYADOS, POR EL BOLETO A SEMIFINALES!",
+   "nota_url": "https://www.rayados.com/es/noticias/21709/rayados-por-el-boleto-a-semifinales",
+   "medio": "Rayados",
    "relevante": false,
    "temas": []
   },
@@ -175,15 +184,6 @@
    "nota": "De quedar libre en Boca a jugar la final de la Libertadores: la reinvención de Eros Mancuso",
    "nota_url": "https://elintransigente.com/2026/11/27/quedar-libre-boca-jugar-final-libertadores-reinvencion-eros-mancuso/",
    "medio": "El Intransigente",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "posiciones de independiente santa fe contra atlético nacional",
-   "busquedas": "2000+",
-   "nota": "Sigue en vivo Latido",
-   "nota_url": "https://colombia.as.com/videos/sigue-en-vivo-montoyas-f202611-v-2/",
-   "medio": "AS Colombia",
    "relevante": false,
    "temas": []
   },
@@ -208,9 +208,9 @@
   {
    "tema": "afganistan",
    "busquedas": "200+",
-   "nota": "Explosión en escuela de Afganistán deja 10 muertos y 110 heridos, la mayoría niños",
-   "nota_url": "https://www.cadena3.com/noticia/mundo/explosion-en-escuela-de-afganistan-deja-10-muertos-y-110-heridos-la-mayoria-ninos_617481",
-   "medio": "Cadena 3 Argentina",
+   "nota": "Talibanes prohíben el uso de nombres de mujer en documentos oficiales en Afganistán: ahora son Cabra, Vaca, Vieja",
+   "nota_url": "https://www.airedesantafe.com.ar/internacionales/talibanes-prohiben-el-uso-nombres-mujer-documentos-oficiales-afganistan-ahora-son-cabra-vaca-vieja-n678337",
+   "medio": "Aire de Santa Fe",
    "relevante": false,
    "temas": []
   }
