@@ -1,5 +1,5 @@
 {
- "actualizado": "29/11 07:44",
+ "actualizado": "29/11 08:41",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -45,8 +45,8 @@
    "temas": []
   },
   {
-   "tema": "Copa Libertadores",
-   "url": "https://x.com/search?q=Copa%20Libertadores",
+   "tema": "#BeckyRunawayConcert",
+   "url": "https://x.com/search?q=%23BeckyRunawayConcert",
    "relevante": false,
    "temas": []
   },
@@ -57,8 +57,8 @@
    "temas": []
   },
   {
-   "tema": "#BeckyRunawayConcert",
-   "url": "https://x.com/search?q=%23BeckyRunawayConcert",
+   "tema": "Copa Libertadores",
+   "url": "https://x.com/search?q=Copa%20Libertadores",
    "relevante": false,
    "temas": []
   },
@@ -77,12 +77,6 @@
   {
    "tema": "Abel Ferreira",
    "url": "https://x.com/search?q=Abel%20Ferreira",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "RamÃ³n Sosa",
-   "url": "https://x.com/search?q=Ram%C3%83%C2%B3n%20Sosa",
    "relevante": false,
    "temas": []
   },
@@ -111,22 +105,91 @@
    "temas": []
   },
   {
-   "tema": "Lopez",
-   "url": "https://x.com/search?q=Lopez",
+   "tema": "RAMÃN SOSA",
+   "url": "https://x.com/search?q=RAM%C3%83%C2%93N%20SOSA",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Magallan",
-   "url": "https://x.com/search?q=Magallan",
+   "tema": "#BuenDomingo",
+   "url": "https://x.com/search?q=%23BuenDomingo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Lopez",
+   "url": "https://x.com/search?q=Lopez",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "marte",
+   "tema": "everton - liverpool",
+   "busquedas": "500+",
+   "nota": "Virgil van Dijk sends Everton warning ahead of Merseyside derby | Read Everton F.C.",
+   "nota_url": "https://readeverton.com/virgil-van-dijk-everton-warning-merseyside-derby/",
+   "medio": "Read Everton",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "2026",
+   "busquedas": "500+",
+   "nota": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
+   "nota_url": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
+   "medio": "Axios",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "udinese - fiorentina",
+   "busquedas": "200+",
+   "nota": "Calciomercato Udinese, senza Davis e Gueye: che tipo di punta serve a Zanetti",
+   "nota_url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-udinese-senza-davis-e-gueye-che-tipo-di-punta-serve-a-zanetti/",
+   "medio": "DiariodelWeb.it",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "nicolás otamendi",
+   "busquedas": "500+",
+   "nota": "Dudas y certezas en el River de Ponzio antes de otra final",
+   "nota_url": "https://442.perfil.com/noticias/futbol/dudas-y-certezas-en-el-river-de-ponzio-antes-de-otra-final.phtml",
+   "medio": "Perfil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pumas seven",
+   "busquedas": "200+",
+   "nota": "Un inicio a puro topetazo: Los tries de Luciano González Rizzoni hacen sonreír a los Pumas 7s",
+   "nota_url": "https://www.lanacion.com.ar/deportes/rugby/un-inicio-a-puro-topetazo-los-tries-de-luciano-gonzalez-rizzoni-hacen-sonreir-a-los-pumas-7s-nid28112026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "29 de noviembre",
+   "busquedas": "1000+",
+   "nota": "Emitieron alerta por tormenta para la región",
+   "nota_url": "https://www.laarena.com.ar/la-region/emitieron-alerta-por-tormenta-para-la-region-2026112818480",
+   "medio": "La Arena",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "moto gp",
    "busquedas": "100+",
+   "nota": "El Campeonato Mundial de Motociclismo cierra la temporada con el Gran Premio de Valencia",
+   "nota_url": "https://www.puntal.com.ar/motogp/el-campeonato-mundial-motociclismo-cierra-la-temporada-el-gran-premio-valencia-n268931",
+   "medio": "puntal.com.ar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "marte",
+   "busquedas": "200+",
    "nota": "Bob Nightengale on MLB’s Free Agency Rush & Logan Webb + Ketel Marte Trade Buzz",
    "nota_url": "https://bvmsports.com/2026/11/23/bob-nightengale-on-mlbs-free-agency-rush-logan-webb-ketel-marte-trade-buzz/",
    "medio": "BVM Sports",
@@ -136,81 +199,18 @@
   {
    "tema": "mendoza",
    "busquedas": "1000+",
-   "nota": "Clima en Mendoza hoy domingo 29 de noviembre: lluvia moderada y calor",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/11/29/clima-en-mendoza-hoy-domingo-29-de-noviembre-lluvia-moderada-y-calor/",
-   "medio": "TN",
+   "nota": "Domingo muy caluroso y con \"precipitaciones importantes\" en el Gran Mendoza: a partir de qué hora",
+   "nota_url": "https://www.mdzol.com/sociedad/2026/11/28/domingo-muy-caluroso-y-con-precipitaciones-importantes-en-el-gran-mendoza-a-partir-de-que-hora-1998545.html",
+   "medio": "MDZ Online",
    "relevante": false,
    "temas": []
   },
   {
    "tema": "guillermo barros schelotto",
    "busquedas": "200+",
-   "nota": "El motivo que aleja a Guillermo Schelotto de ser DT de Racing en el mercado de pases",
-   "nota_url": "https://www.eldestapeweb.com/centroatras/futbol/motivo-aleja-guillermo-schelotto-ser-dt-racing-mercado-pases-2026112785459",
-   "medio": "El Destape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "el niño",
-   "busquedas": "2000+",
-   "nota": "Perú y Ecuador, azotados por inundaciones gigantescas atribuidas a El Niño",
-   "nota_url": "https://radiomitre.cienradios.com/internacionales/peru-y-ecuador-azotados-por-inundaciones-gigantescas-atribuidas-a-el-nino/",
-   "medio": "Radio Mitre",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "mike love",
-   "busquedas": "500+",
-   "nota": "John Stamos Speaks Out After the Death of His Friend Mike Love",
-   "nota_url": "https://www.imdb.com/it/news/ni66132349/?ref_=nwc_art_perm",
-   "medio": "IMDb",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "plantium s.a.",
-   "busquedas": "5000+",
-   "nota": "Gentec-Plantium: cuatro semanas de lucha contra los despidos y una política que golpea a los trabajadores",
-   "nota_url": "https://www.laizquierdadiario.com/Gentec-Plantium-cuatro-semanas-de-lucha-contra-los-despidos-y-una-politica-que-golpea-a-los",
-   "medio": "La Izquierda Diario",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ministro de economía",
-   "busquedas": "200+",
-   "nota": "Rumores de renuncia: los secretos del vínculo entre Luis Caputo y Milei",
-   "nota_url": "https://noticias.perfil.com/noticias/politica/rumores-de-renuncia-los-secretos-del-vinculo-entre-luis-caputo-y-milei.phtml",
-   "medio": "Revista Noticias",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "radio",
-   "busquedas": "100+",
-   "nota": "Renuncia clave en el Gobierno de cara a las Elecciones 2027: se va el interventor de medios públicos",
-   "nota_url": "https://www.minutouno.com/politica/renuncia-clave-el-gobierno-cara-las-elecciones-2027-se-va-el-interventor-medios-publicos-n6350333",
-   "medio": "MinutoUno",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "los ángeles",
-   "busquedas": "1000+",
-   "nota": "Avión suspende aterrizaje momentos antes de tocar tierra durante sismo",
-   "nota_url": "https://cnnespanol.cnn.com/2026/11/28/eeuu/video/avion-suspende-aterrizaje-sismo-trax",
-   "medio": "CNN en Español",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "loto plus",
-   "busquedas": "500+",
-   "nota": "Resultados del Loto Hoy, sábado 28 de noviembre de 2026",
-   "nota_url": "https://radiomitre.cienradios.com/sociedad/loto-los-resultados-de-hoy-sabado-28-de-noviembre-de-2026/",
-   "medio": "Radio Mitre",
+   "nota": "Guillermo termino su temporada en Vélez y espera racing",
+   "nota_url": "https://www.racingdealma.com.ar/guillermo-temporada-velez-racing/",
+   "medio": "Racing de Alma",
    "relevante": false,
    "temas": []
   }
