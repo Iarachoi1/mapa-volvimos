@@ -1,10 +1,46 @@
 {
- "actualizado": "30/11 02:29",
+ "actualizado": "30/11 14:57",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
+   "tema": "EspaÃ±a",
+   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "PSOE",
+   "url": "https://x.com/search?q=PSOE",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pedro SÃ¡nchez",
+   "url": "https://x.com/search?q=Pedro%20S%C3%83%C2%A1nchez",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Argentina LNG",
+   "url": "https://x.com/search?q=Argentina%20LNG",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Enner",
    "url": "https://x.com/search?q=Enner",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "MÃ©xico",
+   "url": "https://x.com/search?q=M%C3%83%C2%A9xico",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#unmediodiamejor",
+   "url": "https://x.com/search?q=%23unmediodiamejor",
    "relevante": false,
    "temas": []
   },
@@ -15,14 +51,20 @@
    "temas": []
   },
   {
-   "tema": "Flores",
-   "url": "https://x.com/search?q=Flores",
+   "tema": "SimÃ³n Escobar",
+   "url": "https://x.com/search?q=Sim%C3%83%C2%B3n%20Escobar",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "EspaÃ±a",
-   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
+   "tema": "Abascal",
+   "url": "https://x.com/search?q=Abascal",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Palestina",
+   "url": "https://x.com/search?q=Palestina",
    "relevante": false,
    "temas": []
   },
@@ -33,184 +75,142 @@
    "temas": []
   },
   {
-   "tema": "Montero",
-   "url": "https://x.com/search?q=Montero",
+   "tema": "Alan Alcaraz",
+   "url": "https://x.com/search?q=Alan%20Alcaraz",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Vamos Boca",
-   "url": "https://x.com/search?q=Vamos%20Boca",
+   "tema": "Cuba",
+   "url": "https://x.com/search?q=Cuba",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Bareiro",
-   "url": "https://x.com/search?q=Bareiro",
+   "tema": "AfganistÃ¡n",
+   "url": "https://x.com/search?q=Afganist%C3%83%C2%A1n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#GELP",
-   "url": "https://x.com/search?q=%23GELP",
+   "tema": "Flores",
+   "url": "https://x.com/search?q=Flores",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Velasco",
-   "url": "https://x.com/search?q=Velasco",
+   "tema": "#nadiedicenada",
+   "url": "https://x.com/search?q=%23nadiedicenada",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "The Strokes",
-   "url": "https://x.com/search?q=The%20Strokes",
+   "tema": "River",
+   "url": "https://x.com/search?q=River",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Y Boca",
-   "url": "https://x.com/search?q=Y%20Boca",
+   "tema": "Eni y XRG",
+   "url": "https://x.com/search?q=Eni%20y%20XRG",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Selfless",
-   "url": "https://x.com/search?q=Selfless",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Nacho FernÃ¡ndez",
-   "url": "https://x.com/search?q=Nacho%20Fern%C3%83%C2%A1ndez",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lily Allen",
-   "url": "https://x.com/search?q=Lily%20Allen",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ode to the mets",
-   "url": "https://x.com/search?q=ode%20to%20the%20mets",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Belmonte",
-   "url": "https://x.com/search?q=Belmonte",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fka twigs",
-   "url": "https://x.com/search?q=fka%20twigs",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Nikolai",
-   "url": "https://x.com/search?q=Nikolai",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Aranda",
-   "url": "https://x.com/search?q=Aranda",
+   "tema": "#BuenLunes",
+   "url": "https://x.com/search?q=%23BuenLunes",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "liga mx",
-   "busquedas": "500+",
-   "nota": "¡Se vuelven locos! El Estadio Akron explota por el pase a semifinales de Chivas",
-   "nota_url": "https://mexico.as.com/videos/se-vuelven-locos-el-estadio-akron-explota-por-el-pase-a-semifinales-de-chivas-f202611-v/",
-   "medio": "AS México",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima san luis",
-   "busquedas": "100+",
-   "nota": "Clima en San Luis hoy sábado 28 de noviembre: cielo claro y calor intenso",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/11/28/clima-en-san-luis-hoy-sabado-28-de-noviembre-cielo-claro-y-calor-intenso/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima salta",
-   "busquedas": "100+",
-   "nota": "Clima en Salta hoy sábado 28 de noviembre: lluvia ligera y cielo mayormente nublado",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/11/28/clima-en-salta-hoy-sabado-28-de-noviembre-lluvia-ligera-y-cielo-mayormente-nublado/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cruz azul",
-   "busquedas": "500+",
-   "nota": "México: dos goles de José Paradela en el triunfo de Cruz Azul",
-   "nota_url": "https://www.diarioel9dejulio.com.ar/noticia/205246",
-   "medio": "Diario El 9 de Julio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "telekino",
-   "busquedas": "1000+",
-   "nota": "Resultados de Telekino: controlá el cartón 2456 y números ganadores del domingo 29 de noviembre",
-   "nota_url": "https://www.sitioandino.com.ar/sociedad/resultados-telekino-controla-el-carton-2456-y-numeros-ganadores-del-domingo-29-noviembre-n5734662",
-   "medio": "Sitio Andino",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "calor",
-   "busquedas": "1000+",
-   "nota": "Alerta naranja por tormentas en Córdoba: Río Cuarto y el sur provincial podrían recibir hasta 90 milímetros de lluvia",
-   "nota_url": "https://www.telediariodigital.com.ar/post/granizo-fuertes-r%C3%A1fagas-y-lluvias-intensas-las-zonas-de-c%C3%B3rdoba-que-podr%C3%ADan-verse-afectadas",
-   "medio": "Imperio Television Canal 13",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "loteria de santa fe",
-   "busquedas": "500+",
-   "nota": "Cuál es el pozo del Quini 6 para el sorteo de este domingo 29 de noviembre",
-   "nota_url": "https://www.lanacion.com.ar/loterias/cual-es-el-pozo-del-quini-6-para-el-sorteo-de-este-domingo-29-de-noviembre-nid29112026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "doctor doom",
-   "busquedas": "100+",
-   "nota": "Doctor Doom Appears at WWE Survivor Series Ahead of Avengers: Doomsday",
-   "nota_url": "https://sports.yahoo.com/wrestling/articles/doctor-doom-appears-wwe-survivor-033932918.html",
-   "medio": "Yahoo Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "play-off",
-   "busquedas": "100+",
-   "nota": "Draft analyst Daniel Jeremiah paints rosy picture for NY Jets",
-   "nota_url": "https://jetsxfactor.com/2026/11/25/ny-jets-analyst-daniel-jeremiah-rosy-picture/",
-   "medio": "Jets X-Factor",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "kings - timberwolves",
+   "tema": "beşiktaş - galatasaray",
    "busquedas": "200+",
-   "nota": "Jonathan Kuminga tallies 14 points, three assists",
-   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/jonathan-kuminga-tallies-14-points-three-assists",
-   "medio": "NBC Sports",
+   "nota": "Misli’de taraftarlar derbide Beşiktaş’ı galibiyete yakın görüyor! İşte taraftarların derbi tercihleri… - İddaa - Spor Haberleri",
+   "nota_url": "https://www.fanatik.com.tr/iddaa/mislide-taraftarlar-derbide-besiktasi-galibiyete-yakin-goruyor-iste-taraftarlarin-derbi-tercihleri-2646412",
+   "medio": "Fanatik",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "2024",
+   "busquedas": "500+",
+   "nota": "Los 10 pagos que hará Anses en diciembre y a quiénes corresponden",
+   "nota_url": "https://www.ellitoral.com.ar/sociedad/2026-11-30-9-24-0-los-10-pagos-que-hara-anses-en-diciembre-y-a-quienes-corresponden",
+   "medio": "El Litoral | Novedades de Corrientes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "atalanta",
+   "busquedas": "200+",
+   "nota": "Tiago Gabriel is fit as Lecce host Atalanta in Serie A",
+   "nota_url": "https://www.tufutbolero.com/en/news/tiago-gabriel-is-fit-as-lecce-host-atalanta-in-serie-a-73b834",
+   "medio": "Tu Futbolero",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "río paraná",
+   "busquedas": "200+",
+   "nota": "Imágenes satelitales muestran cómo avanza la crecida del Paraná en zona del Delta",
+   "nota_url": "https://ahora.com.ar/sociedad/crecida-rio-parana-avanza-delta-imagenes-satelitales",
+   "medio": "AHORA Entre Ríos",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "river plate vs independiente",
+   "busquedas": "100+",
+   "nota": "River, hoy EN VIVO: las decisiones de Ponzio, lesionados y últimas noticias del lunes 30 de noviembre",
+   "nota_url": "https://www.ole.com.ar/river-plate/river-plate-ultimas-noticias-vivo-lunes-30-noviembre-ponzio-independiente-semifinales-clausura_0_FJ5D2tndCk.html",
+   "medio": "Olé",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "melina brizuela",
+   "busquedas": "500+",
+   "nota": "La estrategia publicitaria detrás del falso casting de Agapornis para anunciar el regreso de su histórica vocalista",
+   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/11/30/la-estrategia-publicitaria-detras-del-falso-casting-de-agapornis-para-anunciar-el-regreso-de-su-historica-vocalista/",
+   "medio": "eltrecetv",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "causa hotesur",
+   "busquedas": "200+",
+   "nota": "Culminaron con la lectura de la elevación a juicio del juez Ercolini",
+   "nota_url": "https://www.lavozdelpueblo.com.ar/culminaron-con-la-lectura-de-la-elevacion-a-juicio-del-juez-ercolini",
+   "medio": "La Voz del Pueblo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lecce - atalanta",
+   "busquedas": "1000+",
+   "nota": "Lecce – Atalanta",
+   "nota_url": "https://uslecce.it/lecce-atalanta-2/",
+   "medio": "US Lecce | Sito Ufficiale",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ucrania",
+   "busquedas": "100+",
+   "nota": "Rutas del petróleo crudo en el mar Negro, 30 Nov 2026: foco en la prima de riesgo",
+   "nota_url": "https://commodity-board.com/la-propuesta-de-alto-el-fuego-en-el-mar-negro-vuelve-a-poner-el-foco-en-las-rutas-del-petroleo-ruso",
+   "medio": "CMB News",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "trabzonspor",
+   "busquedas": "200+",
+   "nota": "İzmir'de kardeşlik horonu!",
+   "nota_url": "https://dokuzeylul.com/izmirde-kardeslik-horonu",
+   "medio": "Boyoz Haber",
    "relevante": false,
    "temas": []
   }
