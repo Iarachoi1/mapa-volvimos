@@ -1,7 +1,49 @@
 {
- "actualizado": "01/12 05:19",
+ "actualizado": "02/12 03:25",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "#MasterChefCelebrity",
+   "url": "https://x.com/search?q=%23MasterChefCelebrity",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#SUPERAMEFRACASADA",
+   "url": "https://x.com/search?q=%23SUPERAMEFRACASADA",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Michael Caine",
+   "url": "https://x.com/search?q=Michael%20Caine",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Charlotte",
+   "url": "https://x.com/search?q=Charlotte",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Grego",
+   "url": "https://x.com/search?q=Grego",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Warren Buffett",
+   "url": "https://x.com/search?q=Warren%20Buffett",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Milito",
+   "url": "https://x.com/search?q=Milito",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "EspaÃ±a",
    "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
@@ -9,98 +51,62 @@
    "temas": []
   },
   {
-   "tema": "PSOE",
-   "url": "https://x.com/search?q=PSOE",
+   "tema": "Alfred",
+   "url": "https://x.com/search?q=Alfred",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Pedro SÃ¡nchez",
-   "url": "https://x.com/search?q=Pedro%20S%C3%83%C2%A1nchez",
+   "tema": "Babymetal",
+   "url": "https://x.com/search?q=Babymetal",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Argentina LNG",
-   "url": "https://x.com/search?q=Argentina%20LNG",
+   "tema": "Racing",
+   "url": "https://x.com/search?q=Racing",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "River",
-   "url": "https://x.com/search?q=River",
+   "tema": "HOY JUEGA BOCA",
+   "url": "https://x.com/search?q=HOY%20JUEGA%20BOCA",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "AfganistÃ¡n",
-   "url": "https://x.com/search?q=Afganist%C3%83%C2%A1n",
+   "tema": "Tonadita",
+   "url": "https://x.com/search?q=Tonadita",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "julian casablancas",
-   "url": "https://x.com/search?q=julian%20casablancas",
+   "tema": "#PersonajesGente",
+   "url": "https://x.com/search?q=%23PersonajesGente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Abascal",
-   "url": "https://x.com/search?q=Abascal",
+   "tema": "Giralt",
+   "url": "https://x.com/search?q=Giralt",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Enner",
-   "url": "https://x.com/search?q=Enner",
+   "tema": "Mastrangelo",
+   "url": "https://x.com/search?q=Mastrangelo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Walt",
-   "url": "https://x.com/search?q=Walt",
+   "tema": "#Grandmasters",
+   "url": "https://x.com/search?q=%23Grandmasters",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ENI y XRG",
-   "url": "https://x.com/search?q=ENI%20y%20XRG",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Taylor",
-   "url": "https://x.com/search?q=Taylor",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "dÃ­a nacional del mate",
-   "url": "https://x.com/search?q=d%C3%83%C2%ADa%20nacional%20del%20mate",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "nÃ©stor pavÃ³n",
-   "url": "https://x.com/search?q=n%C3%83%C2%A9stor%20pav%C3%83%C2%B3n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Palestina",
-   "url": "https://x.com/search?q=Palestina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenLunes",
-   "url": "https://x.com/search?q=%23BuenLunes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lily allen",
-   "url": "https://x.com/search?q=lily%20allen",
+   "tema": "Hugo Curto",
+   "url": "https://x.com/search?q=Hugo%20Curto",
    "relevante": false,
    "temas": []
   },
@@ -111,107 +117,101 @@
    "temas": []
   },
   {
-   "tema": "#elclubdelmoro",
-   "url": "https://x.com/search?q=%23elclubdelmoro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "horacio marÃ­n",
-   "url": "https://x.com/search?q=horacio%20mar%C3%83%C2%ADn",
+   "tema": "Taylor",
+   "url": "https://x.com/search?q=Taylor",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima buenos aires",
-   "busquedas": "100+",
-   "nota": "Clima en Buenos Aires: el pronóstico del tiempo para este lunes 30 de noviembre",
-   "nota_url": "https://www.pagina12.com.ar/2026/11/30/clima-en-buenos-aires-el-pronostico-del-tiempo-para-este-lunes-30-de-noviembre/",
-   "medio": "Página|12",
+   "tema": "trail blazers - timberwolves",
+   "busquedas": "200+",
+   "nota": "Timberwolves Trail Blazers Basketball",
+   "nota_url": "https://www.corsicanadailysun.com/sports/national_sports/timberwolves-trail-blazers-basketball/image_71e1be53-f947-5606-a24f-3aeb86bcf95e.html",
+   "medio": "Corsicana Daily Sun",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pronostico rosario",
-   "busquedas": "200+",
-   "nota": "Hay alerta naranja y amarilla por tormentas y calor extremo para este martes 1° de diciembre: las provincias afectadas",
-   "nota_url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-calor-extremo-para-este-martes-1-de-diciembre-las-nid01122026/",
+   "tema": "charly garcia",
+   "busquedas": "100+",
+   "nota": "Las perlitas de los Personajes del Año: de la primera ausencia de Mirtha Legrand a la aparición estelar de Charly García",
+   "nota_url": "https://www.lanacion.com.ar/espectaculos/las-perlitas-de-los-personajes-del-ano-de-la-primera-ausencia-de-mirtha-legrand-a-la-aparicion-nid02122026/",
    "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima rosario",
-   "busquedas": "200+",
-   "nota": "El tiempo en Rosario: lunes muy caluroso en vísperas de posibles tormentas",
-   "nota_url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-lunes-muy-caluroso-visperas-posibles-tormentas-n10294902.html",
-   "medio": "La Capital",
+   "tema": "masterchef celebrity argentina",
+   "busquedas": "1000+",
+   "nota": "Medida excepcional: Doble pase al balcón y quiénes van a eliminación en MasterChef Celebrity",
+   "nota_url": "https://www.elnueve.com/contenidos/medida-excepcional-doble-pase-al-balcon-y-quienes-van-a-eliminacion-en-masterchef-celebrity_20261201/",
+   "medio": "Canal 9 Televida",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "china suárez",
-   "busquedas": "500+",
-   "nota": "Wanda Nara y Martín Migueles, a pura pasión y a los besos en el jacuzzi: “35 grados”",
-   "nota_url": "https://www.infobae.com/teleshow/2026/11/29/wanda-nara-y-martin-migueles-a-pura-pasion-y-a-los-besos-en-el-jacuzzi-35-grados/",
-   "medio": "Infobae",
+   "tema": "blanco",
+   "busquedas": "100+",
+   "nota": "Tensión en el homenaje a Gustavo Costas: hinchas de Racing insultaron a Diego Milito cuando se retiraba de la sala",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/01/tension-en-el-homenaje-a-gustavo-costas-hinchas-de-racing-insultaron-a-diego-milito-cuando-se-retiraba-de-la-sala/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "kings - pelicans",
-   "busquedas": "200+",
-   "nota": "Zion Williamson scores season-high 34 points",
-   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/zion-williamson-scores-season-high-34-points",
+   "tema": "clima cordoba",
+   "busquedas": "1000+",
+   "nota": "El tiempo para hoy martes 1 de diciembre de 2026",
+   "nota_url": "https://villamariaya.com/el-tiempo/el-tiempo-para-hoy-martes-1-de-diciembre-de-2026_1796072296",
+   "medio": "Villa Maria Ya",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima cordoba capital",
+   "busquedas": "100+",
+   "nota": "Córdoba: ingresa un frente frío y se esperan ráfagas cercanas a los 100 km/h",
+   "nota_url": "https://www.cba24n.com.ar/cordoba/cordoba--ingresa-un-frente-frio-y-se-esperan-rafagas-cercanas-a-los-100-km-h_a6b0f204fcd8da17f035ea087",
+   "medio": "Cba24n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "only murders in the building",
+   "busquedas": "100+",
+   "nota": "Steve Martin & Martin Short Joke They’d Call Selena Gomez to Hide a Body! (Exclusive)",
+   "nota_url": "https://extratv.com/2026/12/01/steve-martin-and-martin-short-joke-they-d-call-selena-gomez-to-hide-a-body-exclusive/",
+   "medio": "Extra",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "dolores teuly",
+   "busquedas": "100+",
+   "nota": "Las fotos de Mauricio Macri con su novia Dolores Teuly en la presentación de su documental",
+   "nota_url": "https://tn.com.ar/show/famosos/2026/12/01/mauricio-macri-fue-junto-a-su-novia-dolores-teuly-a-la-presentacion-de-su-documental-las-fotos-del-evento/",
+   "medio": "TN",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "suns - clippers",
+   "busquedas": "100+",
+   "nota": "Darius Garland scores 28 points in win over Suns",
+   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/darius-garland-scores-28-points-in-win-over-suns",
    "medio": "NBC Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "mi anses",
-   "busquedas": "5000+",
-   "nota": "Cómo saber cuántos años de aportes tenés en la página web de ANSES",
-   "nota_url": "https://www.iprofesional.com/actualidad/470526-como-saber-cuantos-anos-de-aporte-tenes-en-pagina-web-de-anses",
-   "medio": "iProfesional",
+   "tema": "río de la plata",
+   "busquedas": "100+",
+   "nota": "Anuncian suba del río para el jueves en Quilmes",
+   "nota_url": "https://www.eldia.com/quilmes/anuncian-suba-del-rio-para-el-jueves-en-quilmes-quilmes_1796121840",
+   "medio": "Diario El Día de La Plata",
    "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "matías biscay",
-   "busquedas": "1000+",
-   "nota": "Matías Biscay, el histórico ayudante de Marcelo Gallardo, suena para dirigir un club argentino de Primera",
-   "nota_url": "https://www.minutouno.com/deportes/matias-biscay-el-historico-ayudante-marcelo-gallardo-suena-dirigir-un-club-argentino-primera-n6351024",
-   "medio": "MinutoUno",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "transporte",
-   "busquedas": "1000+",
-   "nota": "Con una medida de fuerza en Salta, arranca el mes de plan de lucha de ATE-ANAC en aeropuertos de todo el país",
-   "nota_url": "https://www.datagremial.com/informacion-general/con-una-medida-de-fuerza-en-salta-arranca-el-mes-de-plan-de-lucha-de-ate-anac-en-aeropuertos-de-todo-el-pais-2026113014230",
-   "medio": "Data Gremial",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "la campora",
-   "busquedas": "1000+",
-   "nota": "Sigue la rosca en la Legislatura bonaerense por las apuestas online: hecha la ley, hecha \"la trampa italiana\"",
-   "nota_url": "https://www.letrap.com.ar/conurbano/sigue-la-rosca-la-legislatura-bonaerense-las-apuestas-online-hecha-la-ley-hecha-la-trampa-italiana-n5428634",
-   "medio": "Letra P",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "federico sturzenegger",
-   "busquedas": "200+",
-   "nota": "Federico Sturzenegger reveló cuándo mandarán el acuerdo con EEUU al Congreso y adelantó más desregulaciones",
-   "nota_url": "https://www.fmalpina.com.ar/articulo/federico-sturzenegger-revelo-cuando-mandaran-el-acuerdo-con-eeuu-al-congreso-y-adelanto-mas-desregulaciones.php",
-   "medio": "FM Alpina",
-   "relevante": true,
    "temas": []
   }
  ],
