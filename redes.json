@@ -1,22 +1,16 @@
 {
- "actualizado": "04/12 12:38",
+ "actualizado": "04/12 19:56",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "Spotify",
-   "url": "https://x.com/search?q=Spotify",
+   "tema": "Mercosur",
+   "url": "https://x.com/search?q=Mercosur",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "seokjin",
-   "url": "https://x.com/search?q=seokjin",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Depay",
-   "url": "https://x.com/search?q=Depay",
+   "tema": "Lula",
+   "url": "https://x.com/search?q=Lula",
    "relevante": false,
    "temas": []
   },
@@ -27,50 +21,8 @@
    "temas": []
   },
   {
-   "tema": "Cristian Pereyra",
-   "url": "https://x.com/search?q=Cristian%20Pereyra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Quento",
-   "url": "https://x.com/search?q=Quento",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "RenÃ© Salamanca",
-   "url": "https://x.com/search?q=Ren%C3%83%C2%A9%20Salamanca",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Palermo",
-   "url": "https://x.com/search?q=Palermo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Botafogo",
-   "url": "https://x.com/search?q=Botafogo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "FOPEA",
-   "url": "https://x.com/search?q=FOPEA",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Platense",
-   "url": "https://x.com/search?q=Platense",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "El RENAR",
-   "url": "https://x.com/search?q=El%20RENAR",
+   "tema": "seokjin",
+   "url": "https://x.com/search?q=seokjin",
    "relevante": false,
    "temas": []
   },
@@ -81,14 +33,20 @@
    "temas": []
   },
   {
-   "tema": "#BuenViernes",
-   "url": "https://x.com/search?q=%23BuenViernes",
+   "tema": "RenÃ© Salamanca",
+   "url": "https://x.com/search?q=Ren%C3%83%C2%A9%20Salamanca",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#AntesQueNadie",
-   "url": "https://x.com/search?q=%23AntesQueNadie",
+   "tema": "Depay",
+   "url": "https://x.com/search?q=Depay",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Palermo",
+   "url": "https://x.com/search?q=Palermo",
    "relevante": false,
    "temas": []
   },
@@ -99,8 +57,56 @@
    "temas": []
   },
   {
+   "tema": "Salvia",
+   "url": "https://x.com/search?q=Salvia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Quento",
+   "url": "https://x.com/search?q=Quento",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Bart Johnson",
+   "url": "https://x.com/search?q=Bart%20Johnson",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#PatriaYFamilia",
+   "url": "https://x.com/search?q=%23PatriaYFamilia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenViernes",
+   "url": "https://x.com/search?q=%23BuenViernes",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Novaresio",
    "url": "https://x.com/search?q=Novaresio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "PECOM",
+   "url": "https://x.com/search?q=PECOM",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Troy Bolton",
+   "url": "https://x.com/search?q=Troy%20Bolton",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Spotify",
+   "url": "https://x.com/search?q=Spotify",
    "relevante": false,
    "temas": []
   },
@@ -111,106 +117,100 @@
    "temas": []
   },
   {
-   "tema": "#HAPPYJINDAY",
-   "url": "https://x.com/search?q=%23HAPPYJINDAY",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "PECOM",
-   "url": "https://x.com/search?q=PECOM",
+   "tema": "#GVP2027",
+   "url": "https://x.com/search?q=%23GVP2027",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "edificio",
-   "busquedas": "100+",
-   "nota": "Milagro de la ingenieria: movieron media cuadra a un histórico cuartel de Bomberos en Suiza",
-   "nota_url": "https://tn.com.ar/videos/internacional/2026/12/04/sin-demolicion-y-en-seis-horas-el-impresionante-operativo-para-trasladar-un-edificio-historico-de-500-toneladas-en-suiza/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "empleado público",
+   "tema": "wanda nara",
    "busquedas": "200+",
-   "nota": "La Fiesta del Empleado Público reunió a cientos de trabajadores estatales en Potrero de los Funes",
-   "nota_url": "https://www.datadiario.com/sanluis/la-fiesta-del-empleado-publico-reunio-a-cientos-de-trabajadores-estatales-en-potrero-de-los-funes-20261248460",
-   "medio": "Data Diario",
+   "nota": "Moria Casán y Graciela Alfano hablaron del presente de Wanda Nara: “La figura de Telefe”",
+   "nota_url": "https://www.canalnet.tv/espectaculos/moria-casan-y-graciela-alfano-hablaron-del-presente-de-wanda-nara-la-figura-de-telefe_20261204/",
+   "medio": "Net tv | Aire Fresco",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "incendio",
+   "tema": "hatchback",
+   "busquedas": "100+",
+   "nota": "Chevrolet reveló un nuevo auto eléctrico: nombre histórico, se fabricará en Brasil y llegará a la Argentina en...",
+   "nota_url": "https://parabrisas.perfil.com/noticias/autos/chevrolet-revelo-un-nuevo-auto-electrico-nombre-historico-se-fabricara-en-brasil-y-llegara-a-la-argentina-en-2027.phtml",
+   "medio": "Parabrisas / Perfil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "s&p 500",
+   "busquedas": "100+",
+   "nota": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+   "nota_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "medio": "Yahoo Finance",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de alavés contra rcd espanyol de barcelona",
+   "busquedas": "500+",
+   "nota": "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
+   "nota_url": "https://m.dongqiudi.com/en/news/314576",
+   "medio": "懂球帝",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "vix index",
+   "busquedas": "100+",
+   "nota": "Stock Market Today: December 2, 2026",
+   "nota_url": "https://pro.thestreet.com/stock-market-today/the-sp-500-is-back-above-its-200-dma-prepare-for-a-pullback",
+   "medio": "RealMoney Pro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "alexis mac allister",
    "busquedas": "200+",
-   "nota": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
-   "nota_url": "https://www.clarin.com/sociedad/voraz-incendio-fabrica-malvinas-argentinas-evacuan-empresas-linderas-columna-humo-ve-kilometros_0_RL2JnOKG3N.html",
-   "medio": "Clarin.com",
+   "nota": "Los futbolistas exigen cuatro semanas de vacaciones y poder estar dos sin la vigilancia digital de los clubes",
+   "nota_url": "https://elpais.com/deportes/futbol/2026-12-03/los-futbolistas-exigen-cuatro-semanas-de-vacaciones-y-poder-estar-dos-sin-la-vigilancia-digital-de-los-clubes.html",
+   "medio": "EL PAÍS",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "sarov",
+   "tema": "quiniela vespertina",
+   "busquedas": "100+",
+   "nota": "Quiniela vespertina: conocé los números ganadores de hoy viernes 4 de diciembre.",
+   "nota_url": "https://www.cadena3.com/noticia/sociedad/quiniela-vespertina-conoce-los-numeros-ganadores-de-hoy-viernes-4-de-diciembre_619548",
+   "medio": "Cadena 3 Argentina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "inmigración",
+   "busquedas": "500+",
+   "nota": "El PP y Vox negocian para gobernar España",
+   "nota_url": "https://www.eldia.com/el-mundo/el-pp-y-vox-negocian-para-gobernar-espana-el-mundo_1796359262",
+   "medio": "Diario El Día de La Plata",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rata blanca",
    "busquedas": "200+",
-   "nota": "Five dead at Russian nuclear arms research facility after ammunition explosion",
-   "nota_url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-   "medio": "Reuters",
+   "nota": "MAGOS, ESPADAS Y ARENAS: RATA BLANCA VUELVE AL MOVISTAR",
+   "nota_url": "https://madhouse.com.ar/2026/11/22/magos-espadas-y-arenas-rata-blanca-vuelve-al-movistar/",
+   "medio": "Madhouse",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "javier milei",
-   "busquedas": "1000+",
-   "nota": "Cumbre del Mercosur: Javier Milei y Lula da Silva posaron para la foto oficial, pero no se saludaron",
-   "nota_url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
-   "medio": "La Nación",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "mar del plata",
-   "busquedas": "1000+",
-   "nota": "Megaoperativo y allanamiento en un importante edificio de Mar del Plata",
-   "nota_url": "https://www.0223.com.ar/nota/2026-12-4-9-36-0-megaoperativo-y-allanamiento-en-un-importante-edificio-de-mar-del-plata",
-   "medio": "0223.com.ar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "malí sub-17 - venezuela sub-17",
+   "tema": "bayern vs. paderborn",
    "busquedas": "100+",
-   "nota": "Vinotinto Sub17 enfrenta a Mali en octavos del Mundial de Catar",
-   "nota_url": "https://www.ciudadccs.info/publicacion/54683-vinotinto-sub17-enfrenta-a-mali-en-octavos-del-mundial-de-catar",
-   "medio": "CiudadCCS",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "chris columbus",
-   "busquedas": "100+",
-   "nota": "Ahead of HBO Reboot, 'Harry Potter' Icon Says JK Rowling Controversy Has Damaged the Legacy",
-   "nota_url": "https://movieweb.com/harry-potter-jk-rowling-legacy/",
-   "medio": "MovieWeb",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "faecys",
-   "busquedas": "100+",
-   "nota": "Ya están confirmados los salarios para los cajeros: cuánto cobran los empleados de comercio en diciembre con aumento",
-   "nota_url": "https://www.cronista.com/informacion-gral/ya-estan-confirmados-los-salarios-para-los-cajeros-cuanto-cobran-los-empleados-de-comercio-en-diciembre-con-aumento/",
-   "medio": "El Cronista",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "asunción",
-   "busquedas": "100+",
-   "nota": "La SEN alerta sobre el avance del río y anuncia viviendas temporales para afectados",
-   "nota_url": "https://www.adndigital.com.py/la-sen-alerta-sobre-el-avance-del-rio-y-anuncia-viviendas-temporales-para-afectados/",
-   "medio": "ADN Paraguayo",
+   "nota": "Nah dran",
+   "nota_url": "https://www.scp07.de/Newsarchiv/Nah-dran.html",
+   "medio": "SC Paderborn 07",
    "relevante": false,
    "temas": []
   }
