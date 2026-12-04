@@ -1,10 +1,16 @@
 {
- "actualizado": "03/12 05:34",
+ "actualizado": "04/12 03:56",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Spotify",
    "url": "https://x.com/search?q=Spotify",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "seokjin",
+   "url": "https://x.com/search?q=seokjin",
    "relevante": false,
    "temas": []
   },
@@ -15,26 +21,8 @@
    "temas": []
   },
   {
-   "tema": "Velasco",
-   "url": "https://x.com/search?q=Velasco",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Copa Argentina",
-   "url": "https://x.com/search?q=Copa%20Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Palermo",
-   "url": "https://x.com/search?q=Palermo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Taylor",
-   "url": "https://x.com/search?q=Taylor",
+   "tema": "La UCA",
+   "url": "https://x.com/search?q=La%20UCA",
    "relevante": false,
    "temas": []
   },
@@ -45,20 +33,62 @@
    "temas": []
   },
   {
-   "tema": "Villa",
-   "url": "https://x.com/search?q=Villa",
+   "tema": "Palermo",
+   "url": "https://x.com/search?q=Palermo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Aldosivi",
-   "url": "https://x.com/search?q=Aldosivi",
+   "tema": "#HAPPYJINDAY",
+   "url": "https://x.com/search?q=%23HAPPYJINDAY",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Boca CampeÃ³n",
-   "url": "https://x.com/search?q=Boca%20Campe%C3%83%C2%B3n",
+   "tema": "FOPEA",
+   "url": "https://x.com/search?q=FOPEA",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#HappyBirthdayJin",
+   "url": "https://x.com/search?q=%23HappyBirthdayJin",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Personas con Discapacidad",
+   "url": "https://x.com/search?q=Personas%20con%20Discapacidad",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "DÃ­a Internacional",
+   "url": "https://x.com/search?q=D%C3%83%C2%ADa%20Internacional",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Novaresio",
+   "url": "https://x.com/search?q=Novaresio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "INDEC",
+   "url": "https://x.com/search?q=INDEC",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "PECOM",
+   "url": "https://x.com/search?q=PECOM",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Copa Argentina",
+   "url": "https://x.com/search?q=Copa%20Argentina",
    "relevante": false,
    "temas": []
   },
@@ -69,148 +99,118 @@
    "temas": []
   },
   {
-   "tema": "gracias vasco",
-   "url": "https://x.com/search?q=gracias%20vasco",
+   "tema": "#GVP2027",
+   "url": "https://x.com/search?q=%23GVP2027",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Vazquez",
-   "url": "https://x.com/search?q=Vazquez",
+   "tema": "La CGT",
+   "url": "https://x.com/search?q=La%20CGT",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "#LaPobrezaAvanza",
+   "url": "https://x.com/search?q=%23LaPobrezaAvanza",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Gracias Boca",
-   "url": "https://x.com/search?q=Gracias%20Boca",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Charly",
-   "url": "https://x.com/search?q=Charly",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Flores",
-   "url": "https://x.com/search?q=Flores",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Charlotte",
-   "url": "https://x.com/search?q=Charlotte",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Warren Buffett",
-   "url": "https://x.com/search?q=Warren%20Buffett",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "SIGAN VIENDO",
-   "url": "https://x.com/search?q=SIGAN%20VIENDO",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "PECOM",
-   "url": "https://x.com/search?q=PECOM",
+   "tema": "Miss Venezuela",
+   "url": "https://x.com/search?q=Miss%20Venezuela",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "claudio tapia",
-   "busquedas": "2000+",
-   "nota": "La AFA propuso reemplazar el VAR: cómo funciona el sistema que les permite pedir revisiones a los técnicos",
-   "nota_url": "https://www.ambito.com/deportes/la-afa-propuso-reemplazar-el-var-como-funciona-el-sistema-que-les-permite-pedir-revisiones-los-tecnicos-n6351896",
-   "medio": "Ambito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "beneficios cuenta dni diciembre 2026",
+   "tema": "rockstar games gta vi",
    "busquedas": "100+",
-   "nota": "Cómo ahorrar en las compras de Navidad con las promociones especiales de Cuenta DNI",
-   "nota_url": "https://www.iprofesional.com/actualidad/470786-como-ahorrar-en-las-compras-de-navidad-con-las-promociones-especiales-de-cuenta-dni",
-   "medio": "iProfesional",
+   "nota": "GTA 6: The AI race to clone the world’s biggest video game for PC",
+   "nota_url": "https://journalarta.com/en/2026/11/29/when-gta-coming-pc-6-release-ai-unofficial-versions/",
+   "medio": "JournalArta",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pecom comodoro rivadavia",
-   "busquedas": "500+",
-   "nota": "Cortaron la circulación en Av. Yrigoyen por el siniestro en Parque Industrial",
-   "nota_url": "https://www.elcomodorense.net/cortaron-la-circulacion-en-av-yrigoyen-por-el-siniestro-en-parque-industrial/",
-   "medio": "El Comodorense",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clippers - timberwolves",
+   "tema": "nueva toyota hilux 2027",
    "busquedas": "200+",
-   "nota": "Joan Beringer posts 21/12/4/1/2 line vs. Clippers",
-   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-03/joan-beringer-posts-21-12-4-1-2-line-vs-clippers",
-   "medio": "NBC Sports",
-   "relevante": false,
+   "nota": "“Toyota es la muestra de que se puede importar y producir a la vez”, dijo Milei en el lanzamiento de la nueva Hilux",
+   "nota_url": "https://www.lanacion.com.ar/autos/toyota-es-la-muestra-de-que-se-puede-importar-y-producir-a-la-vez-dijo-milei-en-el-lanzamiento-de-la-nid03122026/",
+   "medio": "La Nación",
+   "relevante": true,
    "temas": []
   },
   {
-   "tema": "city center",
-   "busquedas": "100+",
-   "nota": "LVT Strengthens Seattle-Area Footprint, Hiring Technology Talent to Accelerate Product Innovations in Physical AI",
-   "nota_url": "https://finance.yahoo.com/technology/ai/articles/lvt-strengthens-seattle-area-footprint-140000385.html",
-   "medio": "Yahoo Finance",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "s",
-   "busquedas": "100+",
-   "nota": "Form 8K Silicon Valley Acquisition Corp Unit For: 2 December By Investing.com",
-   "nota_url": "https://uk.investing.com/news/stock-market-news/form-8k-silicon-valley-acquisition-corp-unit-for-2-december-93CH-5014872",
-   "medio": "Investing.com UK",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "camión",
+   "tema": "trail blazers - jazz",
    "busquedas": "500+",
-   "nota": "Secuencia tragica en Ezeiza: un camión mató a tres personas que ayudaban en otro choque",
-   "nota_url": "https://www.infobae.com/sociedad/2026/12/03/secuencia-tragica-en-ezeiza-un-camion-mato-a-tres-personas-que-ayudaban-en-otro-choque/",
-   "medio": "Infobae",
+   "nota": "Deni Avdija News: Sniffs triple-double in win",
+   "nota_url": "https://www.rotowire.com/basketball/headlines/deni-avdija-news-sniffs-triple-double-in-win-542323",
+   "medio": "RotoWire",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "funcionario público",
+   "tema": "monterrey - guadalajara",
+   "busquedas": "1000+",
+   "nota": "Tiene un plan: Matías Almeyda definió la estrategia para eliminar a Chivas y buscar el título de Liga MX",
+   "nota_url": "https://bolavip.com/mx/rayados-monterrey/tiene-un-plan-matias-almeyda-definio-la-estrategia-para-eliminar-a-chivas-y-buscar-el-titulo-de-liga-mx",
+   "medio": "Bolavip México",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "opus dei",
+   "busquedas": "100+",
+   "nota": "Equipo central de safeguarding",
+   "nota_url": "https://opusdei.org/es/article/equipo-central-safeguarding/",
+   "medio": "Opus Dei",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "andy kusnetzoff",
    "busquedas": "200+",
-   "nota": "La respuesta del municipio tras el choque de un funcionario alcoholizado con una camioneta de uso municipal",
-   "nota_url": "https://www.telediariodigital.com.ar/post/la-respuesta-del-municipio-tras-el-choque-de-un-funcionario-alcoholizado-con-una-camioneta-de-uso-mu",
-   "medio": "Imperio Television Canal 13",
+   "nota": "Mario Pergolini buscó a Andy Kusnetzoff para pelear en Párense de Manos y recibió una respuesta inesperada",
+   "nota_url": "https://www.ciudad.com.ar/videos/espectaculos/2026/12/04/mario-pergolini-busco-a-andy-kusnetzoff-para-pelear-en-parense-de-manos-y-recibio-una-respuesta-inesperada/",
+   "medio": "Ciudad Magazine",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "detención",
+   "tema": "adrian suar",
    "busquedas": "100+",
-   "nota": "La noche de la detención de Chaipa7",
-   "nota_url": "https://www.infobae.com/video/sociedad/la-noche-de-la-detencion-de-chaipa7/suoj7AY8/",
-   "medio": "Infobae",
+   "nota": "Netflix: nueve estrenos destacados que llegan en diciembre",
+   "nota_url": "https://www.lacapital.com.ar/zoom/netflix-nueve-estrenos-destacados-que-llegan-diciembre-n10295407.html",
+   "medio": "La Capital",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "brasilerao",
+   "tema": "repartidor",
+   "busquedas": "200+",
+   "nota": "Investigan el misterioso robo de $2.100.000 a un repartidor en Curuzú Cuatiá",
+   "nota_url": "https://www.diarioellibertador.com.ar/investigan-el-misterioso-robo-de-2-100-000-a-un-repartidor-en-curuzu-cuatia/",
+   "medio": "Diario El Libertador de Corrientes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "animal",
+   "busquedas": "200+",
+   "nota": "More than 260 animals die at ranch in southern California amid flood waters",
+   "nota_url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+   "medio": "The Guardian",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "copa mundial de clubes de la fifa",
    "busquedas": "100+",
-   "nota": "Brasileirão com G-7: veja classificados à Libertadores",
-   "nota_url": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/brasileirao-com-g-7-veja-classificados-a-libertadores",
-   "medio": "Band",
+   "nota": "¿Cómo podría afectar a Estudiantes la posible ampliación de cupos para el Mundial de Clubes 2029?",
+   "nota_url": "https://www.infocielo.com/deportes/como-podria-afectar-a-estudiantes-la-ampliacion-de-cupos-para-el-mundial-de-clubes-2029",
+   "medio": "Infocielo",
    "relevante": false,
    "temas": []
   }
