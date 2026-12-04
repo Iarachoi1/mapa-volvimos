@@ -1,5 +1,5 @@
 {
- "actualizado": "04/12 03:56",
+ "actualizado": "04/12 12:38",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,8 +15,8 @@
    "temas": []
   },
   {
-   "tema": "Platense",
-   "url": "https://x.com/search?q=Platense",
+   "tema": "Depay",
+   "url": "https://x.com/search?q=Depay",
    "relevante": false,
    "temas": []
   },
@@ -27,8 +27,20 @@
    "temas": []
   },
   {
-   "tema": "Botafogo",
-   "url": "https://x.com/search?q=Botafogo",
+   "tema": "Cristian Pereyra",
+   "url": "https://x.com/search?q=Cristian%20Pereyra",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Quento",
+   "url": "https://x.com/search?q=Quento",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "RenÃ© Salamanca",
+   "url": "https://x.com/search?q=Ren%C3%83%C2%A9%20Salamanca",
    "relevante": false,
    "temas": []
   },
@@ -39,8 +51,8 @@
    "temas": []
   },
   {
-   "tema": "#HAPPYJINDAY",
-   "url": "https://x.com/search?q=%23HAPPYJINDAY",
+   "tema": "Botafogo",
+   "url": "https://x.com/search?q=Botafogo",
    "relevante": false,
    "temas": []
   },
@@ -51,26 +63,32 @@
    "temas": []
   },
   {
-   "tema": "#HappyBirthdayJin",
-   "url": "https://x.com/search?q=%23HappyBirthdayJin",
+   "tema": "Platense",
+   "url": "https://x.com/search?q=Platense",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Personas con Discapacidad",
-   "url": "https://x.com/search?q=Personas%20con%20Discapacidad",
+   "tema": "El RENAR",
+   "url": "https://x.com/search?q=El%20RENAR",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "DÃ­a Internacional",
-   "url": "https://x.com/search?q=D%C3%83%C2%ADa%20Internacional",
+   "tema": "La Perla",
+   "url": "https://x.com/search?q=La%20Perla",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Novaresio",
-   "url": "https://x.com/search?q=Novaresio",
+   "tema": "#BuenViernes",
+   "url": "https://x.com/search?q=%23BuenViernes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#AntesQueNadie",
+   "url": "https://x.com/search?q=%23AntesQueNadie",
    "relevante": false,
    "temas": []
   },
@@ -81,26 +99,8 @@
    "temas": []
   },
   {
-   "tema": "PECOM",
-   "url": "https://x.com/search?q=PECOM",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Copa Argentina",
-   "url": "https://x.com/search?q=Copa%20Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Montoro",
-   "url": "https://x.com/search?q=Montoro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#GVP2027",
-   "url": "https://x.com/search?q=%23GVP2027",
+   "tema": "Novaresio",
+   "url": "https://x.com/search?q=Novaresio",
    "relevante": false,
    "temas": []
   },
@@ -111,106 +111,106 @@
    "temas": []
   },
   {
-   "tema": "#LaPobrezaAvanza",
-   "url": "https://x.com/search?q=%23LaPobrezaAvanza",
+   "tema": "#HAPPYJINDAY",
+   "url": "https://x.com/search?q=%23HAPPYJINDAY",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Miss Venezuela",
-   "url": "https://x.com/search?q=Miss%20Venezuela",
+   "tema": "PECOM",
+   "url": "https://x.com/search?q=PECOM",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "rockstar games gta vi",
+   "tema": "edificio",
    "busquedas": "100+",
-   "nota": "GTA 6: The AI race to clone the world’s biggest video game for PC",
-   "nota_url": "https://journalarta.com/en/2026/11/29/when-gta-coming-pc-6-release-ai-unofficial-versions/",
-   "medio": "JournalArta",
+   "nota": "Milagro de la ingenieria: movieron media cuadra a un histórico cuartel de Bomberos en Suiza",
+   "nota_url": "https://tn.com.ar/videos/internacional/2026/12/04/sin-demolicion-y-en-seis-horas-el-impresionante-operativo-para-trasladar-un-edificio-historico-de-500-toneladas-en-suiza/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "nueva toyota hilux 2027",
+   "tema": "empleado público",
    "busquedas": "200+",
-   "nota": "“Toyota es la muestra de que se puede importar y producir a la vez”, dijo Milei en el lanzamiento de la nueva Hilux",
-   "nota_url": "https://www.lanacion.com.ar/autos/toyota-es-la-muestra-de-que-se-puede-importar-y-producir-a-la-vez-dijo-milei-en-el-lanzamiento-de-la-nid03122026/",
+   "nota": "La Fiesta del Empleado Público reunió a cientos de trabajadores estatales en Potrero de los Funes",
+   "nota_url": "https://www.datadiario.com/sanluis/la-fiesta-del-empleado-publico-reunio-a-cientos-de-trabajadores-estatales-en-potrero-de-los-funes-20261248460",
+   "medio": "Data Diario",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "incendio",
+   "busquedas": "200+",
+   "nota": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
+   "nota_url": "https://www.clarin.com/sociedad/voraz-incendio-fabrica-malvinas-argentinas-evacuan-empresas-linderas-columna-humo-ve-kilometros_0_RL2JnOKG3N.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "sarov",
+   "busquedas": "200+",
+   "nota": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+   "nota_url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+   "medio": "Reuters",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "javier milei",
+   "busquedas": "1000+",
+   "nota": "Cumbre del Mercosur: Javier Milei y Lula da Silva posaron para la foto oficial, pero no se saludaron",
+   "nota_url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
    "medio": "La Nación",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "trail blazers - jazz",
-   "busquedas": "500+",
-   "nota": "Deni Avdija News: Sniffs triple-double in win",
-   "nota_url": "https://www.rotowire.com/basketball/headlines/deni-avdija-news-sniffs-triple-double-in-win-542323",
-   "medio": "RotoWire",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "monterrey - guadalajara",
+   "tema": "mar del plata",
    "busquedas": "1000+",
-   "nota": "Tiene un plan: Matías Almeyda definió la estrategia para eliminar a Chivas y buscar el título de Liga MX",
-   "nota_url": "https://bolavip.com/mx/rayados-monterrey/tiene-un-plan-matias-almeyda-definio-la-estrategia-para-eliminar-a-chivas-y-buscar-el-titulo-de-liga-mx",
-   "medio": "Bolavip México",
+   "nota": "Megaoperativo y allanamiento en un importante edificio de Mar del Plata",
+   "nota_url": "https://www.0223.com.ar/nota/2026-12-4-9-36-0-megaoperativo-y-allanamiento-en-un-importante-edificio-de-mar-del-plata",
+   "medio": "0223.com.ar",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "opus dei",
+   "tema": "malí sub-17 - venezuela sub-17",
    "busquedas": "100+",
-   "nota": "Equipo central de safeguarding",
-   "nota_url": "https://opusdei.org/es/article/equipo-central-safeguarding/",
-   "medio": "Opus Dei",
+   "nota": "Vinotinto Sub17 enfrenta a Mali en octavos del Mundial de Catar",
+   "nota_url": "https://www.ciudadccs.info/publicacion/54683-vinotinto-sub17-enfrenta-a-mali-en-octavos-del-mundial-de-catar",
+   "medio": "CiudadCCS",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "andy kusnetzoff",
-   "busquedas": "200+",
-   "nota": "Mario Pergolini buscó a Andy Kusnetzoff para pelear en Párense de Manos y recibió una respuesta inesperada",
-   "nota_url": "https://www.ciudad.com.ar/videos/espectaculos/2026/12/04/mario-pergolini-busco-a-andy-kusnetzoff-para-pelear-en-parense-de-manos-y-recibio-una-respuesta-inesperada/",
-   "medio": "Ciudad Magazine",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "adrian suar",
+   "tema": "chris columbus",
    "busquedas": "100+",
-   "nota": "Netflix: nueve estrenos destacados que llegan en diciembre",
-   "nota_url": "https://www.lacapital.com.ar/zoom/netflix-nueve-estrenos-destacados-que-llegan-diciembre-n10295407.html",
-   "medio": "La Capital",
+   "nota": "Ahead of HBO Reboot, 'Harry Potter' Icon Says JK Rowling Controversy Has Damaged the Legacy",
+   "nota_url": "https://movieweb.com/harry-potter-jk-rowling-legacy/",
+   "medio": "MovieWeb",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "repartidor",
-   "busquedas": "200+",
-   "nota": "Investigan el misterioso robo de $2.100.000 a un repartidor en Curuzú Cuatiá",
-   "nota_url": "https://www.diarioellibertador.com.ar/investigan-el-misterioso-robo-de-2-100-000-a-un-repartidor-en-curuzu-cuatia/",
-   "medio": "Diario El Libertador de Corrientes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "animal",
-   "busquedas": "200+",
-   "nota": "More than 260 animals die at ranch in southern California amid flood waters",
-   "nota_url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-   "medio": "The Guardian",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "copa mundial de clubes de la fifa",
+   "tema": "faecys",
    "busquedas": "100+",
-   "nota": "¿Cómo podría afectar a Estudiantes la posible ampliación de cupos para el Mundial de Clubes 2029?",
-   "nota_url": "https://www.infocielo.com/deportes/como-podria-afectar-a-estudiantes-la-ampliacion-de-cupos-para-el-mundial-de-clubes-2029",
-   "medio": "Infocielo",
+   "nota": "Ya están confirmados los salarios para los cajeros: cuánto cobran los empleados de comercio en diciembre con aumento",
+   "nota_url": "https://www.cronista.com/informacion-gral/ya-estan-confirmados-los-salarios-para-los-cajeros-cuanto-cobran-los-empleados-de-comercio-en-diciembre-con-aumento/",
+   "medio": "El Cronista",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "asunción",
+   "busquedas": "100+",
+   "nota": "La SEN alerta sobre el avance del río y anuncia viviendas temporales para afectados",
+   "nota_url": "https://www.adndigital.com.py/la-sen-alerta-sobre-el-avance-del-rio-y-anuncia-viviendas-temporales-para-afectados/",
+   "medio": "ADN Paraguayo",
    "relevante": false,
    "temas": []
   }
