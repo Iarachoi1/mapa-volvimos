@@ -1,5 +1,5 @@
 {
- "actualizado": "04/12 19:56",
+ "actualizado": "05/12 01:01",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,14 +15,20 @@
    "temas": []
   },
   {
-   "tema": "La UCA",
-   "url": "https://x.com/search?q=La%20UCA",
+   "tema": "#MasterChefJunior",
+   "url": "https://x.com/search?q=%23MasterChefJunior",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "seokjin",
-   "url": "https://x.com/search?q=seokjin",
+   "tema": "#WilliamEstConcertD1",
+   "url": "https://x.com/search?q=%23WilliamEstConcertD1",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "La UCA",
+   "url": "https://x.com/search?q=La%20UCA",
    "relevante": false,
    "temas": []
   },
@@ -45,15 +51,33 @@
    "temas": []
   },
   {
+   "tema": "INDEC",
+   "url": "https://x.com/search?q=INDEC",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "seokjin",
+   "url": "https://x.com/search?q=seokjin",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gran Rex",
+   "url": "https://x.com/search?q=Gran%20Rex",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Palermo",
    "url": "https://x.com/search?q=Palermo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "INDEC",
-   "url": "https://x.com/search?q=INDEC",
-   "relevante": true,
+   "tema": "Bitcoin",
+   "url": "https://x.com/search?q=Bitcoin",
+   "relevante": false,
    "temas": []
   },
   {
@@ -63,8 +87,8 @@
    "temas": []
   },
   {
-   "tema": "Quento",
-   "url": "https://x.com/search?q=Quento",
+   "tema": "Camille",
+   "url": "https://x.com/search?q=Camille",
    "relevante": false,
    "temas": []
   },
@@ -75,26 +99,8 @@
    "temas": []
   },
   {
-   "tema": "#PatriaYFamilia",
-   "url": "https://x.com/search?q=%23PatriaYFamilia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenViernes",
-   "url": "https://x.com/search?q=%23BuenViernes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Novaresio",
-   "url": "https://x.com/search?q=Novaresio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "PECOM",
-   "url": "https://x.com/search?q=PECOM",
+   "tema": "Quento",
+   "url": "https://x.com/search?q=Quento",
    "relevante": false,
    "temas": []
   },
@@ -105,112 +111,106 @@
    "temas": []
   },
   {
-   "tema": "Spotify",
-   "url": "https://x.com/search?q=Spotify",
+   "tema": "#ArgentinaWantsZB1",
+   "url": "https://x.com/search?q=%23ArgentinaWantsZB1",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "La CGT",
-   "url": "https://x.com/search?q=La%20CGT",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "#GVP2027",
-   "url": "https://x.com/search?q=%23GVP2027",
+   "tema": "#BuenViernes",
+   "url": "https://x.com/search?q=%23BuenViernes",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "wanda nara",
+   "tema": "nueva variante covid",
+   "busquedas": "100+",
+   "nota": "La nueva variante \"perijove\" de covid-19 impulsa un aumento de casos en EE.UU.",
+   "nota_url": "https://cnnespanol.cnn.com/2026/12/02/salud/coronavirus-variante-salud-trax",
+   "medio": "CNN en Español",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lockheed martin f-16 fighting falcon",
    "busquedas": "200+",
-   "nota": "Moria Casán y Graciela Alfano hablaron del presente de Wanda Nara: “La figura de Telefe”",
-   "nota_url": "https://www.canalnet.tv/espectaculos/moria-casan-y-graciela-alfano-hablaron-del-presente-de-wanda-nara-la-figura-de-telefe_20261204/",
-   "medio": "Net tv | Aire Fresco",
+   "nota": "Trump Takes Stage To Brag About Devastating Iran's Military — Right After F-16 Goes Down",
+   "nota_url": "https://sg.news.yahoo.com/trump-takes-stage-brag-devastating-014102827.html",
+   "medio": "Yahoo News Singapore",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "hatchback",
+   "tema": "haedo",
    "busquedas": "100+",
-   "nota": "Chevrolet reveló un nuevo auto eléctrico: nombre histórico, se fabricará en Brasil y llegará a la Argentina en...",
-   "nota_url": "https://parabrisas.perfil.com/noticias/autos/chevrolet-revelo-un-nuevo-auto-electrico-nombre-historico-se-fabricara-en-brasil-y-llegara-a-la-argentina-en-2027.phtml",
-   "medio": "Parabrisas / Perfil",
+   "nota": "Abrió un outlet en Haedo con más de 50 marcas: dónde queda y cuándo se inauguró",
+   "nota_url": "https://tn.com.ar/general/2026/12/03/mas-de-50-marcas-y-formato-outlet-asi-es-el-nuevo-shopping-que-abrio-en-el-oeste-del-conurbano-bonaerense/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "s&p 500",
-   "busquedas": "100+",
-   "nota": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
-   "nota_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-   "medio": "Yahoo Finance",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "posiciones de alavés contra rcd espanyol de barcelona",
+   "tema": "marcelo palacios",
    "busquedas": "500+",
-   "nota": "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
-   "nota_url": "https://m.dongqiudi.com/en/news/314576",
-   "medio": "懂球帝",
+   "nota": "Otro día perdido: Marcelo Palacios contó cómo pasó de pesar 180 kilos a 112",
+   "nota_url": "https://www.eltrecetv.com.ar/videos/otro-dia-perdido/2026/12/05/otro-dia-perdido-marcelo-palacios-conto-como-paso-de-pesar-180-kilos-a-112/",
+   "medio": "eltrecetv",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "vix index",
-   "busquedas": "100+",
-   "nota": "Stock Market Today: December 2, 2026",
-   "nota_url": "https://pro.thestreet.com/stock-market-today/the-sp-500-is-back-above-its-200-dma-prepare-for-a-pullback",
-   "medio": "RealMoney Pro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "alexis mac allister",
-   "busquedas": "200+",
-   "nota": "Los futbolistas exigen cuatro semanas de vacaciones y poder estar dos sin la vigilancia digital de los clubes",
-   "nota_url": "https://elpais.com/deportes/futbol/2026-12-03/los-futbolistas-exigen-cuatro-semanas-de-vacaciones-y-poder-estar-dos-sin-la-vigilancia-digital-de-los-clubes.html",
-   "medio": "EL PAÍS",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela vespertina",
-   "busquedas": "100+",
-   "nota": "Quiniela vespertina: conocé los números ganadores de hoy viernes 4 de diciembre.",
-   "nota_url": "https://www.cadena3.com/noticia/sociedad/quiniela-vespertina-conoce-los-numeros-ganadores-de-hoy-viernes-4-de-diciembre_619548",
-   "medio": "Cadena 3 Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "inmigración",
+   "tema": "alud",
    "busquedas": "500+",
-   "nota": "El PP y Vox negocian para gobernar España",
-   "nota_url": "https://www.eldia.com/el-mundo/el-pp-y-vox-negocian-para-gobernar-espana-el-mundo_1796359262",
-   "medio": "Diario El Día de La Plata",
+   "nota": "Nepal declara oficialmente la muerte de casi 4.000 personas dadas por desaparecidas tras la riada de agosto",
+   "nota_url": "https://www.infobae.com/america/agencias/2026/12/03/nepal-declara-oficialmente-la-muerte-de-casi-4000-personas-dadas-por-desaparecidas-tras-la-riada-de-agosto/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "rata blanca",
-   "busquedas": "200+",
-   "nota": "MAGOS, ESPADAS Y ARENAS: RATA BLANCA VUELVE AL MOVISTAR",
-   "nota_url": "https://madhouse.com.ar/2026/11/22/magos-espadas-y-arenas-rata-blanca-vuelve-al-movistar/",
-   "medio": "Madhouse",
+   "tema": "mavericks - spurs",
+   "busquedas": "1000+",
+   "nota": "Spurs have won 7 in a row against the Mavs. It's their …",
+   "nota_url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/spurs-have-won-7-in-a-row-against-the-mavs-its-their/93093641007/",
+   "medio": "HoopsHype",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "bayern vs. paderborn",
+   "tema": "universitario - sport huancayo",
+   "busquedas": "1000+",
+   "nota": "Universitario vs. Sportivo Huanacayo, EN VIVO: dónde verlo por TV y cómo seguirlo ONLINE",
+   "nota_url": "https://www.tycsports.com/peru/futbol-de-peru/universitario-vs-sportivo-huanacayo-en-vivo-donde-ver-por-tv-y-online-id773694.html",
+   "medio": "TyC Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "torneo de reserva",
+   "busquedas": "1000+",
+   "nota": "¡Enorme! Talleres goleó 4-1 a River en una Boutique repleta y es finalista del Clausura de Reserva",
+   "nota_url": "https://www.lavoz.com.ar/deportes/reserva-talleres-va-final-river-horario-transmision-ingresar-boutique_0_M4bMpiOGYa.html",
+   "medio": "La Voz del Interior",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "beca progresar",
    "busquedas": "100+",
-   "nota": "Nah dran",
-   "nota_url": "https://www.scp07.de/Newsarchiv/Nah-dran.html",
-   "medio": "SC Paderborn 07",
+   "nota": "Beca Progresar de Rosario a la UBA: cuánto cuesta ir a la facultad hoy",
+   "nota_url": "https://www.eldestapeweb.com/sociedad/beca-progresar-rosario-uba-cuanto-cuesta-ir-facultad-hoy-2026124161911",
+   "medio": "El Destape",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "test",
+   "busquedas": "200+",
+   "nota": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
+   "nota_url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
+   "medio": "CBS News",
    "relevante": false,
    "temas": []
   }
