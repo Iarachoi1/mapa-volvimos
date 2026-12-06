@@ -1,10 +1,10 @@
 {
- "actualizado": "05/12 23:54",
+ "actualizado": "06/12 08:14",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "Mercosur",
-   "url": "https://x.com/search?q=Mercosur",
+   "tema": "Dunne",
+   "url": "https://x.com/search?q=Dunne",
    "relevante": false,
    "temas": []
   },
@@ -15,8 +15,32 @@
    "temas": []
   },
   {
-   "tema": "Rosario",
-   "url": "https://x.com/search?q=Rosario",
+   "tema": "Mercosur",
+   "url": "https://x.com/search?q=Mercosur",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenDomingo",
+   "url": "https://x.com/search?q=%23BuenDomingo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#WilliamEstConcertD2",
+   "url": "https://x.com/search?q=%23WilliamEstConcertD2",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#TuiterWrapped",
+   "url": "https://x.com/search?q=%23TuiterWrapped",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Tsolov",
+   "url": "https://x.com/search?q=Tsolov",
    "relevante": false,
    "temas": []
   },
@@ -27,8 +51,8 @@
    "temas": []
   },
   {
-   "tema": "#PodemosHablar",
-   "url": "https://x.com/search?q=%23PodemosHablar",
+   "tema": "Feliz Domingo",
+   "url": "https://x.com/search?q=Feliz%20Domingo",
    "relevante": false,
    "temas": []
   },
@@ -39,44 +63,8 @@
    "temas": []
   },
   {
-   "tema": "#WilliamEstConcertD1",
-   "url": "https://x.com/search?q=%23WilliamEstConcertD1",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Milo J",
-   "url": "https://x.com/search?q=Milo%20J",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Aldao",
-   "url": "https://x.com/search?q=Aldao",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#integracionrussellista",
-   "url": "https://x.com/search?q=%23integracionrussellista",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Portillo",
-   "url": "https://x.com/search?q=Portillo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Coventry",
-   "url": "https://x.com/search?q=Coventry",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gran Rex",
-   "url": "https://x.com/search?q=Gran%20Rex",
+   "tema": "Rosario",
+   "url": "https://x.com/search?q=Rosario",
    "relevante": false,
    "temas": []
   },
@@ -87,32 +75,32 @@
    "temas": []
   },
   {
-   "tema": "#AbuDhabiGP",
-   "url": "https://x.com/search?q=%23AbuDhabiGP",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bitcoin",
-   "url": "https://x.com/search?q=Bitcoin",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Fortnite",
    "url": "https://x.com/search?q=Fortnite",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Manchester United",
-   "url": "https://x.com/search?q=Manchester%20United",
+   "tema": "Coventry",
+   "url": "https://x.com/search?q=Coventry",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Hadjar",
-   "url": "https://x.com/search?q=Hadjar",
+   "tema": "#TheGrimLoverEP2",
+   "url": "https://x.com/search?q=%23TheGrimLoverEP2",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Aldao",
+   "url": "https://x.com/search?q=Aldao",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gran Rex",
+   "url": "https://x.com/search?q=Gran%20Rex",
    "relevante": false,
    "temas": []
   },
@@ -121,96 +109,108 @@
    "url": "https://x.com/search?q=THE%20GRIM%20LOVER%20CHAPTER%202",
    "relevante": false,
    "temas": []
+  },
+  {
+   "tema": "Pied Piper",
+   "url": "https://x.com/search?q=Pied%20Piper",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Bitcoin",
+   "url": "https://x.com/search?q=Bitcoin",
+   "relevante": false,
+   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "terremoto",
-   "busquedas": "200+",
-   "nota": "Temblor en EE.UU. EN VIVO hoy, sábado 5 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
-   "nota_url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-sabado-5-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/",
-   "medio": "El Comercio Perú",
+   "tema": "clima",
+   "busquedas": "50000+",
+   "nota": "Domingo inestable en el AMBA: a qué hora podría llover y cómo seguirá el clima durante el fin de semana largo",
+   "nota_url": "https://www.infobae.com/sociedad/2026/12/06/domingo-inestable-en-el-amba-a-que-hora-podria-llover-y-como-seguira-el-clima-durante-el-fin-de-semana-largo/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "dune",
-   "busquedas": "100+",
-   "nota": "‘Dune: Part Three’ Berlin Premiere Photos: Zendaya, Anya Taylor-Joy, Timothée Chalamet, Florence Pugh & More",
-   "nota_url": "https://deadline.com/gallery/dune-part-three-berlin-photos-zendaya-timothee/",
-   "medio": "Deadline",
+   "tema": "weather",
+   "busquedas": "200+",
+   "nota": "Bills vs. Patriots Best NFL Prop Bets and Anytime Touchdown Scorer Picks for NFL Week 13 (Allen Interception?)",
+   "nota_url": "https://www.si.com/betting/bills-vs-patriots-best-nfl-prop-bets-and-anytime-touchdown-scorer-picks-for-nfl-week-13-allen-interception-01m8zahxba0e",
+   "medio": "Sports Illustrated",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "máximo kirchner",
-   "busquedas": "200+",
-   "nota": "Máximo Kirchner marcó la cancha rumbo a 2027: pidió definir los primeros decretos y la auditoría al RIGI",
-   "nota_url": "https://www.eldia.com/politica-y-economia/maximo-kirchner-marco-la-cancha-rumbo-a-2027-pidio-definir-los-primeros-decretos-y-la-auditoria-al-rigi-politica-y-economia_1796513274",
-   "medio": "Diario El Día de La Plata",
+   "tema": "colisión",
+   "busquedas": "500+",
+   "nota": "Accidente fatal entre un colectivo y un auto en Ugarteche: murió una mujer",
+   "nota_url": "https://www.diariouno.com.ar/policiales/accidente-fatal-un-colectivo-y-un-auto-ugarteche-hay-al-menos-un-muerto-n1623108",
+   "medio": "Diario UNO",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "clima san luis",
-   "busquedas": "200+",
-   "nota": "Clima en San Luis hoy viernes 4 de diciembre: cielo cubierto y temperatura templada",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/04/clima-en-san-luis-hoy-viernes-4-de-diciembre-cielo-cubierto-y-temperatura-templada/",
+   "tema": "grilla de partida f1",
+   "busquedas": "1000+",
+   "nota": "La Máxima despide su temporada en Abu Dhabi",
+   "nota_url": "https://www.pagina12.com.ar/2026/12/05/la-maxima-despide-su-temporada-en-abu-dhabi/",
+   "medio": "Página|12",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "dolar hoy binance",
+   "busquedas": "500+",
+   "nota": "Dólar Binance en Venezuela hoy: 1059.71 bolívares, brecha de 13.95%",
+   "nota_url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-10/",
+   "medio": "Criptotendencias",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "a",
+   "busquedas": "100+",
+   "nota": "Chuck Schumer says he will not seek re-election in 2028",
+   "nota_url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+   "medio": "NBC News",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "marlon",
+   "busquedas": "100+",
+   "nota": "Marlon Debunks Death Hoax After Lacy Prank Upsets His Family",
+   "nota_url": "https://www.suaralandak.co.id/en/marlon-lacy-death-hoax-tiktok",
+   "medio": "www.suaralandak.co.id",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ucrania",
+   "busquedas": "100+",
+   "nota": "Un dron ruso atacó a civiles en Zaporiyia",
+   "nota_url": "https://tn.com.ar/videos/internacional/2026/12/05/brutal-ataque-en-ucrania-un-dron-exploto-junto-a-un-grupo-de-personas-que-posaba-frente-a-un-arbol-de-navidad-y-dejo-5-heridos/",
    "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "cloud gaming",
+   "tema": "loto plus hoy",
    "busquedas": "100+",
-   "nota": "AMD RDNA 5 and the AT0 chip is being created for the Xbox Cloud Gaming service",
-   "nota_url": "https://en.gamegpu.com/news/zhelezo/amd-rdna-5-i-chip-at0-sozdayut-radi-oblachnogo-servisa-xbox-cloud-gaming",
-   "medio": "GameGPU",
+   "nota": "Los pozos principales quedaron vacantes en el sorteo del Loto Plus",
+   "nota_url": "https://www.noticiasnet.com.ar/noticias/2026/12/03/237911-los-pozos-principales-quedaron-vacantes-en-el-sorteo-del-loto-plus",
+   "medio": "NoticiasNet",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "talleres vs river plate",
-   "busquedas": "100+",
-   "nota": "Todo sobre la Final",
-   "nota_url": "https://www.ligaprofesional.ar/notas/proyeccion/2026/12/04/todo-sobre-la-final-3/",
-   "medio": "Liga Profesional de Fútbol",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "nacional",
-   "busquedas": "200+",
-   "nota": "Un proyecto nacional",
-   "nota_url": "https://www.perfil.com/columnistas/un-proyecto-nacional-a26tr0A2EAvx",
-   "medio": "Perfil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "chicago med",
-   "busquedas": "100+",
-   "nota": "Dolor en Hollywood: murió la actriz que conquistó al público en Chicago Med y The Wire",
-   "nota_url": "https://www.c5n.com/ratingcero/dolor-hollywood-murio-la-actriz-que-conquisto-al-publico-chicago-med-y-the-wire-n256236",
-   "medio": "C5N",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "excursión",
-   "busquedas": "2000+",
-   "nota": "Con drones, perros rastreadores y unos 50 efectivos buscan a la turista en el cerro Calafate",
-   "nota_url": "https://ahoracalafate.com.ar/contenido/59814/con-drones-perros-rastreadores-y-unos-50-efectivos-buscan-a-la-turista-en-el-cer",
-   "medio": "Ahora Calafate",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "plottier",
-   "busquedas": "200+",
-   "nota": "Murió un hombre que cayó en auto al río Limay en Plottier: qué se sabe",
-   "nota_url": "https://www.rionegro.com.ar/sociedad/un-hombre-cayo-en-un-auto-al-rio-limay-de-plottier-intenso-operativo-con-equipos-de-rescate-4826951/",
-   "medio": "Diario Río Negro",
+   "tema": "cruz azul - toluca",
+   "busquedas": "1000+",
+   "nota": "El itinerario de Toluca: ¿Cuándo y cómo viaja el resto del plantel a Qatar?",
+   "nota_url": "https://www.espn.com.ar/futbol/mexico/nota/_/id/17606994/toluca-cuando-viajan-jugadores-qatar-semifinal-cruz-azul",
+   "medio": "ESPN Argentina",
    "relevante": false,
    "temas": []
   }
