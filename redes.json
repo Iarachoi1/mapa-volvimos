@@ -1,10 +1,22 @@
 {
- "actualizado": "05/12 18:42",
+ "actualizado": "05/12 23:54",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Mercosur",
    "url": "https://x.com/search?q=Mercosur",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#YoLoVuelvoAVotar",
+   "url": "https://x.com/search?q=%23YoLoVuelvoAVotar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Rosario",
+   "url": "https://x.com/search?q=Rosario",
    "relevante": false,
    "temas": []
   },
@@ -15,8 +27,14 @@
    "temas": []
   },
   {
-   "tema": "Drake",
-   "url": "https://x.com/search?q=Drake",
+   "tema": "#PodemosHablar",
+   "url": "https://x.com/search?q=%23PodemosHablar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Roberto Salvarezza",
+   "url": "https://x.com/search?q=Roberto%20Salvarezza",
    "relevante": false,
    "temas": []
   },
@@ -27,8 +45,26 @@
    "temas": []
   },
   {
-   "tema": "Fortnite",
-   "url": "https://x.com/search?q=Fortnite",
+   "tema": "Milo J",
+   "url": "https://x.com/search?q=Milo%20J",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Aldao",
+   "url": "https://x.com/search?q=Aldao",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#integracionrussellista",
+   "url": "https://x.com/search?q=%23integracionrussellista",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Portillo",
+   "url": "https://x.com/search?q=Portillo",
    "relevante": false,
    "temas": []
   },
@@ -39,8 +75,14 @@
    "temas": []
   },
   {
-   "tema": "Ian Garry",
-   "url": "https://x.com/search?q=Ian%20Garry",
+   "tema": "Gran Rex",
+   "url": "https://x.com/search?q=Gran%20Rex",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Drake",
+   "url": "https://x.com/search?q=Drake",
    "relevante": false,
    "temas": []
   },
@@ -51,38 +93,20 @@
    "temas": []
   },
   {
-   "tema": "Manchester United",
-   "url": "https://x.com/search?q=Manchester%20United",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Jones",
-   "url": "https://x.com/search?q=Jones",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gavi",
-   "url": "https://x.com/search?q=Gavi",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Bitcoin",
    "url": "https://x.com/search?q=Bitcoin",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Token",
-   "url": "https://x.com/search?q=Token",
+   "tema": "Fortnite",
+   "url": "https://x.com/search?q=Fortnite",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#UFCSaudiArabia",
-   "url": "https://x.com/search?q=%23UFCSaudiArabia",
+   "tema": "Manchester United",
+   "url": "https://x.com/search?q=Manchester%20United",
    "relevante": false,
    "temas": []
   },
@@ -93,124 +117,100 @@
    "temas": []
   },
   {
-   "tema": "Pochettino",
-   "url": "https://x.com/search?q=Pochettino",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pied Piper",
-   "url": "https://x.com/search?q=Pied%20Piper",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gran Rex",
-   "url": "https://x.com/search?q=Gran%20Rex",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Old Trafford",
-   "url": "https://x.com/search?q=Old%20Trafford",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Sir Oscar",
-   "url": "https://x.com/search?q=Sir%20Oscar",
+   "tema": "THE GRIM LOVER CHAPTER 2",
+   "url": "https://x.com/search?q=THE%20GRIM%20LOVER%20CHAPTER%202",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "ldu quito - independiente del valle",
+   "tema": "terremoto",
    "busquedas": "200+",
-   "nota": "El Aucas y Liga de Quito luchan por el último pasaje a la Copa Libertadores 2027",
-   "nota_url": "https://www.infobae.com/america/agencias/2026/12/04/el-aucas-y-liga-de-quito-luchan-por-el-ultimo-pasaje-a-la-copa-libertadores-2027/",
-   "medio": "Infobae",
+   "nota": "Temblor en EE.UU. EN VIVO hoy, sábado 5 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
+   "nota_url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-sabado-5-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/",
+   "medio": "El Comercio Perú",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "dune",
+   "busquedas": "100+",
+   "nota": "‘Dune: Part Three’ Berlin Premiere Photos: Zendaya, Anya Taylor-Joy, Timothée Chalamet, Florence Pugh & More",
+   "nota_url": "https://deadline.com/gallery/dune-part-three-berlin-photos-zendaya-timothee/",
+   "medio": "Deadline",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "máximo kirchner",
+   "busquedas": "200+",
+   "nota": "Máximo Kirchner marcó la cancha rumbo a 2027: pidió definir los primeros decretos y la auditoría al RIGI",
+   "nota_url": "https://www.eldia.com/politica-y-economia/maximo-kirchner-marco-la-cancha-rumbo-a-2027-pidio-definir-los-primeros-decretos-y-la-auditoria-al-rigi-politica-y-economia_1796513274",
+   "medio": "Diario El Día de La Plata",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "teto medina",
+   "tema": "clima san luis",
    "busquedas": "200+",
-   "nota": "Teto Medina habló de su lucha contra el cáncer de colon: “Hay que escuchar al cuerpo”",
-   "nota_url": "https://la100.cienradios.com/espectaculos/teto-medina-hablo-de-su-lucha-contra-el-cancer-de-colon-hay-que-escuchar-al-cuerpo/",
-   "medio": "La 100",
+   "nota": "Clima en San Luis hoy viernes 4 de diciembre: cielo cubierto y temperatura templada",
+   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/04/clima-en-san-luis-hoy-viernes-4-de-diciembre-cielo-cubierto-y-temperatura-templada/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "club atlético rosario central",
-   "busquedas": "200+",
-   "nota": "Duelo de semifinales en el Gigante",
-   "nota_url": "https://rosariocentral.com/noticia/duelo-de-semifinales-en-el-gigante/",
-   "medio": "Rosario Central",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "el calafate",
+   "tema": "cloud gaming",
    "busquedas": "100+",
-   "nota": "Soledad Lezcano Díaz",
-   "nota_url": "https://www.eldiarionuevodia.com.ar/tema/soledad-lezcano-diaz/",
-   "medio": "Diario Nuevo Día",
+   "nota": "AMD RDNA 5 and the AT0 chip is being created for the Xbox Cloud Gaming service",
+   "nota_url": "https://en.gamegpu.com/news/zhelezo/amd-rdna-5-i-chip-at0-sozdayut-radi-oblachnogo-servisa-xbox-cloud-gaming",
+   "medio": "GameGPU",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "milei en rosario",
-   "busquedas": "200+",
-   "nota": "Javier Milei desembarca en Rosario y activa el armado libertario con la mira puesta en 2027",
-   "nota_url": "https://www.ambito.com/politica/javier-milei-desembarca-rosario-y-activa-el-armado-libertario-la-mira-puesta-2027-n6352898",
-   "medio": "Ambito",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "pronostico bahia blanca",
+   "tema": "talleres vs river plate",
    "busquedas": "100+",
-   "nota": "Se anticipa un fin de semana nublado y con calor",
-   "nota_url": "https://www.labrujula24.com/notas/2026/12/04/se-anticipa-un-fin-de-semana-nublado-y-con-calor-n534168/",
-   "medio": "La Brújula 24",
+   "nota": "Todo sobre la Final",
+   "nota_url": "https://www.ligaprofesional.ar/notas/proyeccion/2026/12/04/todo-sobre-la-final-3/",
+   "medio": "Liga Profesional de Fútbol",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "dólar blue hoy",
+   "tema": "nacional",
+   "busquedas": "200+",
+   "nota": "Un proyecto nacional",
+   "nota_url": "https://www.perfil.com/columnistas/un-proyecto-nacional-a26tr0A2EAvx",
+   "medio": "Perfil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "chicago med",
    "busquedas": "100+",
-   "nota": "Así cerró el dólar en bancos, blue y MEP este viernes 4 de diciembre",
-   "nota_url": "https://www.ellitoral.com/economia/cerro-dolar-bancos-argentinos-viernes-4-diciembre-2026-blue-mep_0_EtAtBwLOq2.html",
-   "medio": "El Litoral",
+   "nota": "Dolor en Hollywood: murió la actriz que conquistó al público en Chicago Med y The Wire",
+   "nota_url": "https://www.c5n.com/ratingcero/dolor-hollywood-murio-la-actriz-que-conquisto-al-publico-chicago-med-y-the-wire-n256236",
+   "medio": "C5N",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "israel adesanya",
-   "busquedas": "500+",
-   "nota": "Shara Magomedov vs Israel Adesanya Prediction | UFC",
-   "nota_url": "https://ats.io/matchup/ufc/shara-magomedov-vs-israel-adesanya-prediction-05-12-2026/",
-   "medio": "ATS.io",
+   "tema": "excursión",
+   "busquedas": "2000+",
+   "nota": "Con drones, perros rastreadores y unos 50 efectivos buscan a la turista en el cerro Calafate",
+   "nota_url": "https://ahoracalafate.com.ar/contenido/59814/con-drones-perros-rastreadores-y-unos-50-efectivos-buscan-a-la-turista-en-el-cer",
+   "medio": "Ahora Calafate",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "talleres de escalada",
+   "tema": "plottier",
    "busquedas": "200+",
-   "nota": "Talleres de Remedios de Escalada vs. Camioneros, por la semifinal de la Primera B: dónde ver en vivo, horario y formaciones",
-   "nota_url": "https://www.somosjujuy.com.ar/deportes/talleres-remedios-escalada-vs-camioneros-semifinal-primera-b-donde-ver-vivo-horario-formaciones-n128196",
-   "medio": "Somos Jujuy",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ian garry",
-   "busquedas": "200+",
-   "nota": "Ian Machado Garry Octagon Interview | UFC Saudi Arabia",
-   "nota_url": "https://www.ufc.com/video/162368",
-   "medio": "UFC.com",
+   "nota": "Murió un hombre que cayó en auto al río Limay en Plottier: qué se sabe",
+   "nota_url": "https://www.rionegro.com.ar/sociedad/un-hombre-cayo-en-un-auto-al-rio-limay-de-plottier-intenso-operativo-con-equipos-de-rescate-4826951/",
+   "medio": "Diario Río Negro",
    "relevante": false,
    "temas": []
   }
