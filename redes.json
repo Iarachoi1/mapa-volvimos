@@ -1,5 +1,5 @@
 {
- "actualizado": "06/12 22:39",
+ "actualizado": "07/12 07:50",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,14 +15,56 @@
    "temas": []
   },
   {
+   "tema": "Tello",
+   "url": "https://x.com/search?q=Tello",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Central",
+   "url": "https://x.com/search?q=Central",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Independiente",
    "url": "https://x.com/search?q=Independiente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Andrada",
-   "url": "https://x.com/search?q=Andrada",
+   "tema": "andrada",
+   "url": "https://x.com/search?q=andrada",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Di MarÃ­a",
+   "url": "https://x.com/search?q=Di%20Mar%C3%83%C2%ADa",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Madrid",
+   "url": "https://x.com/search?q=Madrid",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Werner",
+   "url": "https://x.com/search?q=Werner",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gracias Boca",
+   "url": "https://x.com/search?q=Gracias%20Boca",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Paredes",
+   "url": "https://x.com/search?q=Paredes",
    "relevante": false,
    "temas": []
   },
@@ -33,56 +75,38 @@
    "temas": []
   },
   {
+   "tema": "Costa",
+   "url": "https://x.com/search?q=Costa",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Montero",
+   "url": "https://x.com/search?q=Montero",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Betis",
+   "url": "https://x.com/search?q=Betis",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Gaudio",
    "url": "https://x.com/search?q=Gaudio",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Montiel",
-   "url": "https://x.com/search?q=Montiel",
+   "tema": "Copetti",
+   "url": "https://x.com/search?q=Copetti",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "martinez",
-   "url": "https://x.com/search?q=martinez",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Marcone",
-   "url": "https://x.com/search?q=Marcone",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Rojo",
-   "url": "https://x.com/search?q=Rojo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Avellaneda",
-   "url": "https://x.com/search?q=Avellaneda",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Almada",
-   "url": "https://x.com/search?q=Almada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Driussi",
-   "url": "https://x.com/search?q=Driussi",
+   "tema": "Lisa",
+   "url": "https://x.com/search?q=Lisa",
    "relevante": false,
    "temas": []
   },
@@ -93,124 +117,100 @@
    "temas": []
   },
   {
-   "tema": "Seoane",
-   "url": "https://x.com/search?q=Seoane",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Monumental",
-   "url": "https://x.com/search?q=Monumental",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Atlanta",
-   "url": "https://x.com/search?q=Atlanta",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Silva",
-   "url": "https://x.com/search?q=Silva",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "AcuÃ±a",
-   "url": "https://x.com/search?q=Acu%C3%83%C2%B1a",
+   "tema": "Marcone",
+   "url": "https://x.com/search?q=Marcone",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "ayrton costa",
-   "busquedas": "200+",
-   "nota": "Ayrton Costa: \"Boca está para pelear todo como Chucky\"",
-   "nota_url": "https://www.ole.com.ar/boca-juniors/ayrton-costa-boca-pelear-chucky_3_z1YkrMcpsa.html",
-   "medio": "Olé",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fut",
-   "busquedas": "100+",
-   "nota": "Cavalaire-sur-Mer : Noël 2026",
-   "nota_url": "https://www.tv83.info/cavalaire-sur-mer-noel-2026-3/",
-   "medio": "TV83",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "disney premium",
-   "busquedas": "100+",
-   "nota": "‘Percy Jackson’ Bosses Explain That Book Character Tease & Annabeth’s Dad",
-   "nota_url": "https://www.tvinsider.com/1307301/percy-jackson-season-3-rachel-elizabeth-dare-frederick-chase-jesse-l-martin-nereus-craig-robinson/",
-   "medio": "TV Insider",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "benjamín netanyahu",
-   "busquedas": "200+",
-   "nota": "El Gobierno mantiene cautela ante la posible salida de Netanyahu y espera definiciones desde Israel",
-   "nota_url": "https://tn.com.ar/politica/2026/12/06/el-gobierno-mantiene-cautela-ante-la-posible-salida-de-netanyahu-y-espera-definiciones-desde-israel/",
-   "medio": "TN",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "david corenswet",
-   "busquedas": "100+",
-   "nota": "David Corenswet still willing to play Superman if Skydance wants him",
-   "nota_url": "https://www.yahoo.com/entertainment/movies/articles/david-corenswet-still-willing-play-194331098.html",
-   "medio": "Yahoo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "alineaciones de rosario central contra boca juniors",
+   "tema": "administración nacional de la seguridad social",
    "busquedas": "1000+",
-   "nota": "👀Why was the Clausura semi-final schedule delayed?",
-   "nota_url": "https://ca.sports.yahoo.com/news/why-clausura-semi-final-schedule-021100522.html",
-   "medio": "Yahoo",
+   "nota": "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana del 7 al 11 de diciembre",
+   "nota_url": "https://www.lanacion.com.ar/economia/calendario-anses-comienza-el-pago-de-las-prestaciones-sociales-que-se-cobran-en-la-semana-del-7-al-nid06122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "timberwolves - clippers",
+   "tema": "charlene de mónaco",
    "busquedas": "100+",
-   "nota": "Clippers vs. Wolves: free picks & statistics 12/07/2026",
-   "nota_url": "https://basketball.realgm.com/betting/picks/los-angeles-clippers-vs-minnesota-timberwolves-prediction-12-06-2026/",
-   "medio": "RealGM",
+   "nota": "Navidad en Mónaco: Charlène luce un abrigo de 3.800 euros y Jacques y Gabriella coordinan sus cazadoras de lujo en el mercadillo navideño",
+   "nota_url": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-12-05/navidad-monaco-charlene-abrigo-3800-euros-jacques-gabriella-cazadoras-lujo_4479417/",
+   "medio": "Vanitatis",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "luiz inácio lula da silva",
-   "busquedas": "200+",
-   "nota": "Pese a la tensión en la cumbre del Mercosur, el Gobierno apuesta a sostener la relación comercial con Brasil",
-   "nota_url": "https://tn.com.ar/politica/2026/12/06/pese-a-la-tension-en-la-cumbre-del-mercosur-el-gobierno-apuesta-a-sostener-la-relacion-comercial-con-brasil/",
-   "medio": "TN",
+   "tema": "hoy es feriado",
+   "busquedas": "1000+",
+   "nota": "Lunes 7 de diciembre: ¿es feriado o día no laborable? La diferencia y cuánto se cobra",
+   "nota_url": "https://www.lmneuquen.com/pais/lunes-7-diciembre-es-feriado-o-dia-no-laborable-la-diferencia-y-cuanto-se-cobra-n1263629",
+   "medio": "Lmneuquen.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rodolfo arruabarrena",
+   "busquedas": "2000+",
+   "nota": "9 frases de Arruabarrena tras la eliminación de Boca: de su visión sobre Tello y el VAR a la reunión con Riquelme para el Boca 2027",
+   "nota_url": "https://www.infobae.com/deportes/2026/12/07/9-frases-de-arruabarrena-tras-la-eliminacion-de-boca-de-su-vision-sobre-tello-y-el-var-a-la-reunion-con-riquelme-para-el-boca-2027/",
+   "medio": "Infobae",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "dengue",
+   "tema": "clima plata",
    "busquedas": "100+",
-   "nota": "¿Argentina enfrenta el riesgo de una nueva epidemia por dengue?",
-   "nota_url": "https://www.diarionorte.com/337901-argentina-enfrenta-el-riesgo-de-una-nueva-epidemia-por-dengue",
-   "medio": "Diario Norte",
+   "nota": "Clima en La Plata este lunes 7 de diciembre: calor y posibles lluvias durante la jornada",
+   "nota_url": "https://enagenda.com.ar/nota/35138/clima-en-la-plata-este-lunes-7-de-diciembre-calor-y-posibles-lluvias-durante-la-jornada/",
+   "medio": "En Agenda",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "telekino 2457",
+   "tema": "noticia",
+   "busquedas": "100+",
+   "nota": "Feijóo prioriza la coalición con Vox y Armengol prepara la oposición socialista",
+   "nota_url": "https://www.ivoox.com/feijoo-prioriza-coalicion-vox-armengol-audios-mp3_rf_184933060_1.html",
+   "medio": "iVoox",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "rodrigo tapari terapia intensiva",
    "busquedas": "200+",
-   "nota": "Resultados del Telekino del domingo 6 de diciembre: mira los números ganadores y aciertos",
-   "nota_url": "https://elcomercio.pe/respuestas/argentina/telekino-en-vivo-sorteo-2457-hoy-domingo-6-de-diciembre-de-2026-resultados-y-controlar-carton-aciertos-premios-rekino-buenos-aires-argentina-ar-lbposting-noticia/",
-   "medio": "El Comercio Perú",
+   "nota": "Video La palabra de la esposa de Rodrigo Tapari, tras la internación del cantante",
+   "nota_url": "https://www.clarin.com/videos/palabra-esposa-rodrigo-tapari-internacion-cantante_3_czRczqCtDT.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "tuqui 10",
+   "busquedas": "100+",
+   "nota": "Mirá el resultado del sorteo del Tuqui 10 de este domingo",
+   "nota_url": "https://tucumandespierta.com/mira-el-resultado-del-sorteo-del-tuqui-10-de-este-domingo-7/",
+   "medio": "Tucumán Despierta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lunes 7 de diciembre es feriado",
+   "busquedas": "500+",
+   "nota": "¿El lunes 7 de diciembre es feriado? Qué pasa con los bancos, los mercados de granos y los trabajadores rurales",
+   "nota_url": "https://news.agrofy.com.ar/noticia/217141/el-lunes-7-diciembre-es-feriado-pasa-bancos-mercados-granos-trabajadores-rurales",
+   "medio": "Agrofy News",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "kick",
+   "busquedas": "1000+",
+   "nota": "\"Likes to call people n-word\": Kick streamer XenaTheWitch slaps Moxie in heated street encounter",
+   "nota_url": "https://www.aol.com/articles/likes-call-people-n-word-065323000.html",
+   "medio": "AOL.com",
    "relevante": false,
    "temas": []
   }
