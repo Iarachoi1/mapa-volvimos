@@ -1,5 +1,5 @@
 {
- "actualizado": "07/12 21:15",
+ "actualizado": "08/12 08:31",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -33,14 +33,14 @@
    "temas": []
   },
   {
-   "tema": "Andrada",
-   "url": "https://x.com/search?q=Andrada",
+   "tema": "Di MarÃ­a",
+   "url": "https://x.com/search?q=Di%20Mar%C3%83%C2%ADa",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Di MarÃ­a",
-   "url": "https://x.com/search?q=Di%20Mar%C3%83%C2%ADa",
+   "tema": "Andrada",
+   "url": "https://x.com/search?q=Andrada",
    "relevante": false,
    "temas": []
   },
@@ -51,8 +51,32 @@
    "temas": []
   },
   {
+   "tema": "#cordobatwt",
+   "url": "https://x.com/search?q=%23cordobatwt",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Salvia",
+   "url": "https://x.com/search?q=Salvia",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Madrid",
    "url": "https://x.com/search?q=Madrid",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#WilliamEstConcertD3",
+   "url": "https://x.com/search?q=%23WilliamEstConcertD3",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenMartes",
+   "url": "https://x.com/search?q=%23BuenMartes",
    "relevante": false,
    "temas": []
   },
@@ -69,38 +93,20 @@
    "temas": []
   },
   {
-   "tema": "#WilliamEstConcertD3",
-   "url": "https://x.com/search?q=%23WilliamEstConcertD3",
+   "tema": "Massot",
+   "url": "https://x.com/search?q=Massot",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
+   "tema": "#esquiwestern",
+   "url": "https://x.com/search?q=%23esquiwestern",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Gaudio",
-   "url": "https://x.com/search?q=Gaudio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Werner",
-   "url": "https://x.com/search?q=Werner",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gracias Boca",
-   "url": "https://x.com/search?q=Gracias%20Boca",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Paredes",
-   "url": "https://x.com/search?q=Paredes",
+   "tema": "gracias boca",
+   "url": "https://x.com/search?q=gracias%20boca",
    "relevante": false,
    "temas": []
   },
@@ -111,106 +117,100 @@
    "temas": []
   },
   {
-   "tema": "Salvia",
-   "url": "https://x.com/search?q=Salvia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Massot",
-   "url": "https://x.com/search?q=Massot",
+   "tema": "Souto",
+   "url": "https://x.com/search?q=Souto",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "tiempo de mañana",
+   "tema": "neyen rivarola",
+   "busquedas": "500+",
+   "nota": "Independiente decidió apartar del club a un juvenil que festejó la victoria de River: “Esto no puede pasar”",
+   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/independiente-decidio-apartar-del-club-a-un-juvenil-que-festejo-la-victoria-de-river-esto-no-puede-nid08122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "luciano castro",
+   "busquedas": "100+",
+   "nota": "Si te he visto... Luciano Castro y Griselda Siciliani se reencontraron en el casamiento de Esteban Lamothe",
+   "nota_url": "https://www.lavoz.com.ar/espectaculos/luciano-castro-griselda-siciliani-reencontraron-casamiento-esteban-lamothe_0_2WtnU21qAw.html",
+   "medio": "La Voz del Interior",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima",
    "busquedas": "200000+",
-   "nota": "Salta arranca el lunes con 30 grados, pero mañana llegará la tormenta: Hay alerta amarilla",
-   "nota_url": "https://informatesalta.com.ar/clima/salta-arranca-el-lunes-con-30-grados--pero-manana-llegara-la-tormenta--hay-alerta-amarilla_a6b168086187bed948106fd3b",
-   "medio": "Informate Salta",
+   "nota": "Clima en La Plata hoy: cuál es el pronóstico del tiempo para el 8 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/la-plata/clima-en-la-plata-hoy-cual-es-el-pronostico-del-tiempo-para-el-8-de-diciembre-de-2026-nid07122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "hacker",
-   "busquedas": "200+",
-   "nota": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-   "nota_url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/",
-   "medio": "Reuters",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "pacers - heat",
-   "busquedas": "200+",
-   "nota": "Giannis Antetokounmpo (toe) downgraded to out Mon.",
-   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/giannis-antetokounmpo-toe-downgraded-to-out-mon",
-   "medio": "NBC Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "federico coria",
-   "busquedas": "200+",
-   "nota": "December 7, 2026: Nicolas Kicker vs Carlos Eduardo Lino Prediction Market",
-   "nota_url": "https://robinhood.com/us/en/prediction-markets/tennis/events/8db13e4d-e8dd-4ed9-88bc-3275347067f7/",
-   "medio": "Robinhood",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "la churreria de funes",
+   "tema": "weather",
    "busquedas": "500+",
-   "nota": "Quebró el negocio de churros que llegó a venderle a Lionel Messi",
-   "nota_url": "https://www.iprofesional.com/actualidad/471115-quebro-negocio-de-churros-que-llego-a-venderle-a-lionel-messi",
-   "medio": "iProfesional",
+   "nota": "Your First Alert Forecast from Tue. morning, Dec. 8, 2026",
+   "nota_url": "https://www.newschannel10.com/video/2026/12/08/your-first-alert-forecast-tue-morning-dec-8-2026/",
+   "medio": "NewsChannel 10",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima tucuman",
-   "busquedas": "500+",
-   "nota": "¿Se viene la lluvia? El SMN anticipó tormentas en Tucumán para las próximas horas",
-   "nota_url": "https://www.lagaceta.com.ar/nota/1166047/sociedad/se-viene-lluvia-smn-anticipo-tormentas-tucuman-para-proximas-horas.html",
-   "medio": "La Gaceta",
+   "tema": "clima tandil",
+   "busquedas": "200+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fenómeno",
+   "tema": "diario panorama",
+   "busquedas": "200+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cindy crawford",
+   "busquedas": "200+",
+   "nota": "Supermodel Cindy Crawford’s heartbreaking tribute to her son",
+   "nota_url": "https://www.modernghana.com/videonews/nbc/1/767691",
+   "medio": "Modern Ghana",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "messi",
+   "busquedas": "200+",
+   "nota": "Qué dijo Lionel Messi sobre su retiro en Inter Miami",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/07/lionel-messi-se-sincero-sobre-su-continuidad-en-el-inter-miami-y-dejo-una-frase-contundente-tengo-que-pensar-ano-a-ano/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "isack hadjar",
    "busquedas": "2000+",
-   "nota": "El Niño todavía no llegó a su pico, se intensificará entre diciembre y enero y podría durar hasta mayo",
-   "nota_url": "https://www.0221.com.ar/nacional/el-nino-todavia-no-llego-su-pico-se-intensificara-diciembre-y-enero-y-podria-durar-mayo-n138646",
-   "medio": "0221",
+   "nota": "HADJAR SORPRENDIÓ A PROPIOS Y AJENOS!!!",
+   "nota_url": "https://v8project.com.ar/2026/12/05/hadjar-sorprendio-a-propios-y-ajenos/",
+   "medio": "V8 Project",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "2027",
-   "busquedas": "2000+",
-   "nota": "2027 Golden Globes Nominations: Complete List of Nominees",
-   "nota_url": "https://editorial.rottentomatoes.com/article/2027-golden-globe-nominations/",
-   "medio": "Rotten Tomatoes",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "leonardo gil",
-   "busquedas": "500+",
-   "nota": "Leonardo Gil no renovará su contrato y dejará de ser jugador de Huracán",
-   "nota_url": "https://www.vermouth-deportivo.com.ar/leonardo-gil-no-renovara-su-contrato-y-dejara-de-ser-jugador-de-huracan/",
-   "medio": "Vermouth Deportivo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "club atlético atlanta",
-   "busquedas": "10000+",
-   "nota": "Con polémica, Deportivo Madryn empató 1-1 con Atlanta y se metió en la final del Reducido de la Primera Nacional",
-   "nota_url": "https://www.ole.com.ar/futbol-ascenso/leandro-rey-hilfer-atlanta-deportivo-madryn-primera-nacional_0_isBeWMMygJ.html",
-   "medio": "Olé",
+   "tema": "cascadia",
+   "busquedas": "1000+",
+   "nota": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (November 30th-December 4th)",
+   "nota_url": "https://www.nwprogressive.org/weblog/2026/12/last-week-in-congress-how-cascadias-u-s-lawmakers-voted-november-30th-december-4th.html",
+   "medio": "Northwest Progressive Institute",
    "relevante": false,
    "temas": []
   }
