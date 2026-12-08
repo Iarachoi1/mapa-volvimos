@@ -1,10 +1,16 @@
 {
- "actualizado": "07/12 07:50",
+ "actualizado": "07/12 21:15",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "River",
    "url": "https://x.com/search?q=River",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#LuisMiguelEnVelez",
+   "url": "https://x.com/search?q=%23LuisMiguelEnVelez",
    "relevante": false,
    "temas": []
   },
@@ -21,20 +27,14 @@
    "temas": []
   },
   {
-   "tema": "Central",
-   "url": "https://x.com/search?q=Central",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Independiente",
    "url": "https://x.com/search?q=Independiente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "andrada",
-   "url": "https://x.com/search?q=andrada",
+   "tema": "Andrada",
+   "url": "https://x.com/search?q=Andrada",
    "relevante": false,
    "temas": []
   },
@@ -45,8 +45,44 @@
    "temas": []
   },
   {
+   "tema": "Placente",
+   "url": "https://x.com/search?q=Placente",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Madrid",
    "url": "https://x.com/search?q=Madrid",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Copetti",
+   "url": "https://x.com/search?q=Copetti",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Montero",
+   "url": "https://x.com/search?q=Montero",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#WilliamEstConcertD3",
+   "url": "https://x.com/search?q=%23WilliamEstConcertD3",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ponzio",
+   "url": "https://x.com/search?q=Ponzio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gaudio",
+   "url": "https://x.com/search?q=Gaudio",
    "relevante": false,
    "temas": []
   },
@@ -69,148 +105,112 @@
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
+   "tema": "WILLIAMEST LEGENDARY",
+   "url": "https://x.com/search?q=WILLIAMEST%20LEGENDARY",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Costa",
-   "url": "https://x.com/search?q=Costa",
+   "tema": "Salvia",
+   "url": "https://x.com/search?q=Salvia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Montero",
-   "url": "https://x.com/search?q=Montero",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Betis",
-   "url": "https://x.com/search?q=Betis",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gaudio",
-   "url": "https://x.com/search?q=Gaudio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Copetti",
-   "url": "https://x.com/search?q=Copetti",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lisa",
-   "url": "https://x.com/search?q=Lisa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Arrayago",
-   "url": "https://x.com/search?q=Arrayago",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Marcone",
-   "url": "https://x.com/search?q=Marcone",
+   "tema": "Massot",
+   "url": "https://x.com/search?q=Massot",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "administración nacional de la seguridad social",
-   "busquedas": "1000+",
-   "nota": "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en la semana del 7 al 11 de diciembre",
-   "nota_url": "https://www.lanacion.com.ar/economia/calendario-anses-comienza-el-pago-de-las-prestaciones-sociales-que-se-cobran-en-la-semana-del-7-al-nid06122026/",
-   "medio": "La Nación",
+   "tema": "tiempo de mañana",
+   "busquedas": "200000+",
+   "nota": "Salta arranca el lunes con 30 grados, pero mañana llegará la tormenta: Hay alerta amarilla",
+   "nota_url": "https://informatesalta.com.ar/clima/salta-arranca-el-lunes-con-30-grados--pero-manana-llegara-la-tormenta--hay-alerta-amarilla_a6b168086187bed948106fd3b",
+   "medio": "Informate Salta",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "charlene de mónaco",
-   "busquedas": "100+",
-   "nota": "Navidad en Mónaco: Charlène luce un abrigo de 3.800 euros y Jacques y Gabriella coordinan sus cazadoras de lujo en el mercadillo navideño",
-   "nota_url": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-12-05/navidad-monaco-charlene-abrigo-3800-euros-jacques-gabriella-cazadoras-lujo_4479417/",
-   "medio": "Vanitatis",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "hoy es feriado",
-   "busquedas": "1000+",
-   "nota": "Lunes 7 de diciembre: ¿es feriado o día no laborable? La diferencia y cuánto se cobra",
-   "nota_url": "https://www.lmneuquen.com/pais/lunes-7-diciembre-es-feriado-o-dia-no-laborable-la-diferencia-y-cuanto-se-cobra-n1263629",
-   "medio": "Lmneuquen.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "rodolfo arruabarrena",
-   "busquedas": "2000+",
-   "nota": "9 frases de Arruabarrena tras la eliminación de Boca: de su visión sobre Tello y el VAR a la reunión con Riquelme para el Boca 2027",
-   "nota_url": "https://www.infobae.com/deportes/2026/12/07/9-frases-de-arruabarrena-tras-la-eliminacion-de-boca-de-su-vision-sobre-tello-y-el-var-a-la-reunion-con-riquelme-para-el-boca-2027/",
-   "medio": "Infobae",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "clima plata",
-   "busquedas": "100+",
-   "nota": "Clima en La Plata este lunes 7 de diciembre: calor y posibles lluvias durante la jornada",
-   "nota_url": "https://enagenda.com.ar/nota/35138/clima-en-la-plata-este-lunes-7-de-diciembre-calor-y-posibles-lluvias-durante-la-jornada/",
-   "medio": "En Agenda",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "noticia",
-   "busquedas": "100+",
-   "nota": "Feijóo prioriza la coalición con Vox y Armengol prepara la oposición socialista",
-   "nota_url": "https://www.ivoox.com/feijoo-prioriza-coalicion-vox-armengol-audios-mp3_rf_184933060_1.html",
-   "medio": "iVoox",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "rodrigo tapari terapia intensiva",
+   "tema": "hacker",
    "busquedas": "200+",
-   "nota": "Video La palabra de la esposa de Rodrigo Tapari, tras la internación del cantante",
-   "nota_url": "https://www.clarin.com/videos/palabra-esposa-rodrigo-tapari-internacion-cantante_3_czRczqCtDT.html",
-   "medio": "Clarin.com",
+   "nota": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+   "nota_url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/",
+   "medio": "Reuters",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "tuqui 10",
-   "busquedas": "100+",
-   "nota": "Mirá el resultado del sorteo del Tuqui 10 de este domingo",
-   "nota_url": "https://tucumandespierta.com/mira-el-resultado-del-sorteo-del-tuqui-10-de-este-domingo-7/",
-   "medio": "Tucumán Despierta",
+   "tema": "pacers - heat",
+   "busquedas": "200+",
+   "nota": "Giannis Antetokounmpo (toe) downgraded to out Mon.",
+   "nota_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/giannis-antetokounmpo-toe-downgraded-to-out-mon",
+   "medio": "NBC Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "lunes 7 de diciembre es feriado",
+   "tema": "federico coria",
+   "busquedas": "200+",
+   "nota": "December 7, 2026: Nicolas Kicker vs Carlos Eduardo Lino Prediction Market",
+   "nota_url": "https://robinhood.com/us/en/prediction-markets/tennis/events/8db13e4d-e8dd-4ed9-88bc-3275347067f7/",
+   "medio": "Robinhood",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "la churreria de funes",
    "busquedas": "500+",
-   "nota": "¿El lunes 7 de diciembre es feriado? Qué pasa con los bancos, los mercados de granos y los trabajadores rurales",
-   "nota_url": "https://news.agrofy.com.ar/noticia/217141/el-lunes-7-diciembre-es-feriado-pasa-bancos-mercados-granos-trabajadores-rurales",
-   "medio": "Agrofy News",
+   "nota": "Quebró el negocio de churros que llegó a venderle a Lionel Messi",
+   "nota_url": "https://www.iprofesional.com/actualidad/471115-quebro-negocio-de-churros-que-llego-a-venderle-a-lionel-messi",
+   "medio": "iProfesional",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "kick",
-   "busquedas": "1000+",
-   "nota": "\"Likes to call people n-word\": Kick streamer XenaTheWitch slaps Moxie in heated street encounter",
-   "nota_url": "https://www.aol.com/articles/likes-call-people-n-word-065323000.html",
-   "medio": "AOL.com",
+   "tema": "clima tucuman",
+   "busquedas": "500+",
+   "nota": "¿Se viene la lluvia? El SMN anticipó tormentas en Tucumán para las próximas horas",
+   "nota_url": "https://www.lagaceta.com.ar/nota/1166047/sociedad/se-viene-lluvia-smn-anticipo-tormentas-tucuman-para-proximas-horas.html",
+   "medio": "La Gaceta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "fenómeno",
+   "busquedas": "2000+",
+   "nota": "El Niño todavía no llegó a su pico, se intensificará entre diciembre y enero y podría durar hasta mayo",
+   "nota_url": "https://www.0221.com.ar/nacional/el-nino-todavia-no-llego-su-pico-se-intensificara-diciembre-y-enero-y-podria-durar-mayo-n138646",
+   "medio": "0221",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "2027",
+   "busquedas": "2000+",
+   "nota": "2027 Golden Globes Nominations: Complete List of Nominees",
+   "nota_url": "https://editorial.rottentomatoes.com/article/2027-golden-globe-nominations/",
+   "medio": "Rotten Tomatoes",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "leonardo gil",
+   "busquedas": "500+",
+   "nota": "Leonardo Gil no renovará su contrato y dejará de ser jugador de Huracán",
+   "nota_url": "https://www.vermouth-deportivo.com.ar/leonardo-gil-no-renovara-su-contrato-y-dejara-de-ser-jugador-de-huracan/",
+   "medio": "Vermouth Deportivo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "club atlético atlanta",
+   "busquedas": "10000+",
+   "nota": "Con polémica, Deportivo Madryn empató 1-1 con Atlanta y se metió en la final del Reducido de la Primera Nacional",
+   "nota_url": "https://www.ole.com.ar/futbol-ascenso/leandro-rey-hilfer-atlanta-deportivo-madryn-primera-nacional_0_isBeWMMygJ.html",
+   "medio": "Olé",
    "relevante": false,
    "temas": []
   }
