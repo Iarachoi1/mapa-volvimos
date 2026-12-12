@@ -1,5 +1,5 @@
 {
- "actualizado": "11/12 19:43",
+ "actualizado": "12/12 09:04",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,8 +9,14 @@
    "temas": []
   },
   {
-   "tema": "#XUXAENARGENTINA",
-   "url": "https://x.com/search?q=%23XUXAENARGENTINA",
+   "tema": "#estefinde",
+   "url": "https://x.com/search?q=%23estefinde",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenSabado",
+   "url": "https://x.com/search?q=%23BuenSabado",
    "relevante": false,
    "temas": []
   },
@@ -21,14 +27,26 @@
    "temas": []
   },
   {
-   "tema": "#TheGameAwards",
-   "url": "https://x.com/search?q=%23TheGameAwards",
+   "tema": "#XUXAENARGENTINA",
+   "url": "https://x.com/search?q=%23XUXAENARGENTINA",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "GOTY",
-   "url": "https://x.com/search?q=GOTY",
+   "tema": "Guido",
+   "url": "https://x.com/search?q=Guido",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Feliz SÃ¡bado",
+   "url": "https://x.com/search?q=Feliz%20S%C3%83%C2%A1bado",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Airbag",
+   "url": "https://x.com/search?q=Airbag",
    "relevante": false,
    "temas": []
   },
@@ -39,62 +57,20 @@
    "temas": []
   },
   {
-   "tema": "Madelon",
-   "url": "https://x.com/search?q=Madelon",
+   "tema": "Serbia",
+   "url": "https://x.com/search?q=Serbia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Zelda",
-   "url": "https://x.com/search?q=Zelda",
+   "tema": "GOTY",
+   "url": "https://x.com/search?q=GOTY",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Xbox",
-   "url": "https://x.com/search?q=Xbox",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Figal",
-   "url": "https://x.com/search?q=Figal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Salvia",
-   "url": "https://x.com/search?q=Salvia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#EspinozaCumple",
-   "url": "https://x.com/search?q=%23EspinozaCumple",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Emiliano Yacobitti",
-   "url": "https://x.com/search?q=Emiliano%20Yacobitti",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Resident Evil",
-   "url": "https://x.com/search?q=Resident%20Evil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lady Gaga",
-   "url": "https://x.com/search?q=Lady%20Gaga",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "GermÃ¡n Giuliani",
-   "url": "https://x.com/search?q=Germ%C3%83%C2%A1n%20Giuliani",
+   "tema": "Yacobitti",
+   "url": "https://x.com/search?q=Yacobitti",
    "relevante": false,
    "temas": []
   },
@@ -105,113 +81,137 @@
    "temas": []
   },
   {
-   "tema": "#integracionharrie",
-   "url": "https://x.com/search?q=%23integracionharrie",
+   "tema": "#TheGameAwards",
+   "url": "https://x.com/search?q=%23TheGameAwards",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#harrystyles",
-   "url": "https://x.com/search?q=%23harrystyles",
+   "tema": "Xbox",
+   "url": "https://x.com/search?q=Xbox",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Mar del Plata",
-   "url": "https://x.com/search?q=Mar%20del%20Plata",
+   "tema": "Zelda",
+   "url": "https://x.com/search?q=Zelda",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "two strangers",
+   "url": "https://x.com/search?q=two%20strangers",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Jairo GuzmÃ¡n",
+   "url": "https://x.com/search?q=Jairo%20Guzm%C3%83%C2%A1n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#otrodiaperdido",
+   "url": "https://x.com/search?q=%23otrodiaperdido",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Nisman",
+   "url": "https://x.com/search?q=Nisman",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "cronograma",
-   "busquedas": "200+",
-   "nota": "Bono de $80.000 para jubilados en diciembre: quiénes lo cobran y qué provincia confirmó el pago",
-   "nota_url": "https://www.canal26.com/economia/2026/12/11/bono-de-80000-para-jubilados-en-diciembre-quienes-lo-cobran-y-que-provincia-confirmo-el-pago/",
-   "medio": "Canal26",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "posiciones de elche c. f. contra sevilla fc",
-   "busquedas": "500+",
-   "nota": "Elche - Sevilla LIVE. LALIGA EA Sports latest updates",
-   "nota_url": "https://www.marca.com/en/soccer/laliga-ea-sports/elche-sevilla/2026/12/11/01_0101_20261211_954_179-live.html",
-   "medio": "MARCA",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cnrt retiro",
+   "tema": "serbia",
    "busquedas": "100+",
-   "nota": "Se cayó el sistema de pasajes para las personas con discapacidad y se desató el caos en Retiro: decenas de personas hicieron filas para comprar",
-   "nota_url": "https://radiomitre.cienradios.com/sociedad/se-cayo-el-sistema-de-pasajes-para-las-personas-con-discapacidad-y-se-desato-el-caos-en-retiro-decenas-de-personas-hicieron-filas-para-comprar/",
+   "nota": "Serbia: una explosión en una fábrica de explosivos cerca de Belgrado dejó muchos heridos",
+   "nota_url": "https://radiomitre.cienradios.com/internacionales/serbia-una-explosion-en-una-fabrica-de-explosivos-cerca-de-belgrado-dejo-muchos-heridos/",
    "medio": "Radio Mitre",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fecha de cobro",
+   "tema": "temperatura cordoba",
    "busquedas": "100+",
-   "nota": "Calendario de pagos de ANSES: quienes cobran el lunes 14 de diciembre",
-   "nota_url": "https://diarioelinformante.com.ar/calendario-de-pagos-de-anses-quienes-cobran-el-lunes-14-de-diciembre/",
-   "medio": "El Informante",
+   "nota": "Córdoba pasa el fin de semana entre humedad y advertencias por tormentas",
+   "nota_url": "https://www.cba24n.com.ar/cordoba/cordoba-pasa-el-fin-de-semana-entre-humedad-y-advertencias-por-tormentas_a6b1bba18d447aa4f2deaf084",
+   "medio": "Cba24n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "tom hanks",
-   "busquedas": "100+",
-   "nota": "Tom Hanks Calls Out Ryan Fitzpatrick's Top Hat at Taylor Swift and Travis Kelce Wedding",
-   "nota_url": "https://wisevoter.com/world/us/2026/12/11/tom-hanks-ryan-fitzpatrick-top-hat-wedding",
-   "medio": "Wisevoter",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "deuda",
-   "busquedas": "100+",
-   "nota": "Morosidad: pese a otra baja en octubre, el ingreso de créditos irregulares de las familias sigue en $800.000 millones",
-   "nota_url": "https://www.ambito.com/economia/morosidad-pese-otra-baja-octubre-el-ingreso-creditos-irregulares-las-familias-sigue-800000-millones-n6354609",
-   "medio": "Ambito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "leonardo madelón",
-   "busquedas": "100+",
-   "nota": "Spahn hizo un balance de Unión y reconoció un cierre de año \"agridulce\"",
-   "nota_url": "https://www.unosantafe.com.ar/spahn-hizo-un-balance-union-y-reconocio-un-cierre-ano-agridulce-n10296980.html",
-   "medio": "Diario Uno Santa Fe",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tyson fury",
-   "busquedas": "100+",
-   "nota": "Fury vs Joshua: Dan Roan on Cardiff superfight and what future holds for boxing",
-   "nota_url": "https://www.bbc.com/sport/boxing/articles/cw62p18q0mzjo",
-   "medio": "BBC",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima corrientes",
-   "busquedas": "200+",
-   "nota": "Clima en Resistencia hoy: cuál es el pronóstico del tiempo para el 11 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/chaco/clima-en-resistencia-hoy-cual-es-el-pronostico-del-tiempo-para-el-11-de-diciembre-de-2026-nid10122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ciclogénesis",
+   "tema": "clima cordoba",
    "busquedas": "1000+",
-   "nota": "Alertas en 15 provincias por tormentas y nevadas: qué pasa el finde y cuándo vuelve el tiempo estable en Argentina",
-   "nota_url": "https://www.meteored.com.ar/noticias/prediccion/alertas-en-15-provincias-por-tormentas-y-nevadas-que-pasa-el-finde-y-cuando-vuelve-el-tiempo-estable-en-argentina.html",
-   "medio": "Meteored Argentina",
+   "nota": "Lo que dejó el temporal: 57 árboles caídos en la Ciudad y calles inundadas en el Conurbano",
+   "nota_url": "https://www.clarin.com/ciudades/dejo-temporal-57-arboles-caidos-ciudad-calles-inundadas-conurbano_0_DTA5HBA3Ks.html",
+   "medio": "Clarin.com",
    "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pronostico cordoba",
+   "busquedas": "200+",
+   "nota": "Clima en Córdoba hoy viernes 11 de diciembre: lluvia ligera y cielo cubierto",
+   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/11/clima-en-cordoba-hoy-viernes-11-de-diciembre-lluvia-ligera-y-cielo-cubierto/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "robert pattinson",
+   "busquedas": "100+",
+   "nota": "Robert Pattinson’s Reaction To The Meme About Him Stealing Jobs Made The 007 Situation Even Funnier",
+   "nota_url": "https://www.cinemablend.com/movies/robert-pattinson-reaction-meme-stealing-jobs-007-situation-even-funnier",
+   "medio": "Cinemablend",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima san rafael",
+   "busquedas": "100+",
+   "nota": "PRONÓSTICO. El tiempo en San Rafael este jueves 10 de diciembre",
+   "nota_url": "https://www.diariodeloeste.com.ar/pronostico-el-tiempo-en-san-rafael-este-jueves-10-de-diciembre/",
+   "medio": "Diario del Oeste",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "agustín aristarán",
+   "busquedas": "200+",
+   "nota": "El encuentro entre Pampita y Soy Rada en una sesión junto a Moria Casán",
+   "nota_url": "https://www.infobae.com/video/teleshow/el-encuentro-entre-pampita-y-soy-rada-en-una-sesion-junto-a-moria-casan/cAc4JzAc/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "entradas duki 2027",
+   "busquedas": "200+",
+   "nota": "Duki anuncia su gira Otra Noche en Argentina con un show en Mar del Plata",
+   "nota_url": "https://www.eleco.com.ar/la-region/duki-anuncia-su-gira-otra-noche-en-argentina-con-un-show-en-mar-del-plata",
+   "medio": "El Eco",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "pantera rodríguez arquero",
+   "busquedas": "500+",
+   "nota": "Murió Carlos 'Pantera' Rodríguez, arquero campeón con Boca en 1981",
+   "nota_url": "https://www.espn.com.ar/futbol/argentina/nota/_/id/17630230/murio-carlos-pantera-rodriguez-arquero-campeon-con-boca-en-1981",
+   "medio": "ESPN Argentina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "banco central de la república argentina",
+   "busquedas": "500+",
+   "nota": "El video de cómo Milei pidió correr el atril para mojarse en el acto del BCRA",
+   "nota_url": "https://noticias.perfil.com/noticias/politica/el-video-de-como-milei-pidio-correr-el-atril-para-mojarse-en-el-acto-del-bcra.phtml",
+   "medio": "Revista Noticias",
+   "relevante": true,
    "temas": []
   }
  ],
