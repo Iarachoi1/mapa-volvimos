@@ -1,5 +1,5 @@
 {
- "actualizado": "13/12 01:59",
+ "actualizado": "13/12 16:48",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,26 +9,8 @@
    "temas": []
   },
   {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Andrada",
-   "url": "https://x.com/search?q=Andrada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Central",
-   "url": "https://x.com/search?q=Central",
+   "tema": "#LucianoPresidente",
+   "url": "https://x.com/search?q=%23LucianoPresidente",
    "relevante": false,
    "temas": []
   },
@@ -45,32 +27,44 @@
    "temas": []
   },
   {
-   "tema": "Almada",
-   "url": "https://x.com/search?q=Almada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Di Carlo",
-   "url": "https://x.com/search?q=Di%20Carlo",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Driussi",
    "url": "https://x.com/search?q=Driussi",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "BorrÃ©",
-   "url": "https://x.com/search?q=Borr%C3%83%C2%A9",
+   "tema": "Otamendi",
+   "url": "https://x.com/search?q=Otamendi",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Correa",
-   "url": "https://x.com/search?q=Correa",
+   "tema": "Ponzio",
+   "url": "https://x.com/search?q=Ponzio",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "BeltrÃ¡n",
+   "url": "https://x.com/search?q=Beltr%C3%83%C2%A1n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Andrada",
+   "url": "https://x.com/search?q=Andrada",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Central",
+   "url": "https://x.com/search?q=Central",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Almada",
+   "url": "https://x.com/search?q=Almada",
    "relevante": false,
    "temas": []
   },
@@ -81,136 +75,142 @@
    "temas": []
   },
   {
-   "tema": "Belgrano",
-   "url": "https://x.com/search?q=Belgrano",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "OTRA VEZ DICIEMBRE",
-   "url": "https://x.com/search?q=OTRA%20VEZ%20DICIEMBRE",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Di MarÃ­a",
-   "url": "https://x.com/search?q=Di%20Mar%C3%83%C2%ADa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pereyra",
-   "url": "https://x.com/search?q=Pereyra",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "AcuÃ±a",
    "url": "https://x.com/search?q=Acu%C3%83%C2%B1a",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Longoria",
-   "url": "https://x.com/search?q=Longoria",
+   "tema": "Mollo",
+   "url": "https://x.com/search?q=Mollo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Werner",
-   "url": "https://x.com/search?q=Werner",
+   "tema": "Di Carlo",
+   "url": "https://x.com/search?q=Di%20Carlo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "BorrÃ©",
+   "url": "https://x.com/search?q=Borr%C3%83%C2%A9",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#EsteFinde",
+   "url": "https://x.com/search?q=%23EsteFinde",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "37 AÃOS DE TAYLOR SWIFT",
+   "url": "https://x.com/search?q=37%20A%C3%83%C2%91OS%20DE%20TAYLOR%20SWIFT",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#FoolInLoveFinalEP",
+   "url": "https://x.com/search?q=%23FoolInLoveFinalEP",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Independiente",
+   "url": "https://x.com/search?q=%23Independiente",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "tiempo rosario",
-   "busquedas": "500+",
-   "nota": "Un viernes húmedo, lluvias aisladas y chaparrones, pese a los pronósticos de la víspera",
-   "nota_url": "https://elciudadanoweb.com/un-viernes-humedo-lluvias-aisladas-y-chaparrones-pese-contra-los-pronosticos-de-la-vispera/",
-   "medio": "El Ciudadano",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima rosario",
-   "busquedas": "1000+",
-   "nota": "Rosario tendrá un sábado caluroso y nublado: la máxima llegará a los 30 grados",
-   "nota_url": "https://www.cadena3.com/noticia/noticias-rosario/rosario-tendra-un-sabado-caluroso-y-nublado-la-maxima-llegara-a-los-30-grados_621459",
-   "medio": "Cadena 3 Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "trail blazers - hawks",
-   "busquedas": "100+",
-   "nota": "Hawks must remain disciplined on defense against NBA's premier contact hunter",
-   "nota_url": "https://soaringdownsouth.com/hawks-disciplined-defense-contact-hunter",
-   "medio": "Soaring Down South",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "privatización",
-   "busquedas": "100+",
-   "nota": "La Iglesia Católica va por más: De la pobreza que crece a los riesgos del agua con AySA",
-   "nota_url": "https://urgente24.com/termoscopio/la-iglesia-catolica-va-mas-la-pobreza-que-crece-los-riesgos-del-agua-aysa-n638468",
-   "medio": "Urgente24",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "taylor swift",
+   "tema": "ajax - cambuur",
    "busquedas": "200+",
-   "nota": "Taylor Swift expecting first baby with Travis Kelce: confirm sources",
-   "nota_url": "https://www.thenews.com.pk/latest/1427356-taylor-swift-expecting-first-baby-with-travis-kelce-confirm-sources",
-   "medio": "The News International",
+   "nota": "Ajax en Cambuur sluiten voetbalweekend af • NEC wint bij flets AZ",
+   "nota_url": "https://nos.nl/liveblog/2643611-ajax-en-cambuur-sluiten-voetbalweekend-af-nec-wint-bij-flets-az",
+   "medio": "NOS",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pablo longoria",
-   "busquedas": "200+",
-   "nota": "River acelera por un joven defensor: reunión entre presidentes y optimismo",
-   "nota_url": "https://www.ole.com.ar/river-plate/river-plate-interes-mauro-coronel-paraguay-presidente-oferta_0_tatLSN4cOp.html",
-   "medio": "Olé",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "king green",
-   "busquedas": "500+",
-   "nota": "Veteran Fighter Overcomes Eye Poke to Cruise to Victory at UFC 335 Main Card",
-   "nota_url": "https://twaslnews1.twaslnews.com/9430905/",
-   "medio": "شبكة تواصل الإخبارية",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "jazz - nuggets",
-   "busquedas": "500+",
-   "nota": "Denver Nuggets at Utah Jazz - NBA Game Summary - Dec 12, 2026",
-   "nota_url": "https://www.usatoday.com/sports/nba/event/2026/3018860/summary/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=7",
-   "medio": "USA Today",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "suns - timberwolves",
-   "busquedas": "200+",
-   "nota": "Wolves Pics: Wolves Win Dominantly Over Suns | 12.12.26",
-   "nota_url": "https://www.nba.com/timberwolves/photos/wolves-pics-wolves-win-dominantly-over-suns-12-12-26",
-   "medio": "NBA.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "mark zuckerberg",
-   "busquedas": "200+",
-   "nota": "La Justicia busca determinar si el estudiante de la UTN que hackeó más de 1400 cuentas empezó cuando era menor",
-   "nota_url": "https://tn.com.ar/policiales/2026/12/11/hackeos-a-mas-de-1400-cuentas-la-justicia-busca-determinar-si-el-estudiante-de-la-utn-empezo-cuando-era-menor/",
+   "tema": "real madrid - osasuna",
+   "busquedas": "5000+",
+   "nota": "Real Madrid vs Osasuna, en vivo, por La Liga de España: minuto a minuto y qué canal pasa el partido por TV",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/13/real-madrid-vs-osasuna-en-vivo-por-la-fecha-16-de-la-liga-de-espana-hora-donde-ver-y-formaciones/",
    "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de parma fc contra fiorentina",
+   "busquedas": "500+",
+   "nota": "Vanoli to keep Christmas tree formation as Fiorentina visit Parma",
+   "nota_url": "https://m.dongqiudi.com/en/news/405051",
+   "medio": "懂球帝",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "franco mastantuono",
+   "busquedas": "200+",
+   "nota": "Parma vs Fiorentina, en vivo, por la Serie A de Italia: minuto a minuto y qué canal pasa el partido por TV",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/13/parma-vs-fiorentina-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "aníbal pachano",
+   "busquedas": "200+",
+   "nota": "La inesperada revelación de un invitado en la mesa de Juana Viale: \"Tuve un ACV y no me di cuenta\"",
+   "nota_url": "https://www.minutouno.com/espectaculos/la-inesperada-revelacion-un-invitado-la-mesa-juana-viale-tuve-un-acv-y-no-me-di-cuenta-n6355329",
+   "medio": "MinutoUno",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "napoli - milan",
+   "busquedas": "500+",
+   "nota": "Allegri, porte girevoli. La sfida al Diavolo per salvare il posto. E Amorim ora vola",
+   "nota_url": "https://www.ilgiorno.it/milano/sport/milan/alle-2045-allegri-porte-girevoli-be82d288",
+   "medio": "Il Giorno",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "jetsmart",
+   "busquedas": "1000+",
+   "nota": "Elías Suárez asistió a la llegada del vuelo inaugural de la Línea JetSMART en el Aeropuerto “Madre de Ciudades”",
+   "nota_url": "https://diariolapluma.com.ar/elias-suarez-asistio-a-la-llegada-del-vuelo-inaugural-de-la-linea-jetsmart-en-el-aeropuerto-madre-de-ciudades/",
+   "medio": "https://diariolapluma.com.ar/",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "alejandro lerner",
+   "busquedas": "200+",
+   "nota": "Alejandro Lerner rompió el silencio tras ser hospitalizado de urgencia: “Gracias por las preocupaciones”",
+   "nota_url": "https://caras.perfil.com/noticias/actualidad/alejandro-lerner-rompio-silencio-hospitalizado-urgencia-gracias-preocupaciones.phtml",
+   "medio": "Caras",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cinemacenter",
+   "busquedas": "200+",
+   "nota": "\"Dune: Part Three\" lleva a Timothée Chalamet a su papel más exigente",
+   "nota_url": "https://www.infobae.com/entretenimiento/2026/12/13/dune-part-three-lleva-a-timothee-chalamet-a-su-papel-mas-exigente/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de hoffenheim contra bayern",
+   "busquedas": "2000+",
+   "nota": "El Bayern se desploma",
+   "nota_url": "https://www.marca.com/futbol/bundesliga/cronica/2026/12/13/bayern-desploma.html",
+   "medio": "MARCA",
    "relevante": false,
    "temas": []
   }
