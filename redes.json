@@ -1,10 +1,10 @@
 {
- "actualizado": "14/12 05:51",
+ "actualizado": "15/12 02:57",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "WhatsApp",
-   "url": "https://x.com/search?q=WhatsApp",
+   "tema": "Trambus",
+   "url": "https://x.com/search?q=Trambus",
    "relevante": false,
    "temas": []
   },
@@ -15,20 +15,22 @@
    "temas": []
   },
   {
-   "tema": "Tapia",
-   "url": "https://x.com/search?q=Tapia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gaudio",
-   "url": "https://x.com/search?q=Gaudio",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Nakis",
    "url": "https://x.com/search?q=Nakis",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Jorge Macri",
+   "url": "https://x.com/search?q=Jorge%20Macri",
+   "relevante": true,
+   "temas": [
+    "Jorge Macri"
+   ]
+  },
+  {
+   "tema": "Caballito",
+   "url": "https://x.com/search?q=Caballito",
    "relevante": false,
    "temas": []
   },
@@ -39,74 +41,38 @@
    "temas": []
   },
   {
-   "tema": "Copetti",
-   "url": "https://x.com/search?q=Copetti",
+   "tema": "Gaudio",
+   "url": "https://x.com/search?q=Gaudio",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Meta",
-   "url": "https://x.com/search?q=Meta",
+   "tema": "#Atrapados",
+   "url": "https://x.com/search?q=%23Atrapados",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Otamendi",
-   "url": "https://x.com/search?q=Otamendi",
+   "tema": "#lucianopresidente",
+   "url": "https://x.com/search?q=%23lucianopresidente",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Andrada",
-   "url": "https://x.com/search?q=Andrada",
+   "tema": "Tapia",
+   "url": "https://x.com/search?q=Tapia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Driussi",
-   "url": "https://x.com/search?q=Driussi",
+   "tema": "Trump",
+   "url": "https://x.com/search?q=Trump",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Ovando",
-   "url": "https://x.com/search?q=Ovando",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chivas",
-   "url": "https://x.com/search?q=Chivas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "BeltrÃ¡n",
-   "url": "https://x.com/search?q=Beltr%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Mollo",
-   "url": "https://x.com/search?q=Mollo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Central",
-   "url": "https://x.com/search?q=Central",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ponzio",
-   "url": "https://x.com/search?q=Ponzio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Almada",
-   "url": "https://x.com/search?q=Almada",
+   "tema": "Di Carlo",
+   "url": "https://x.com/search?q=Di%20Carlo",
    "relevante": false,
    "temas": []
   },
@@ -117,101 +83,137 @@
    "temas": []
   },
   {
-   "tema": "#Atrapados",
-   "url": "https://x.com/search?q=%23Atrapados",
+   "tema": "WhatsApp",
+   "url": "https://x.com/search?q=WhatsApp",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Horner",
+   "url": "https://x.com/search?q=Horner",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#JohnCenaClassic",
+   "url": "https://x.com/search?q=%23JohnCenaClassic",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#MasterChefCelebrity",
+   "url": "https://x.com/search?q=%23MasterChefCelebrity",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#GranHermanoUY",
+   "url": "https://x.com/search?q=%23GranHermanoUY",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "DOTA",
+   "url": "https://x.com/search?q=DOTA",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Copetti",
+   "url": "https://x.com/search?q=Copetti",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima de hoy",
+   "tema": "brandon williams",
+   "busquedas": "100+",
+   "nota": "Why Stephen Curry Made A Shocking 'Davidson’ Confession Involving Brandon Williams After Warriors Thrash Denver Nuggets",
+   "nota_url": "https://sports.ndtv.com/us/nba/why-stephen-curry-made-a-shocking-davidson-confession-involving-brandon-williams-after-warriors-thrash-denver-nuggets-12449568",
+   "medio": "NDTV Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "jazz - timberwolves",
    "busquedas": "200+",
-   "nota": "Viene en camino una tormenta con 48 horas de duración el domingo 13 y lunes 14: actividad eléctrica, probable caída de granizo y ráfagas de viento de 70 km/h en Corrientes",
-   "nota_url": "https://www.cronista.com/informacion-gral/viene-en-camino-una-tormenta-con-48-horas-de-duracion-el-domingo-13-y-lunes-14-actividad-electrica-probable-caida-de-granizo-y-rafagas-de-viento-de-70-kmh-en-corrientes/",
-   "medio": "El Cronista",
+   "nota": "Timberwolves Jazz Basketball",
+   "nota_url": "https://www.corsicanadailysun.com/sports/national_sports/timberwolves-jazz-basketball/image_7c33bc12-575e-5141-a61f-7a0e775666b9.html",
+   "medio": "Corsicana Daily Sun",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "instagram",
-   "busquedas": "5000+",
-   "nota": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
-   "nota_url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage",
-   "medio": "Bloomberg.com",
+   "tema": "cedric coward",
+   "busquedas": "2000+",
+   "nota": "Stephen Curry News: Drops 40 points in loss",
+   "nota_url": "https://www.rotowire.com/basketball/headlines/stephen-curry-news-drops-40-points-in-loss-543663",
+   "medio": "RotoWire",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "hola",
+   "tema": "lakers - pelicans",
+   "busquedas": "1000+",
+   "nota": "DraftKings Bonus Code: Spend $5, Get $150 - Pelicans vs. Lakers (December 14)",
+   "nota_url": "https://www.wsn.com/promos/draftkings-bonus-code-nba-pelicans-vs-lakers-12-14-2026/",
+   "medio": "WSN.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mavericks - bucks",
+   "busquedas": "100+",
+   "nota": "Bucks Mavericks Basketball",
+   "nota_url": "https://www.corsicanadailysun.com/sports/national_sports/bucks-mavericks-basketball/image_31d568f0-6717-5302-a526-644e2fbb038c.html",
+   "medio": "Corsicana Daily Sun",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "maru botana",
+   "busquedas": "200+",
+   "nota": "Así luce hoy Matías, el tercer hijo de Maru Botana a sus 23 años",
+   "nota_url": "https://www.lagaceta.com.ar/nota/1166941/espectaculos/asi-luce-hoy-matias-tercer-hijo-maru-botana-sus-23-anos.html",
+   "medio": "La Gaceta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima junin",
+   "busquedas": "200+",
+   "nota": "Clima en Pergamino hoy: cuál es el pronóstico del tiempo para el 13 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/pergamino/clima-en-pergamino-hoy-cual-es-el-pronostico-del-tiempo-para-el-13-de-diciembre-de-2026-nid12122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rockets - knicks",
    "busquedas": "500+",
-   "nota": "100 fotos: la gran final del Abierto de Polo de Palermo 2026",
-   "nota_url": "https://www.infobae.com/fotos/2026/12/13/100-fotos-la-gran-final-del-abierto-de-polo-de-palermo-2026/",
+   "nota": "Jalen Brunson News: Cleared to return",
+   "nota_url": "https://www.rotowire.com/basketball/headlines/jalen-brunson-news-cleared-to-return-543651",
+   "medio": "RotoWire",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "tuli",
+   "busquedas": "500+",
+   "nota": "Luck Ra habló del cruce de Tuli Acosta con Wanda Nara: “Lo hizo muy bien y se re plantó”",
+   "nota_url": "https://www.infobae.com/video/teleshow/luck-ra-hablo-del-cruce-de-tuli-acosta-con-wanda-nara-lo-hizo-muy-bien-y-se-re-planto/AIoSlrBJ/",
    "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "se cayo instagram",
-   "busquedas": "5000+",
-   "nota": "¿Se cayeron Instagram, WhatsApp y Facebook? Usuarios reportan fallas en las plataformas de Meta",
-   "nota_url": "https://www.diariopanorama.com/noticia/576178/se-cayeron-instagram-whatsapp-facebook-usuarios-reportan-fallas-plataformas-meta",
-   "medio": "Diario Panorama",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fast",
-   "busquedas": "200+",
-   "nota": "7 Fast Food Chains That Are No Longer Worth The Wait Or The Money",
-   "nota_url": "https://www.aol.com/articles/7-fast-food-chains-no-110000000.html",
-   "medio": "AOL.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima bahia blanca",
-   "busquedas": "200+",
-   "nota": "La primavera inicia su tramo final con un día soleado y una máxima de 26 grados",
-   "nota_url": "https://www.labrujula24.com/notas/2026/12/10/la-primavera-inicia-su-lenta-despedida-con-un-dia-soleado-y-temperatura-moderada-n534869/",
-   "medio": "La Brújula 24",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "afganistán",
-   "busquedas": "500+",
-   "nota": "Afganistán y la estirpe de las sin nombre",
-   "nota_url": "https://www.ellitoral.com/opinion/afganistan-talibanes-islamismo-musulmanes-radicalizados-extremismo-terrorismo-islamico-fanatismo-religion-teocracias-discriminacion-humillacion-esclavitud-sometimiento-barbarie-retrogrados_0_v6FHXNscBy.html",
-   "medio": "El Litoral",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ruta nacional 20",
-   "busquedas": "500+",
-   "nota": "Tragedia vial en Córdoba: dos muertos y otras dos personas heridas tras un choque frontal en Villa Dolores",
-   "nota_url": "https://www.infobae.com/sociedad/policiales/2026/12/13/tragedia-vial-en-cordoba-un-muerto-y-tres-heridos-tras-el-choque-entre-dos-vehiculos-en-villa-dolores/",
-   "medio": "Infobae",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "packers - bills",
-   "busquedas": "100+",
-   "nota": "Packers' LaFleur says he shouldn't have called for long field goal try in 40-37 loss to Bills",
-   "nota_url": "https://abcnews.com/Sports/wireStory/packers-lafleur-called-long-field-goal-40-37-138898232",
-   "medio": "ABC News - Breaking News, Latest News and Videos",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "río limay",
-   "busquedas": "100+",
-   "nota": "Después de seis días de búsqueda, encontraron a Ignacio: el dolor de una familia que esperaba noticias al lado del río",
-   "nota_url": "https://www.lmneuquen.com/neuquen/despues-seis-dias-busqueda-encontraron-ignacio-el-dolor-una-familia-que-esperaba-noticias-al-lado-del-rio-n1264780",
-   "medio": "Lmneuquen.com",
-   "relevante": false,
+   "tema": "karina mazzocco",
+   "busquedas": "1000+",
+   "nota": "La emoción de Karina Mazzocco tras la consagración de su hijo como campeón de la Fórmula 3 Metropolitana",
+   "nota_url": "https://www.revistagente.com/entretenimiento/la-emocion-de-karina-mazzocco-tras-la-consagracion-de-su-hijo-como-campeon-de-la-formula-3-metropolitana/",
+   "medio": "Revista GENTE",
+   "relevante": true,
    "temas": []
   }
  ],
