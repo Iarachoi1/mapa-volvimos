@@ -1,40 +1,16 @@
 {
- "actualizado": "16/12 10:09",
+ "actualizado": "16/12 18:59",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "Trambus",
-   "url": "https://x.com/search?q=Trambus",
+   "tema": "Ficha Limpia",
+   "url": "https://x.com/search?q=Ficha%20Limpia",
    "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ley de Discapacidad",
-   "url": "https://x.com/search?q=Ley%20de%20Discapacidad",
-   "relevante": true,
    "temas": []
   },
   {
    "tema": "Doomsday",
    "url": "https://x.com/search?q=Doomsday",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#ElClubDelMoro",
-   "url": "https://x.com/search?q=%23ElClubDelMoro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#GranHermanoCHV",
-   "url": "https://x.com/search?q=%23GranHermanoCHV",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenMiercoles",
-   "url": "https://x.com/search?q=%23BuenMiercoles",
    "relevante": false,
    "temas": []
   },
@@ -45,8 +21,32 @@
    "temas": []
   },
   {
-   "tema": "Mundial 2030",
-   "url": "https://x.com/search?q=Mundial%202030",
+   "tema": "Reforma Electoral",
+   "url": "https://x.com/search?q=Reforma%20Electoral",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Con 139",
+   "url": "https://x.com/search?q=Con%20139",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#GranHermanoCHV",
+   "url": "https://x.com/search?q=%23GranHermanoCHV",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Mirtha Legrand",
+   "url": "https://x.com/search?q=Mirtha%20Legrand",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Chau PASO",
+   "url": "https://x.com/search?q=Chau%20PASO",
    "relevante": false,
    "temas": []
   },
@@ -57,38 +57,20 @@
    "temas": []
   },
   {
+   "tema": "Trambus",
+   "url": "https://x.com/search?q=Trambus",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Trump",
    "url": "https://x.com/search?q=Trump",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#Atrapados",
-   "url": "https://x.com/search?q=%23Atrapados",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "irÃ­a",
-   "url": "https://x.com/search?q=ir%C3%83%C2%ADa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Formosa",
-   "url": "https://x.com/search?q=Formosa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ley JoaquÃ­n",
-   "url": "https://x.com/search?q=Ley%20Joaqu%C3%83%C2%ADn",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "Bessent",
-   "url": "https://x.com/search?q=Bessent",
+   "tema": "Marvel",
+   "url": "https://x.com/search?q=Marvel",
    "relevante": false,
    "temas": []
   },
@@ -99,122 +81,136 @@
    "temas": []
   },
   {
-   "tema": "Jorge Macri",
-   "url": "https://x.com/search?q=Jorge%20Macri",
-   "relevante": true,
-   "temas": [
-    "Jorge Macri"
-   ]
-  },
-  {
-   "tema": "Holan",
-   "url": "https://x.com/search?q=Holan",
+   "tema": "Kudelka",
+   "url": "https://x.com/search?q=Kudelka",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CABA",
-   "url": "https://x.com/search?q=CABA",
-   "relevante": true,
-   "temas": [
-    "Ciudad"
-   ]
+   "tema": "Secret Wars",
+   "url": "https://x.com/search?q=Secret%20Wars",
+   "relevante": false,
+   "temas": []
   },
   {
-   "tema": "#RESPECTKIMNAMJOON",
-   "url": "https://x.com/search?q=%23RESPECTKIMNAMJOON",
+   "tema": "Formosa",
+   "url": "https://x.com/search?q=Formosa",
    "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Mundial 2030",
+   "url": "https://x.com/search?q=Mundial%202030",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Bessent",
+   "url": "https://x.com/search?q=Bessent",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Atrapados",
+   "url": "https://x.com/search?q=%23Atrapados",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Congreso",
+   "url": "https://x.com/search?q=Congreso",
+   "relevante": true,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "criticas doomsday",
+   "tema": "wanda nara",
    "busquedas": "500+",
-   "nota": "Avengers: Doomsday llega a la pantalla del Cine Maitén con su estreno nacional – Sitio oficial",
-   "nota_url": "https://www.malargue.gov.ar/avengers-doomsday-llega-a-la-pantalla-del-cine-maiten-con-su-estreno-nacional/",
-   "medio": "Municipalidad de Malargüe",
+   "nota": "La jugarreta millonaria de la China Suárez que salvará a Mauro Icardi de las denuncias de Wanda Nara",
+   "nota_url": "https://www.bigbangnews.com/show/la-jugarreta-millonaria-china-suarez-salvara-mauro-icardi-denuncias-wanda-nara-n104248",
+   "medio": "Big Bang! News",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "comisario",
+   "tema": "santiago vázquez",
    "busquedas": "100+",
-   "nota": "David Uclés revela que ha denunciado cinco veces amenazas de muerte: \"Este libro es toda mi vida\"",
-   "nota_url": "https://www.articulo14.es/cultura/david-ucles-revela-que-ha-denunciado-cinco-veces-amenazas-de-muerte-este-libro-es-toda-mi-vida-20261215.html",
-   "medio": "Artículo 14",
+   "nota": "“Volvería a elegirte en todas las vidas”: la emotiva carta de Nico Vázquez a una década de la partida de su hermano Santiago",
+   "nota_url": "https://www.elnueve.com/contenidos/volveria-a-elegirte-en-todas-las-vidas-la-emotiva-carta-de-nico-vazquez-a-una-decada-de-la-partida-de-su-hermano-santiago_20261216/",
+   "medio": "Canal 9 Televida",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "supermercado",
+   "tema": "monja",
    "busquedas": "200+",
-   "nota": "¿Cuándo abrirá el supermercado de Granja Benedetti en el ex Hiper Libertad?",
-   "nota_url": "https://www.mdzol.com/sociedad/2026/12/16/cuando-abrira-el-supermercado-de-granja-benedetti-en-el-ex-hiper-libertad-2002515.html",
-   "medio": "MDZ Online",
+   "nota": "\"Eran dos soles\": el dolor y homenaje de la comunidad por la muerte de la monja María y de Umma",
+   "nota_url": "https://www.lavoz.com.ar/ciudadanos/cordoba-ciudad-cordoba-religiosa-comunidad-religiosa-iglesia_0_Q3QnPTmIuz.html",
+   "medio": "La Voz del Interior",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "cenat",
+   "tema": "osasuna",
    "busquedas": "200+",
-   "nota": "Marvel’s ‘Avengers’ Influencer Gamble Backfired. Founders Can Avoid the Same Mistake",
-   "nota_url": "https://www.inc.com/ashley-couto/marvel-avengers-kai-cenat-influencer-twitch-stream-startup-founders/91451181",
-   "medio": "Inc.com",
+   "nota": "Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to Keep Title Hopes Alive",
+   "nota_url": "https://twaslnews1.twaslnews.com/9495766/",
+   "medio": "شبكة تواصل الإخبارية",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "lewisuchus",
+   "tema": "paso",
+   "busquedas": "200+",
+   "nota": "El Gobierno consiguió quórum para suspender las PASO con ayuda de los gobernadores y el radicalismo",
+   "nota_url": "https://www.lapoliticaonline.com/congreso/el-oficialismo-consiguio-quorum-para-suspender-las-paso-con-ayuda-de-los-cordobeses-y-el-radicalismo/",
+   "medio": "La Política Online",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "clima necochea",
+   "busquedas": "100+",
+   "nota": "Vuelve el calor a Necochea y Quequén este miércoles con 27 grados y posibles tormentas",
+   "nota_url": "https://nden.com.ar/nota/39037/vuelve-el-calor-a-necochea-y-quequen-este-miercoles-con-27-grados-y-posibles-tormentas/",
+   "medio": "Noticias de Necochea",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "sporting lisboa - atlético clube de portugal",
+   "busquedas": "200+",
+   "nota": "Live: Sporting Lisbon vs Atlético CP | Taça de Portugal",
+   "nota_url": "https://www.beinsports.com/en-us/soccer/articles/live-sporting-lisbon-vs-atl%C3%A9tico-cp-ta%C3%A7a-de-portugal-2026-12-16",
+   "medio": "beIN SPORTS",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "china suárez",
+   "busquedas": "10000+",
+   "nota": "La fuerte decisión de la Justicia con las hijas de Wanda Nara y Mauro Icardi tras el anuncio de embarazo de la China Suárez",
+   "nota_url": "https://la100.cienradios.com/espectaculos/la-fuerte-decision-de-la-justicia-con-las-hijas-de-wanda-nara-y-mauro-icardi-tras-el-anuncio-de-embarazo-de-la-china-suarez/",
+   "medio": "La 100",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "liverpool fc contra afc bournemouth",
    "busquedas": "1000+",
-   "nota": "Paleontólogos argentinos descubrieron el ejemplar más completo del animal más cercano a los dinosaurios",
-   "nota_url": "https://www.clarin.com/sociedad/paleontologos-argentinos-descubrieron-ejemplar-completo-animal-cercano-dinosaurios_0_jPDFOXRuUd.html",
-   "medio": "Clarin.com",
+   "nota": "Liverpool vs. Bournemouth, EN VIVO: dónde ver por TV y ONLINE",
+   "nota_url": "https://www.tycsports.com/futbol-internacional/liverpool-vs-bournemouth-en-vivo-donde-ver-por-tv-y-online-id775231.html",
+   "medio": "TyC Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "daniel rossi",
-   "busquedas": "200+",
-   "nota": "Murió Daniel “El Caver” Rossi, el modelo argentino que conquistó a Madonna",
-   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/12/16/murio-daniel-el-caver-rossi-el-modelo-argentino-que-conquisto-a-madonna/",
-   "medio": "eltrecetv",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "coronavirus",
-   "busquedas": "1000+",
-   "nota": "Nuevas variantes de Covid, nuevos casos de gripe: ¿Cuál es la situación en Mar del Plata?",
-   "nota_url": "https://www.lu9mardelplata.com.ar/nuevas-variantes-de-covid-nuevos-casos-de-gripe-cual-es-la-situacion-en-mar-del-plata",
-   "medio": "LU9 | Mar del Plata",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima bahia blanca",
-   "busquedas": "100+",
-   "nota": "Clima en Bahía Blanca hoy: cuál es el pronóstico del tiempo para el 16 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/bahia-blanca/clima-en-bahia-blanca-hoy-cual-es-el-pronostico-del-tiempo-para-el-16-de-diciembre-de-2026-nid15122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "barby franco",
-   "busquedas": "200+",
-   "nota": "Pampita y Anita García Moritán brillaron con sus looks románticos en el cumpleaños de Sarah Burlando",
-   "nota_url": "https://caras.perfil.com/noticias/moda/pampita-anita-garcia-moritan-brillaron-looks-romanticos-cumpleanos-sarah-burlando.phtml",
-   "medio": "Caras",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cuando llega",
-   "busquedas": "100+",
-   "nota": "Ciudad Autónoma de Buenos Aires tuvo una jornada de cielo claro y calor durante este martes 15 de diciembre",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/15/clima-en-ciudad-autonoma-de-buenos-aires-hoy-martes-15-de-diciembre-cielo-claro-y-temperatura-calida/",
-   "medio": "TN",
+   "tema": "el niño",
+   "busquedas": "5000+",
+   "nota": "El Niño se acerca a su máxima intensidad y podría traer inundaciones, sequías y más calor hasta comienzos de 2027",
+   "nota_url": "https://www.perspectivasur.com/1048366044-el-nino-se-acerca-a-su-maxima-intensidad-y-podria-traer-inundaciones-sequias-y-mas-calor-hasta-comienzos-de-2027",
+   "medio": "Perspectiva Sur",
    "relevante": true,
    "temas": []
   }
