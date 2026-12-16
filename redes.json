@@ -1,34 +1,40 @@
 {
- "actualizado": "15/12 22:56",
+ "actualizado": "16/12 10:09",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "IrÃ­a",
-   "url": "https://x.com/search?q=Ir%C3%83%C2%ADa",
+   "tema": "Trambus",
+   "url": "https://x.com/search?q=Trambus",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Juan RomÃ¡n Riquelme",
-   "url": "https://x.com/search?q=Juan%20Rom%C3%83%C2%A1n%20Riquelme",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "El FMI",
-   "url": "https://x.com/search?q=El%20FMI",
+   "tema": "Ley de Discapacidad",
+   "url": "https://x.com/search?q=Ley%20de%20Discapacidad",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "Pablo NoguÃ©s",
-   "url": "https://x.com/search?q=Pablo%20Nogu%C3%83%C2%A9s",
+   "tema": "Doomsday",
+   "url": "https://x.com/search?q=Doomsday",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Scott",
-   "url": "https://x.com/search?q=Scott",
+   "tema": "#ElClubDelMoro",
+   "url": "https://x.com/search?q=%23ElClubDelMoro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#GranHermanoCHV",
+   "url": "https://x.com/search?q=%23GranHermanoCHV",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenMiercoles",
+   "url": "https://x.com/search?q=%23BuenMiercoles",
    "relevante": false,
    "temas": []
   },
@@ -39,50 +45,8 @@
    "temas": []
   },
   {
-   "tema": "Nahuel Losada",
-   "url": "https://x.com/search?q=Nahuel%20Losada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Eva de Dominici",
-   "url": "https://x.com/search?q=Eva%20de%20Dominici",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#EsMiSueÃ±o",
-   "url": "https://x.com/search?q=%23EsMiSue%C3%83%C2%B1o",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Kudelka",
-   "url": "https://x.com/search?q=Kudelka",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Boero",
-   "url": "https://x.com/search?q=Boero",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#integracionlivie",
-   "url": "https://x.com/search?q=%23integracionlivie",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "TyC Sports",
-   "url": "https://x.com/search?q=TyC%20Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Toto",
-   "url": "https://x.com/search?q=Toto",
+   "tema": "Mundial 2030",
+   "url": "https://x.com/search?q=Mundial%202030",
    "relevante": false,
    "temas": []
   },
@@ -93,20 +57,20 @@
    "temas": []
   },
   {
-   "tema": "Doomsday",
-   "url": "https://x.com/search?q=Doomsday",
+   "tema": "Trump",
+   "url": "https://x.com/search?q=Trump",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#K4OSXMOVISTAR",
-   "url": "https://x.com/search?q=%23K4OSXMOVISTAR",
+   "tema": "#Atrapados",
+   "url": "https://x.com/search?q=%23Atrapados",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Narnia",
-   "url": "https://x.com/search?q=Narnia",
+   "tema": "irÃ­a",
+   "url": "https://x.com/search?q=ir%C3%83%C2%ADa",
    "relevante": false,
    "temas": []
   },
@@ -117,101 +81,141 @@
    "temas": []
   },
   {
-   "tema": "Benito",
-   "url": "https://x.com/search?q=Benito",
+   "tema": "Ley JoaquÃ­n",
+   "url": "https://x.com/search?q=Ley%20Joaqu%C3%83%C2%ADn",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Bessent",
+   "url": "https://x.com/search?q=Bessent",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "El FMI",
+   "url": "https://x.com/search?q=El%20FMI",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Jorge Macri",
+   "url": "https://x.com/search?q=Jorge%20Macri",
+   "relevante": true,
+   "temas": [
+    "Jorge Macri"
+   ]
+  },
+  {
+   "tema": "Holan",
+   "url": "https://x.com/search?q=Holan",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "CABA",
+   "url": "https://x.com/search?q=CABA",
+   "relevante": true,
+   "temas": [
+    "Ciudad"
+   ]
+  },
+  {
+   "tema": "#RESPECTKIMNAMJOON",
+   "url": "https://x.com/search?q=%23RESPECTKIMNAMJOON",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "quiniela de tucuman",
-   "busquedas": "1000+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "diego bollo apross",
+   "tema": "criticas doomsday",
    "busquedas": "500+",
-   "nota": "Detuvieron al gerente de Comunicaciones de Apross por presunto fraude",
-   "nota_url": "https://villamariavivo.com/detuvieron-al-gerente-de-comunicaciones-de-apross-por-presunto-fraude/",
-   "medio": "Villa María VIVO",
+   "nota": "Avengers: Doomsday llega a la pantalla del Cine Maitén con su estreno nacional – Sitio oficial",
+   "nota_url": "https://www.malargue.gov.ar/avengers-doomsday-llega-a-la-pantalla-del-cine-maiten-con-su-estreno-nacional/",
+   "medio": "Municipalidad de Malargüe",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "gustavo del prete",
+   "tema": "comisario",
    "busquedas": "100+",
-   "nota": "San Lorenzo se encamina a definición acerca del futuro de Gustavo Del Prete",
-   "nota_url": "https://elintransigente.com/2026/12/15/san-lorenzo-encamina-definicion-acerca-futuro-gustavo-prete/",
-   "medio": "El Intransigente",
+   "nota": "David Uclés revela que ha denunciado cinco veces amenazas de muerte: \"Este libro es toda mi vida\"",
+   "nota_url": "https://www.articulo14.es/cultura/david-ucles-revela-que-ha-denunciado-cinco-veces-amenazas-de-muerte-este-libro-es-toda-mi-vida-20261215.html",
+   "medio": "Artículo 14",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "justicia",
+   "tema": "supermercado",
+   "busquedas": "200+",
+   "nota": "¿Cuándo abrirá el supermercado de Granja Benedetti en el ex Hiper Libertad?",
+   "nota_url": "https://www.mdzol.com/sociedad/2026/12/16/cuando-abrira-el-supermercado-de-granja-benedetti-en-el-ex-hiper-libertad-2002515.html",
+   "medio": "MDZ Online",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cenat",
+   "busquedas": "200+",
+   "nota": "Marvel’s ‘Avengers’ Influencer Gamble Backfired. Founders Can Avoid the Same Mistake",
+   "nota_url": "https://www.inc.com/ashley-couto/marvel-avengers-kai-cenat-influencer-twitch-stream-startup-founders/91451181",
+   "medio": "Inc.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lewisuchus",
    "busquedas": "1000+",
-   "nota": "“Quiero justicia por mi nieto”: el desgarrador reclamo de la abuela de Ramiro, el nene asesinado en San Fernando",
-   "nota_url": "https://tn.com.ar/policiales/2026/12/15/quiero-justicia-por-mi-nieto-el-desgarrador-reclamo-de-la-abuela-de-ramiro-el-nene-de-10-anos-asesinado-en-san-fernando/",
+   "nota": "Paleontólogos argentinos descubrieron el ejemplar más completo del animal más cercano a los dinosaurios",
+   "nota_url": "https://www.clarin.com/sociedad/paleontologos-argentinos-descubrieron-ejemplar-completo-animal-cercano-dinosaurios_0_jPDFOXRuUd.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "daniel rossi",
+   "busquedas": "200+",
+   "nota": "Murió Daniel “El Caver” Rossi, el modelo argentino que conquistó a Madonna",
+   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/12/16/murio-daniel-el-caver-rossi-el-modelo-argentino-que-conquisto-a-madonna/",
+   "medio": "eltrecetv",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "coronavirus",
+   "busquedas": "1000+",
+   "nota": "Nuevas variantes de Covid, nuevos casos de gripe: ¿Cuál es la situación en Mar del Plata?",
+   "nota_url": "https://www.lu9mardelplata.com.ar/nuevas-variantes-de-covid-nuevos-casos-de-gripe-cual-es-la-situacion-en-mar-del-plata",
+   "medio": "LU9 | Mar del Plata",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima bahia blanca",
+   "busquedas": "100+",
+   "nota": "Clima en Bahía Blanca hoy: cuál es el pronóstico del tiempo para el 16 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/bahia-blanca/clima-en-bahia-blanca-hoy-cual-es-el-pronostico-del-tiempo-para-el-16-de-diciembre-de-2026-nid15122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "barby franco",
+   "busquedas": "200+",
+   "nota": "Pampita y Anita García Moritán brillaron con sus looks románticos en el cumpleaños de Sarah Burlando",
+   "nota_url": "https://caras.perfil.com/noticias/moda/pampita-anita-garcia-moritan-brillaron-looks-romanticos-cumpleanos-sarah-burlando.phtml",
+   "medio": "Caras",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cuando llega",
+   "busquedas": "100+",
+   "nota": "Ciudad Autónoma de Buenos Aires tuvo una jornada de cielo claro y calor durante este martes 15 de diciembre",
+   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/15/clima-en-ciudad-autonoma-de-buenos-aires-hoy-martes-15-de-diciembre-cielo-claro-y-temperatura-calida/",
    "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "poceada chaqueña",
-   "busquedas": "500+",
-   "nota": "La Poceada Chaqueña quedó vacante: ¿a cuánto llegó el pozo acumulado?",
-   "nota_url": "https://www.diariochaco.com/701604-la-poceada-chaquena-quedo-vacante-a-cuanto-llego-el-pozo-acumulado",
-   "medio": "Diario Chaco",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "universidad de buenos aires",
-   "busquedas": "200+",
-   "nota": "Crisis secundaria: el 56% de ingresantes a la UBA cree que llega sin la preparación adecuada",
-   "nota_url": "https://educaciondebate.com.ar/crisis-secundaria-mitad-de-ingresantes-a-la-uba-sin-la-preparacion-adecuada.html",
-   "medio": "educacion debate",
    "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "sorteo extraordinario de navidad",
-   "busquedas": "500+",
-   "nota": "Gordo de Navidad 2026: cuánto cuesta el billete entero y la fracción, fecha y premios",
-   "nota_url": "https://www.ambito.com/economia/gordo-navidad-2026-cuanto-cuesta-el-billete-entero-y-la-fraccion-fecha-y-premios-n6355578",
-   "medio": "Ambito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "anthropic",
-   "busquedas": "500+",
-   "nota": "Anthropic paper names unreleased Model 7 at 186 AECI",
-   "nota_url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci/",
-   "medio": "TestingCatalog AI News",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela nacional nocturna de hoy 21 hs",
-   "busquedas": "200+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela hoy",
-   "busquedas": "200+",
-   "nota": "Quiniela matutina: conocé los números ganadores de hoy lunes 14 de diciembre.",
-   "nota_url": "https://www.cadena3.com/noticia/sociedad/quiniela-matutina-conoce-los-numeros-ganadores-de-hoy-lunes-14-de-diciembre_621934",
-   "medio": "Cadena 3 Argentina",
-   "relevante": false,
    "temas": []
   }
  ],
