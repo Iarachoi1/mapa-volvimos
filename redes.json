@@ -1,7 +1,13 @@
 {
- "actualizado": "17/12 13:11",
+ "actualizado": "17/12 17:52",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "#QuieroLaPrimeraVuelta",
+   "url": "https://x.com/search?q=%23QuieroLaPrimeraVuelta",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Wanda",
    "url": "https://x.com/search?q=Wanda",
@@ -11,6 +17,30 @@
   {
    "tema": "Icardi",
    "url": "https://x.com/search?q=Icardi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Cristina Kirchner",
+   "url": "https://x.com/search?q=Cristina%20Kirchner",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Lali",
+   "url": "https://x.com/search?q=Lali",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pedro Rosemblat",
+   "url": "https://x.com/search?q=Pedro%20Rosemblat",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
    "relevante": false,
    "temas": []
   },
@@ -27,32 +57,14 @@
    "temas": []
   },
   {
-   "tema": "#nadiedicenada",
-   "url": "https://x.com/search?q=%23nadiedicenada",
+   "tema": "#santafetwt",
+   "url": "https://x.com/search?q=%23santafetwt",
    "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ley Malvinas",
-   "url": "https://x.com/search?q=Ley%20Malvinas",
-   "relevante": true,
    "temas": []
   },
   {
    "tema": "Thor",
    "url": "https://x.com/search?q=Thor",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "VicuÃ±a",
-   "url": "https://x.com/search?q=Vicu%C3%83%C2%B1a",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Marvel",
-   "url": "https://x.com/search?q=Marvel",
    "relevante": false,
    "temas": []
   },
@@ -63,154 +75,142 @@
    "temas": []
   },
   {
-   "tema": "Loki",
-   "url": "https://x.com/search?q=Loki",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Las PASO",
-   "url": "https://x.com/search?q=Las%20PASO",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pampita",
-   "url": "https://x.com/search?q=Pampita",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenJueves",
-   "url": "https://x.com/search?q=%23BuenJueves",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Aslan",
-   "url": "https://x.com/search?q=Aslan",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "LET ME KNOW",
-   "url": "https://x.com/search?q=LET%20ME%20KNOW",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Steve Rogers",
-   "url": "https://x.com/search?q=Steve%20Rogers",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#FuriaEnAtrapados",
-   "url": "https://x.com/search?q=%23FuriaEnAtrapados",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Congreso",
-   "url": "https://x.com/search?q=Congreso",
+   "tema": "Ley Malvinas",
+   "url": "https://x.com/search?q=Ley%20Malvinas",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "Aldo Leiva",
-   "url": "https://x.com/search?q=Aldo%20Leiva",
+   "tema": "Casa Rosada",
+   "url": "https://x.com/search?q=Casa%20Rosada",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gelatina",
+   "url": "https://x.com/search?q=Gelatina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Marvel",
+   "url": "https://x.com/search?q=Marvel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "CasaciÃ³n",
+   "url": "https://x.com/search?q=Casaci%C3%83%C2%B3n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Borinsky",
+   "url": "https://x.com/search?q=Borinsky",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "VicuÃ±a",
+   "url": "https://x.com/search?q=Vicu%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Loki",
+   "url": "https://x.com/search?q=Loki",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "diego simeone",
-   "busquedas": "2000+",
-   "nota": "Atlético de Madrid: Cerezo habla del futuro de Simeone y la situación de Julián",
-   "nota_url": "https://www.espn.com.ar/futbol/espana/nota/_/id/17642490/atletico-madrid-cerezo-futuro-simeone-situacion-julian",
-   "medio": "ESPN Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "matías abaldo",
-   "busquedas": "200+",
-   "nota": "Oferta desde el futbol europeo por Abaldo",
-   "nota_url": "https://onefootball.com/es/noticias/oferta-desde-el-futbol-europeo-por-abaldo-43975288",
-   "medio": "OneFootball",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "accidente brasil",
-   "busquedas": "200+",
-   "nota": "“Creemos que el camión se cruzó de carril”: el testimonio de uno de los pasajeros",
-   "nota_url": "https://www.clarin.com/videos/creemos-camion-cruzo-carril-testimonio-pasajeros_3_WKF5XPqH7e.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "paro ate aeropuertos",
-   "busquedas": "100+",
-   "nota": "Los vuelos operaron con normalidad este jueves a la mañana pese al paro anunciado por ATE",
-   "nota_url": "https://www.cadena3.com/noticia/sociedad/los-vuelos-operaron-con-normalidad-este-jueves-a-la-manana-pese-al-paro-anunciado-por-ate_622682",
-   "medio": "Cadena 3 Argentina",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "sorteo copa libertadores 2027",
-   "busquedas": "500+",
-   "nota": "Empieza la Copa Libertadores 2027 con el sorteo de la primera fase",
-   "nota_url": "https://www.pagina12.com.ar/2026/12/16/empieza-la-copa-libertadores-2027-con-el-sorteo-de-la-primera-fase/",
-   "medio": "Página|12",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "clima mar del plata",
-   "busquedas": "500+",
-   "nota": "Clima en Mar del Plata: jueves con mucha lluvia y máxima de 30 grados",
-   "nota_url": "https://ahoramardelplata.com.ar/2/clima-en-mar-del-plata-jueves-con-mucha-lluvia-y-maxima-de-30-grados",
-   "medio": "AHORA Mar del Plata",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "al riyadh - al ittihad",
-   "busquedas": "200+",
-   "nota": "Prediction Al Riyadh vs Al Ittihad: analysis, odds and betting tips",
-   "nota_url": "https://betmines.com/match-preview/al-riyadh-vs-al-ittihad-prediction-match-preview-and-analysis-pro-league-17-12-2026",
-   "medio": "BetMines",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "davoo xeneize",
-   "busquedas": "200+",
-   "nota": "Viral: Davoo Xeneize desconcertó a todos con el insólito pedido de vacaciones pagas que le hizo su editor",
-   "nota_url": "https://www.lmneuquen.com/espectaculos/viral-davoo-xeneize-desconcerto-todos-el-insolito-pedido-vacaciones-pagas-que-le-hizo-su-editor-n1265299",
-   "medio": "Lmneuquen.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "alberto fernández",
+   "tema": "choque frontal",
    "busquedas": "1000+",
-   "nota": "Un diputado chileno pide que Kast retire su apoyo a Argentina en su reclamo por Malvinas",
-   "nota_url": "https://www.pagina12.com.ar/2026/12/15/un-diputado-chileno-pide-que-kast-retire-su-apoyo-a-argentina-en-su-reclamo-por-malvinas/",
-   "medio": "Página|12",
-   "relevante": true,
+   "nota": "El dueño de la empresa y un pasajero del micro que chocó en el sur de Brasil dieron detalles del accidente",
+   "nota_url": "https://www.lanacion.com.ar/sociedad/el-dueno-de-la-empresa-y-un-pasajero-del-micro-que-choco-en-el-sur-de-brasil-dieron-detalles-del-nid17122026/",
+   "medio": "La Nación",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "jonatan gómez",
+   "tema": "dólar blue",
+   "busquedas": "2000+",
+   "nota": "Dólar hoy: a cuánto cerró este jueves 17 de diciembre",
+   "nota_url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357080",
+   "medio": "Ambito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "nicolás valentini",
    "busquedas": "100+",
-   "nota": "El ex-Central que vuelve al fútbol tras contar sus problemas de ludopatía",
-   "nota_url": "https://www.lacapital.com.ar/ovacion/el-ex-central-que-vuelve-al-futbol-contar-sus-problemas-ludopatia-n10298033.html",
-   "medio": "La Capital",
+   "nota": "Nicolás Valentini confesó su deseo de volver a Boca y un arrepentimiento: “El fútbol es un negocio”",
+   "nota_url": "https://bolavip.com/ar/boca/nicolas-valentini-confeso-su-deseo-de-volver-a-boca-y-un-arrepentimiento-el-futbol-es-un-negocio",
+   "medio": "Bolavip Argentina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "real ávila contra real madrid",
+   "busquedas": "2000+",
+   "nota": "El Real Ávila, el equipo que se plantearon comprar Arturo Valls y David Broncano: “Era una idea muy romántica y muy chula”",
+   "nota_url": "https://www.infobae.com/espana/deportes/2026/12/17/el-real-avila-el-equipo-que-se-plantearon-comprar-arturo-valls-y-david-broncano-era-una-idea-muy-romantica-y-muy-chula/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "benfica - tondela",
+   "busquedas": "500+",
+   "nota": "Hoje pode ver em direto na TV…",
+   "nota_url": "https://sapo.pt/artigo/hoje-pode-ver-em-direto-na-tv-6b2388f3fe173f2a74c8020c",
+   "medio": "SAPO",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "conference league",
+   "busquedas": "200+",
+   "nota": "Licensable picture: EU prosecutors and Spanish police raid Vox headquarters in Madrid over possible fraud",
+   "nota_url": "https://www.reutersconnect.com/item/eu-prosecutors-and-spanish-police-raid-vox-headquarters-in-madrid-over-possible-fraud/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQ5UEFRWkZHRQ",
+   "medio": "Reuters Connect",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ajax",
+   "busquedas": "200+",
+   "nota": "Nieuwe dreun voor Kairat Almaty: ook topscorer afwezig tegen FC Twente",
+   "nota_url": "https://www.twenteinsite.nl/fc-twente-nieuws/nieuwe-dreun-voor-kairat-almaty-ook-topscorer-afwezig-tegen-fc-twente?comment=342258",
+   "medio": "Twente Insite",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "everton",
+   "busquedas": "100+",
+   "nota": "Garner's Quarter-Final Preview & 'Biggest Game' Claim",
+   "nota_url": "https://www.evertonfc.com/news/2026/december/17/Garner-s-Quarter-Final-Preview----Biggest-Game--Claim/",
+   "medio": "Everton FC",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "privatización",
+   "busquedas": "100+",
+   "nota": "A último momento, volvieron a postergar el traspaso de Aysa a sus nuevos dueños",
+   "nota_url": "https://tn.com.ar/economia/2026/12/17/el-gobierno-firma-la-privatizacion-de-aysa-y-apuesta-a-sumar-us340-millones-para-afrontar-los-vencimientos-de-deuda/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "atleta",
+   "busquedas": "200+",
+   "nota": "Murió a los 30 años una fisicoculturista francesa que se consagró campeona de Europa",
+   "nota_url": "https://www.lanacion.com.ar/deportes/murio-a-los-30-anos-una-fisicoculturista-francesa-que-se-consagro-campeona-de-europa-nid17122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   }
