@@ -1,7 +1,19 @@
 {
- "actualizado": "17/12 21:06",
+ "actualizado": "18/12 03:05",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Wanda",
+   "url": "https://x.com/search?q=Wanda",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Rosemblat",
+   "url": "https://x.com/search?q=Rosemblat",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "#QuieroLaPrimeraVuelta",
    "url": "https://x.com/search?q=%23QuieroLaPrimeraVuelta",
@@ -9,14 +21,8 @@
    "temas": []
   },
   {
-   "tema": "Cristina Kirchner",
-   "url": "https://x.com/search?q=Cristina%20Kirchner",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "Rosemblat",
-   "url": "https://x.com/search?q=Rosemblat",
+   "tema": "Icardi",
+   "url": "https://x.com/search?q=Icardi",
    "relevante": false,
    "temas": []
   },
@@ -27,44 +33,50 @@
    "temas": []
   },
   {
-   "tema": "Jueces",
-   "url": "https://x.com/search?q=Jueces",
+   "tema": "#santafetwt",
+   "url": "https://x.com/search?q=%23santafetwt",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#CristinaLibre",
-   "url": "https://x.com/search?q=%23CristinaLibre",
+   "tema": "Doomsday",
+   "url": "https://x.com/search?q=Doomsday",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Marvel",
+   "url": "https://x.com/search?q=Marvel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Thor",
+   "url": "https://x.com/search?q=Thor",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ficha Limpia",
+   "url": "https://x.com/search?q=Ficha%20Limpia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Cristina",
+   "url": "https://x.com/search?q=Cristina",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "CasaciÃ³n",
-   "url": "https://x.com/search?q=Casaci%C3%83%C2%B3n",
+   "tema": "Secret Wars",
+   "url": "https://x.com/search?q=Secret%20Wars",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Borinsky",
-   "url": "https://x.com/search?q=Borinsky",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Michelo",
-   "url": "https://x.com/search?q=Michelo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "La Justicia",
-   "url": "https://x.com/search?q=La%20Justicia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gelatina",
-   "url": "https://x.com/search?q=Gelatina",
+   "tema": "ESE 18",
+   "url": "https://x.com/search?q=ESE%2018",
    "relevante": false,
    "temas": []
   },
@@ -75,142 +87,130 @@
    "temas": []
   },
   {
-   "tema": "#santafetwt",
-   "url": "https://x.com/search?q=%23santafetwt",
+   "tema": "Loki",
+   "url": "https://x.com/search?q=Loki",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#rosariotwt",
-   "url": "https://x.com/search?q=%23rosariotwt",
+   "tema": "billie",
+   "url": "https://x.com/search?q=billie",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "San JosÃ©",
-   "url": "https://x.com/search?q=San%20Jos%C3%83%C2%A9",
+   "tema": "#saltatwt",
+   "url": "https://x.com/search?q=%23saltatwt",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Casa Rosada",
-   "url": "https://x.com/search?q=Casa%20Rosada",
+   "tema": "#GranHermanosCHV",
+   "url": "https://x.com/search?q=%23GranHermanosCHV",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Cordera",
-   "url": "https://x.com/search?q=Cordera",
+   "tema": "Gelatina",
+   "url": "https://x.com/search?q=Gelatina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rebord",
-   "url": "https://x.com/search?q=Rebord",
+   "tema": "Michelo",
+   "url": "https://x.com/search?q=Michelo",
    "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Mahiques",
-   "url": "https://x.com/search?q=Mahiques",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Adorni",
-   "url": "https://x.com/search?q=Adorni",
-   "relevante": true,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "76ers - mavericks",
-   "busquedas": "200+",
-   "nota": "Fantasy Basketball Value Picks: Top DraftKings NBA DFS Bargain Plays for Thursday 12/17/26",
-   "nota_url": "https://dknetwork.draftkings.com/2026/12/17/fantasy-basketball-value-picks-top-draftkings-nba-dfs-bargain-plays-for-thursday-12-17-26/",
-   "medio": "DraftKings Network",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cuestión de peso",
+   "tema": "hay escena post credito en doomsday",
    "busquedas": "100+",
-   "nota": "Bombazo: el histórico ciclo de El Trece que llegaría a su fin en 2027",
-   "nota_url": "https://www.minutoneuquen.com/entretenimiento/2026/12/17/bombazo-el-historico-ciclo-de-el-trece-que-llegaria-a-su-fin-en-2027-415486.html",
-   "medio": "Minuto Neuquén",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "clima mañana",
-   "busquedas": "200+",
-   "nota": "Vuelven las tormentas y el calor de 36 °C antes de Navidad: qué pasará en la Costa, y los principales centros turísticos",
-   "nota_url": "https://www.meteored.com.ar/noticias/prediccion/vuelven-las-tormentas-y-el-calor-de-36-c-antes-de-navidad-que-pasara-en-la-costa-y-los-principales-centros-turisticos.html",
-   "medio": "Meteored Argentina",
+   "nota": "He visto la escena post-créditos de 'Vengadores: Doomsday'. Te explico qué significa para 'Secret Wars', lo próximo de Marvel, y si merece la pena quedarse a verla",
+   "nota_url": "https://www.espinof.com/estrenos/he-visto-escena-post-creditos-vengadores-doomsday-te-explico-que-significa-para-secret-wars-merece-pena-quedarse-a-verla",
+   "medio": "Espinof",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "contaminación hídrica",
-   "busquedas": "200+",
-   "nota": "Investigadores de la Universidad de Oviedo analizan cómo reducir la liberación de microfibras en cada lavado",
-   "nota_url": "https://www.europapress.es/asturias/noticia-investigadores-universidad-oviedo-analizan-reducir-liberacion-microfibras-cada-lavado-20261215111521.html",
-   "medio": "Europa Press",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "garnacho",
+   "tema": "avengers",
    "busquedas": "100+",
-   "nota": "Chelsea interrumpirá el préstamo de Alejandro Garnacho en Aston Villa: ¿Dónde jugará?",
-   "nota_url": "https://elcrackdeportivo.com.ar/futbolinternacional/chelsea-interrumpira-el-prestamo-de-alejandro-garnacho-en-aston-villa-donde-jugara-20261211-0019.html",
-   "medio": "El Crack Deportivo",
+   "nota": "What Is ‘Avengers: Secret Wars’ About? Marvel Comics Storyline & Battleworld Explained",
+   "nota_url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvel-comics-231614048.html",
+   "medio": "Yahoo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fred vasseur",
+   "tema": "avengers secret wars",
    "busquedas": "200+",
-   "nota": "Christian Horner handed major backing as Ferrari search for new F1 boss",
-   "nota_url": "https://racingnews365.com/christian-horner-handed-major-backing-as-ferrari-search-for-new-f1-boss",
-   "medio": "RacingNews365",
+   "nota": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+   "nota_url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+   "medio": "Variety",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "recibo de sueldo",
-   "busquedas": "100+",
-   "nota": "Matzen propone un régimen para facilitar el acceso al alquiler en Río Negro",
-   "nota_url": "https://infobariloche.com.ar/politica/rio-negro/matzen-propone-un-regimen-para-facilitar-el-acceso-al-alquiler-en-rio-negro.html",
-   "medio": "InfoBariloche",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "frente frío",
-   "busquedas": "2000+",
-   "nota": "Se vienen las lluvias fuertes, ráfagas de hasta 90 km/h y calor de hasta 40°C este miércoles en 16 de diciembre en Oaxaca y Chiapas",
-   "nota_url": "https://www.cronista.com/mexico/actualidad-mx/se-vienen-las-lluvias-fuertes-rafagas-de-hasta-90-kmh-y-calor-de-hasta-40c-este-miercoles-en-16-de-diciembre-en-oaxaca-y-chiapas/",
-   "medio": "El Cronista",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "automóvil",
+   "tema": "canal 13",
    "busquedas": "200+",
-   "nota": "El auto de Cross Car diseñado y fabricado en Argentina que recibió un reconocimiento de la FIA",
-   "nota_url": "https://www.clarin.com/deportes/auto-cross-car-disenado-fabricado-argentina-recibio-reconocimiento-fia_0_63T9NYfyDg.html",
+   "nota": "Identificaron al conductor que murió en el vuelco de un camión en Ruta 20",
+   "nota_url": "https://www.sanjuan8.com/identificaron-al-conductor-que-murio-el-vuelco-un-camion-ruta-20-n1627120",
+   "medio": "San Juan 8",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "juzgado",
+   "busquedas": "200+",
+   "nota": "Escándalo: de casualidad descubren que un secretario judicial proveía de drogas a una banda narco peruana",
+   "nota_url": "https://www.clarin.com/policiales/escandalo-casualidad-descubren-secretario-judicial-proveia-drogas-banda-narco-peruana_0_hQ2Lsaq4NS.html",
    "medio": "Clarin.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "posiciones de ajax de ámsterdam contra getafe cf",
-   "busquedas": "500+",
-   "nota": "As many goals as red cards: Getafe's bizarre season ahead of Ajax clash",
-   "nota_url": "https://www.goal.com/en/news/as-many-goals-as-red-cards-getafe-s-bizarre-season-ahead-of-ajax-clash/blt599eb04ec7db3536",
-   "medio": "Goal.com",
+   "tema": "manu ginobili",
+   "busquedas": "200+",
+   "nota": "Se estrena Manu por Ginóbili: cuándo y dónde ver la docuserie sobre la leyenda del básquet argentino",
+   "nota_url": "https://www.rionegro.com.ar/deportes/se-estrena-manu-por-ginobili-cuando-y-donde-ver-la-docuserie-sobre-la-leyenda-del-basquet-argentino-4839150/",
+   "medio": "Diario Río Negro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "marta fort",
+   "busquedas": "200+",
+   "nota": "CRECE LA INTERNA FAMILIAR ENTRE LOS FORT",
+   "nota_url": "https://www.americatv.com.ar/crece-la-interna-familiar-los-fort-n1626122",
+   "medio": "www.americatv.com.ar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ámbito financiero",
+   "busquedas": "100+",
+   "nota": "Bessent, jefe de campaña para la reelección de Milei",
+   "nota_url": "https://www.lanacion.com.ar/politica/bessent-jefe-de-campana-para-la-reeleccion-de-milei-nid17122026/",
+   "medio": "La Nación",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "carmen barbieri",
+   "busquedas": "1000+",
+   "nota": "Carmen Barbieri fue internada y preocupa su salud",
+   "nota_url": "https://www.eldia.com/espectaculos/carmen-barbieri-fue-internada-y-preocupa-su-salud-espectaculos_1797552365",
+   "medio": "Diario El Día de La Plata",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rocio robles",
+   "busquedas": "200+",
+   "nota": "Adrián Suar le dedicó un tierno mensaje a Rocío Robles por su cumpleaños: \"Te merecés todo\"",
+   "nota_url": "https://www.minutouno.com/espectaculos/adrian-suar-le-dedico-un-tierno-mensaje-rocio-robles-su-cumpleanos-te-mereces-todo-n6354150",
+   "medio": "MinutoUno",
    "relevante": false,
    "temas": []
   }
