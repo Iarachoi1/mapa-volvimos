@@ -1,7 +1,67 @@
 {
- "actualizado": "18/12 10:32",
+ "actualizado": "18/12 15:32",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Tagliafico",
+   "url": "https://x.com/search?q=Tagliafico",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "AcuÃ±a",
+   "url": "https://x.com/search?q=Acu%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Medina",
+   "url": "https://x.com/search?q=Medina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ligue 1",
+   "url": "https://x.com/search?q=Ligue%201",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ortega",
+   "url": "https://x.com/search?q=Ortega",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Zeus",
+   "url": "https://x.com/search?q=Zeus",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Malena",
+   "url": "https://x.com/search?q=Malena",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Lyon",
+   "url": "https://x.com/search?q=Lyon",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Qatar",
+   "url": "https://x.com/search?q=Qatar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Cruz del Eje",
+   "url": "https://x.com/search?q=Cruz%20del%20Eje",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Rosemblat",
    "url": "https://x.com/search?q=Rosemblat",
@@ -9,32 +69,38 @@
    "temas": []
   },
   {
-   "tema": "Wanda",
-   "url": "https://x.com/search?q=Wanda",
+   "tema": "#nadiedicenada",
+   "url": "https://x.com/search?q=%23nadiedicenada",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#BuenViernes",
-   "url": "https://x.com/search?q=%23BuenViernes",
+   "tema": "Montoro",
+   "url": "https://x.com/search?q=Montoro",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#QuieroLaPrimeraVuelta",
-   "url": "https://x.com/search?q=%23QuieroLaPrimeraVuelta",
+   "tema": "Abascal",
+   "url": "https://x.com/search?q=Abascal",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#santafetwt",
-   "url": "https://x.com/search?q=%23santafetwt",
+   "tema": "Albil",
+   "url": "https://x.com/search?q=Albil",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Doomsday",
-   "url": "https://x.com/search?q=Doomsday",
+   "tema": "Puerto Madero",
+   "url": "https://x.com/search?q=Puerto%20Madero",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ESE 18",
+   "url": "https://x.com/search?q=ESE%2018",
    "relevante": false,
    "temas": []
   },
@@ -45,172 +111,106 @@
    "temas": []
   },
   {
-   "tema": "Horacio MarÃ­n",
-   "url": "https://x.com/search?q=Horacio%20Mar%C3%83%C2%ADn",
+   "tema": "Carlos Tevez",
+   "url": "https://x.com/search?q=Carlos%20Tevez",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Icardi",
-   "url": "https://x.com/search?q=Icardi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Cristina",
-   "url": "https://x.com/search?q=Cristina",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "Puerto Madero",
-   "url": "https://x.com/search?q=Puerto%20Madero",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "El Senado",
-   "url": "https://x.com/search?q=El%20Senado",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "SÃºper RIGI",
-   "url": "https://x.com/search?q=S%C3%83%C2%BAper%20RIGI",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Marvel",
-   "url": "https://x.com/search?q=Marvel",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Thor",
-   "url": "https://x.com/search?q=Thor",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pedrito",
-   "url": "https://x.com/search?q=Pedrito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ficha Limpia",
-   "url": "https://x.com/search?q=Ficha%20Limpia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Secret Wars",
-   "url": "https://x.com/search?q=Secret%20Wars",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Michelo",
-   "url": "https://x.com/search?q=Michelo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#saltatwt",
-   "url": "https://x.com/search?q=%23saltatwt",
+   "tema": "SelecciÃ³n Argentina",
+   "url": "https://x.com/search?q=Selecci%C3%83%C2%B3n%20Argentina",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "vuelo",
-   "busquedas": "200+",
-   "nota": "Paro en los aeropuertos: ATE ANAC advierte que afectará el 25% de los vuelos durante las fiestas",
-   "nota_url": "https://www.primeraedicion.com.ar/nota/101170265/paro-en-los-aeropuertos-ate-anac-advierte-que-afectara-el-25-de-los-vuelos-durante-las-fiestas/",
-   "medio": "Primera Edición",
+   "tema": "página 12",
+   "busquedas": "500+",
+   "nota": "Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados Unidos",
+   "nota_url": "https://www.clarin.com/politica/traspie-milei-trump-senado-dilata-aprobacion-acuerdo-comercial-estados-unidos_0_cDO4yRZhKc.html",
+   "medio": "Clarin.com",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "el chaltén",
-   "busquedas": "500+",
-   "nota": "Buscan a dos turistas que se separaron de su grupo en El Chaltén",
-   "nota_url": "https://www.eldia.com/informacion-general/buscan-a-dos-turistas-que-se-separaron-de-su-grupo-en-el-chalten-informacion-general_1797594735",
-   "medio": "Diario El Día de La Plata",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "noticia",
+   "tema": "nestor lopez periodista",
    "busquedas": "200+",
-   "nota": "Con viento a favor de los mercados, el Gobierno completa una semana financiera con un abanico de datos positivos",
-   "nota_url": "https://www.infobae.com/economia/2026/12/18/con-viento-a-favor-de-los-mercados-el-gobierno-completa-una-semana-financiera-con-un-abanico-de-datos-positivos/",
-   "medio": "Infobae",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "culturismo",
-   "busquedas": "500+",
-   "nota": "Dolor en el fisicoculturismo: murió a los 30 años Amélie Trisson, campeona europea",
-   "nota_url": "https://www.cba24n.com.ar/deportes/dolor-en-el-fisicoculturismo--murio-a-los-30-anos-amelie-trisson--campeona-europea_a6b24213a814c4eae107f0d37",
-   "medio": "Cba24n",
+   "nota": "Murió Néstor, periodista y protagonista de uno de los videos más virales en pandemia",
+   "nota_url": "https://ahora.com.ar/sociedad/murio-nestor-periodista-y-protagonista-de-uno-de-los-videos-mas-virales-en-pandemia",
+   "medio": "AHORA Entre Ríos",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ypf",
-   "busquedas": "1000+",
-   "nota": "Alarma en la torre de YPF: hallaron un paquete explosivo",
-   "nota_url": "https://www.ambito.com/energia/alarma-la-torre-ypf-hallaron-un-paquete-explosivo-n6357274",
-   "medio": "Ambito",
+   "tema": "patrice evra",
+   "busquedas": "100+",
+   "nota": "Criticó a Messi en el Mundial y ahora jugarán juntos en la despedida de Carlos Tévez",
+   "nota_url": "https://www.lanacion.com.ar/deportes/critico-a-messi-en-el-mundial-y-ahora-jugaran-juntos-en-la-despedida-de-carlos-tevez-lo-siento-pero-nid09122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "viento",
-   "busquedas": "500+",
-   "nota": "Hay alerta amarilla por lluvias para este viernes 18 de diciembre en Río Negro: las zonas afectadas",
-   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/18/hay-alerta-amarilla-por-lluvias-para-este-viernes-18-de-diciembre-en-rio-negro-las-zonas-afectadas/",
+   "tema": "lazio",
+   "busquedas": "200+",
+   "nota": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
+   "nota_url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
+   "medio": "Goal.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "asignación universal por hijo",
+   "busquedas": "20000+",
+   "nota": "ANSES: quiénes cobran jubilaciones, AUH y asignaciones este viernes 18 de diciembre",
+   "nota_url": "https://tn.com.ar/economia/2026/12/18/anses-quienes-cobran-jubilaciones-auh-y-asignaciones-este-viernes-18-de-diciembre/",
    "medio": "TN",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "estrella de belén",
+   "tema": "acuña",
    "busquedas": "100+",
-   "nota": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
-   "nota_url": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
-   "medio": "EL PAÍS",
+   "nota": "El fuerte mensaje de la esposa de un futbolista de la Selección Argentina que llamó la atención: “Vos calladito”",
+   "nota_url": "https://viapais.com.ar/deportes/huevoacuna-river-ponzio-seleccionargentina-belgrano-tapia-final-trofeodecampeones_0_iMn0cJy4Hn.html",
+   "medio": "Vía País",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "desaparición de loan peña",
-   "busquedas": "200+",
-   "nota": "La escucha telefónica que revela cómo guionaban a Camila Núñez en el caso Loan: “Acordate lo que tenés que decir”",
-   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/12/17/la-escucha-telefonica-que-revela-como-guionaban-a-camila-nunez-en-el-caso-loan-acordate-lo-que-tenes-que-decir/",
-   "medio": "eltrecetv",
+   "tema": "frosinone - lazio",
+   "busquedas": "1000+",
+   "nota": "Frosinone-Lazio: Bracaglia fouls Tavares, no penalty given",
+   "nota_url": "https://www.tufutbolero.com/en/news/frosinone-lazio-bracaglia-fouls-tavares-no-penalty-given-0b78b0",
+   "medio": "Tu Futbolero",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "la capital",
-   "busquedas": "100+",
-   "nota": "Pullaro firmó el decreto que declara asueto los días 24 y 31 de diciembre en Santa Fe",
-   "nota_url": "https://www.reconquistahoy.com/94700-pullaro-firmo-el-decreto-que-declara-asueto-los-dias-24-y-31-de-diciembre-en-santa-fe",
-   "medio": "ReconquistaHOY",
+   "tema": "pensión",
+   "busquedas": "2000+",
+   "nota": "¿Estás obligado a pagar los gastos de tus padres mayores si tus hermanos no quieren colaborar? Esto dice la ley",
+   "nota_url": "https://www.lavozdelsur.es/actualidad/sociedad/estas-obligado-a-pagar-los-gastos-de-tus-padres-mayores-si-tus-hermanos-no-quieren-colaborar-esto-dice-la-ley.html",
+   "medio": "lavozdelsur.es",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "clima mendoza",
+   "tema": "kasımpaşa - fenerbahçe",
+   "busquedas": "500+",
+   "nota": "Fenerbahçe’de Kasımpaşa maçı öncesi Lukaku ve Mert Hakan kadroya döndü",
+   "nota_url": "https://12punto.com.tr/spor/fenerbahcede-kasimpasa-maci-oncesi-lukaku-ve-mert-hakan-kadroya-dondu-172710",
+   "medio": "12punto",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pablo guede",
    "busquedas": "200+",
-   "nota": "PRONÓSTICO PARA MENDOZA: CALUROSO E INESTABLE",
-   "nota_url": "https://www.mendozapost.com/sociedad/pronostico-del-tiempo-18-de-diciembre-de-2026/",
-   "medio": "Mendoza Post",
+   "nota": "Guede tiene un sueño pendiente en Argentina: su confesión sobre San Lorenzo tras ser campeón con Alianza",
+   "nota_url": "https://depor.com/futbol-peruano/descentralizado/pablo-guede-alianza-lima-tiene-un-sueno-pendiente-en-argentina-su-confesion-sobre-san-lorenzo-tras-ser-campeon-nacional-liga-1-2027-noticia/",
+   "medio": "Depor",
    "relevante": false,
    "temas": []
   }
