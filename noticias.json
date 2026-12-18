@@ -1,16 +1,28 @@
 {
  "semana": "17 de diciembre de 2026",
  "fecha": "2026-12-17",
- "actualizado": "17/12 06:08",
+ "actualizado": "17/12 21:06",
  "items": {
   "NACIONAL": {
    "top3": [
     {
-     "titulo": "José Antonio Sanahuja y la búsqueda de una Europa menos dependiente",
+     "titulo": "San Juan eliminó la Ley de Lemas y votará con Boleta Única de Papel en 2027",
+     "medio": "Bardeo (columnas de Manu Jove)",
+     "fecha": "17/12/2026",
+     "url": "https://bardeo.news/politica/san-juan-elimino-la-ley-de-lemas-y-votara-con-boleta-unica-de-papel-en-2027_a6b244d041aa56c5981dce292"
+    },
+    {
+     "titulo": "El Senado discute hoy el Presupuesto 2027",
      "medio": "Cenital - Off the record (Iván Schargrodsky)",
      "fecha": "17/12/2026",
-     "url": "https://cenital.com/jose-antonio-sanahuja-y-la-busqueda-de-una-europa-menos-dependiente/",
+     "url": "https://cenital.com/el-senado-discute-hoy-el-presupuesto-2027/",
      "tag": "También en Cenital - Sistema 2 (Pablo Ibáñez)"
+    },
+    {
+     "titulo": "Juan Grabois será candidato a gobernador bonaerense y lanza su primer spot",
+     "medio": "Bardeo (columnas de Manu Jove)",
+     "fecha": "17/12/2026",
+     "url": "https://bardeo.news/politica/juan-grabois-sera-candidato-a-gobernador-bonaerense-y-lanza-su-primer-spot_a6b2467f31aa56c5981df1d5f"
     }
    ],
    "imagen": []
@@ -18,25 +30,60 @@
   "CABA": {
    "top3": [
     {
-     "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá a la reelección de Milei",
+     "titulo": "Minuto a minuto. Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+     "medio": "La Nación",
+     "fecha": "17/12/2026",
+     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+     "tag": "Gestión"
+    },
+    {
+     "titulo": "El mapa electoral rumbo a 2027: el núcleo duro de Milei, los límites del peronismo y el voto indeciso",
+     "medio": "Infobae",
+     "fecha": "17/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/17/el-mapa-electoral-rumbo-a-2027-el-nucleo-duro-de-milei-los-limites-del-peronismo-y-el-voto-indeciso/",
+     "tag": "Política"
+    },
+    {
+     "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei",
      "medio": "Infobae",
      "fecha": "17/12/2026",
      "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/",
      "tag": "Calendario electoral"
     },
     {
-     "titulo": "Malvinas: fue aprobado el proyecto de Santiago Caputo con modificaciones y el Senado no lo sancionará este año Por Mauricio Cantando",
-     "medio": "Letra P",
+     "titulo": "Milei volvió a atacar a Lula sin nombrarlo: \"Lo tenemos que sacar del continente\"",
+     "medio": "El Destape",
      "fecha": "17/12/2026",
-     "url": "https://www.letrap.com.ar/congreso/malvinas-fue-aprobado-el-proyecto-santiago-caputo-modificaciones-y-el-senado-no-lo-sancionara-este-ano-n5429084",
-     "tag": "Gestión"
+     "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
+     "tag": "Gabinete · También en La Nación, Infobae"
     },
     {
-     "titulo": "Milei encara el 2027 con más oxígeno: todos los ojos de la Casa Rosada están en las definiciones de Kicillof",
+     "titulo": "El Gobierno coordina con Paraguay la prevención de enfermedades ante las inundaciones que provocó El Niño",
      "medio": "Infobae",
      "fecha": "17/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/",
+     "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-coordina-con-paraguay-la-prevencion-de-enfermedades-ante-las-inundaciones-que-provoco-el-nino/",
+     "tag": "Ciudad"
+    },
+    {
+     "titulo": "La pelea 2027. LLA redobla la presión sobre Macri para que frene las PASO porteñas, pero en Pro dicen que no están los votos",
+     "medio": "La Nación",
+     "fecha": "17/12/2026",
+     "url": "https://www.lanacion.com.ar/politica/lla-redobla-la-presion-sobre-jorge-macri-para-que-suspenda-las-paso-portenas-pero-en-la-ciudad-dicen-nid17122026/",
      "tag": "Política"
+    },
+    {
+     "titulo": "Revista Noticias La euforia de Karina Milei tras la sanción de la Reforma Electoral En redes sociales, la secretaria general de Presidencia celebró el resultado obtenido en Diputados. Hoy 14:11 ⁞ Gustavo Winkler",
+     "medio": "Perfil",
+     "fecha": "17/12/2026",
+     "url": "https://noticias.perfil.com/noticias/politica/la-euforia-de-karina-milei-tras-la-sancion-de-la-reforma-electoral.phtml",
+     "tag": "Calendario electoral"
+    },
+    {
+     "titulo": "El Gobierno busca habilitar sesiones en enero para apurar la Ley Malvinas y evalúa crear una Situation Room en Casa Rosada",
+     "medio": "Infobae",
+     "fecha": "17/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-busca-habilitar-sesiones-en-enero-para-apurar-la-ley-malvinas-y-evalua-crear-una-situation-room-en-casa-rosada/",
+     "tag": "Gestión"
     },
     {
      "titulo": "Karina Milei capitalizó el triunfo por las PASO y se prepara para ordenar el tablero electoral en las provincias",
@@ -46,79 +93,84 @@
      "tag": "Calendario electoral"
     },
     {
-     "titulo": "Minuto a minuto. Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias legislativas en el Congreso",
-     "medio": "La Nación",
+     "titulo": "EL FANTASMA DEL NORTE GRANDE Jaldo puso sus votos para suspender las PASO y espera un gesto de la Casa Rosada a favor de su reelección Por Lucio Di Giuseppe",
+     "medio": "Letra P",
      "fecha": "17/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
-     "tag": "Política · También en Clarín"
-    },
-    {
-     "titulo": "Análisis. Bessent, jefe de campaña para la reelección de Milei",
-     "medio": "La Nación",
-     "fecha": "17/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/bessent-jefe-de-campana-para-la-reeleccion-de-milei-nid17122026/",
+     "url": "https://www.letrap.com.ar/politica/osvaldo-jaldo-puso-sus-votos-sacar-las-paso-y-espera-un-gesto-la-casa-rosada-favor-su-reeleccion-n5429110",
      "tag": "Calendario electoral"
-    },
-    {
-     "titulo": "El Gobierno celebra el cierre del año legislativo y se ilusiona con renovar las expectativas para 2027",
-     "medio": "Infobae",
-     "fecha": "17/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-celebra-el-cierre-del-ano-legislativo-y-se-ilusiona-con-renovar-las-expectativas-para-2027/",
-     "tag": "Política"
-    },
-    {
-     "titulo": "Javier Milei recibió el Premio Humanitario Internacional del Centro Wiesenthal:  “Abrazo fervientemente la lucha contra el antisemitismo”",
-     "medio": "Infobae",
-     "fecha": "17/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/17/milei-recibio-el-premio-humanitario-internacional-del-centro-wiesenthal-abrazo-fervientemente-la-lucha-contra-el-antisemitismo/",
-     "tag": "Política"
-    },
-    {
-     "titulo": "Protocolo El aislamiento de Milei Hoy 05:30 ⁞ Rodrigo Lloret",
-     "medio": "Perfil",
-     "fecha": "17/12/2026",
-     "url": "https://www.perfil.com/politica/el-aislamiento-de-milei-aKRqy5O1vhL9",
-     "tag": "Política"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "ELECCIONES 2027 Las once provincias donde Karina Milei presentará candidatos: nombres y grados de competencia Por Pablo Lapuente",
+     "medio": "Letra P",
+     "fecha": "17/12/2026",
+     "url": "https://www.letrap.com.ar/politica/las-once-provincias-donde-karina-milei-presentara-candidatos-nombres-y-grados-competencia-n5429100"
+    }
+   ]
   },
   "Buenos Aires": {
    "top3": [
     {
-     "titulo": "Milei encara el 2027 con más oxígeno: todos los ojos de la Casa Rosada están en las definiciones de Kicillof",
+     "titulo": "Kicillof busca avanzar con el Presupuesto y la Ley Fiscal, pero las reelecciones de intendentes pasan para las próximas semanas",
      "medio": "Infobae",
      "fecha": "17/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/"
+     "url": "https://www.infobae.com/politica/2026/12/17/kicillof-busca-avanzar-con-el-presupuesto-y-la-ley-fiscal-pero-las-reelecciones-de-intendentes-pasan-para-las-proximas-semanas/"
     },
     {
-     "titulo": "Sin PASO nacionales, las primarias bonaerenses ganan peso en la competencia electoral",
-     "medio": "El Destape",
+     "titulo": "Elecciones 2027 Grabois se anota para la gobernación bonaerense y marca su lugar en la interna peronista Hoy 20:15 ⁞ Irina Catabbi",
+     "medio": "Perfil",
      "fecha": "17/12/2026",
-     "url": "https://www.eldestapeweb.com/politica/paso-nacionales-primarias-bonaerenses-ganan-peso-competencia-electoral-20261217000552"
+     "url": "https://www.perfil.com/politica/grabois-se-anota-para-la-gobernacion-bonaerense-y-marca-su-lugar-en-la-interna-peronista-a9K3i4n81tBo"
     },
     {
-     "titulo": "Bianco: “El problema de las pymes es que no venden, no son los salarios”",
-     "medio": "Prensa oficial de Buenos Aires",
+     "titulo": "Juan Grabois lanzó su candidatura a gobernador bonaerense: “Sé qué quiero hacer y cómo hacerlo”",
+     "medio": "Infobae",
      "fecha": "17/12/2026",
-     "url": "https://www.gba.gob.ar/sites/default/files/img_gobierno/imagenes/IMG_8861.jpeg"
+     "url": "https://www.infobae.com/politica/2026/12/17/juan-grabois-lanzo-su-candidatura-a-gobernador-bonaerense-se-que-quiero-hacer-y-como-hacerlo/",
+     "tag": "También en La Nación"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "ELECCIONES 2027 Grabois será candidato a gobernador bonaerense: ya tiene grabado su primer spot de campaña Por José Maldonado",
+     "medio": "Letra P",
+     "fecha": "17/12/2026",
+     "url": "https://www.letrap.com.ar/politica/juan-grabois-sera-candidato-gobernador-bonaerense-ya-tiene-grabado-su-primer-spot-campana-n5429094"
+    },
+    {
+     "titulo": "Grabois salió a la cancha para 2027: candidatura, elogios a Kicillof y dardos por la seguridad",
+     "medio": "Info Cielo",
+     "fecha": "17/12/2026",
+     "url": "https://www.infocielo.com/politica-y-economia/grabois-salio-a-la-cancha-para-2027-candidatura-elogios-a-kicillof-y-dardos-por-la-seguridad"
+    },
+    {
+     "titulo": "Necochea busca prohibir los pasacalles y afiches políticos para las elecciones 2027: proponen multas para los candidatos",
+     "medio": "Noticia 1",
+     "fecha": "17/12/2026",
+     "url": "https://www.lanoticia1.com/noticia/necochea-busca-prohibir-los-pasacalles-y-afiches-politicos-para-las-elecciones-2027-proponen-multas-para-los-candidatos"
+    },
+    {
+     "titulo": "CUERPO A CUERPO EN EL CONURBANO Lanús 2027: una encuesta ubica al intendente Álvarez 5,2 puntos por delante de Kravetz Por Letra P | Periodismo Político",
+     "medio": "Letra P",
+     "fecha": "17/12/2026",
+     "url": "https://www.letrap.com.ar/lanus-2027-una-encuesta-ubica-julian-alvarez-52-puntos-delante-diego-kravetz-n5429054"
+    }
+   ]
   },
   "Catamarca": {
    "top3": [
     {
-     "titulo": "Sesiones extraordinarias Diputados aprobó la Reforma Electoral y suspendió las PASO",
+     "titulo": "Congreso nacional El oficialismo consiguió quórum en el Senado para debatir el Presupuesto 2027 y el super-RIGI",
      "medio": "El Ancasti",
      "fecha": "17/12/2026",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/diputados-aprobo-la-reforma-electoral-y-suspendio-las-paso-n628153"
+     "url": "https://www.elancasti.com.ar/politica-y-economia/el-oficialismo-consiguio-quorum-el-senado-debatir-el-presupuesto-2027-y-el-super-rigi-n628178"
     },
     {
-     "titulo": "En Argentina El FMI prevé un 2027 débil para el consumo y el salario",
+     "titulo": "Fiestas de fin de año El Gobierno provincial decretó asueto para el 24 y 31 de diciembre",
      "medio": "El Ancasti",
      "fecha": "17/12/2026",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/el-fmi-preve-un-2027-debil-el-consumo-y-el-salario-n628155"
+     "url": "https://www.elancasti.com.ar/politica-y-economia/el-gobierno-provincial-decreto-asueto-el-24-y-31-diciembre-n628199"
     }
    ],
    "imagen": []
@@ -126,16 +178,22 @@
   "Chubut": {
    "top3": [
     {
-     "titulo": "Diputados suspendió las PASO con dos votos de Chubut",
+     "titulo": "El Concejo aprobará el Presupuesto Municipal 2027",
      "medio": "Diario Jornada",
      "fecha": "17/12/2026",
-     "url": "https://www.diariojornada.com.ar/428901/politica/diputados_suspendio_las_paso_con_dos_votos_de_chubut"
+     "url": "https://www.diariojornada.com.ar/428973/politica/el_concejo_aprobara_el_presupuesto_municipal_2027"
     },
     {
-     "titulo": "Pérez evalúa ir por la reelección en Rio Pico",
+     "titulo": "Presupuesto: el Senado sesiona para aprobar el aumento para las universidades",
      "medio": "Diario Jornada",
      "fecha": "17/12/2026",
-     "url": "https://www.diariojornada.com.ar/428929/politica/perez_evalua_ir_por_la_reeleccion_en_rio_pico"
+     "url": "https://www.diariojornada.com.ar/428967/politica/presupuesto_el_senado_sesiona_para_aprobar_el_aumento_para_las_universidades"
+    },
+    {
+     "titulo": "El Partido GEN presentará al radical Gabriel Caneo como candidato a gobernador",
+     "medio": "El Chubut",
+     "fecha": "17/12/2026",
+     "url": "https://www.elchubut.com.ar/regionales/2026-12-17-11-33-0-el-partido-gen-chubut-presentara-al-radical-gabriel-caneo-como-candidato-a-gobernador"
     }
    ],
    "imagen": []
@@ -143,22 +201,39 @@
   "Córdoba": {
    "top3": [
     {
-     "titulo": "Córdoba a la vanguardia: la Legislatura sancionó la “Ley Antidiscriminatoria”",
-     "medio": "Legislatura de Córdoba",
+     "titulo": "Congreso de la Nación. Sesión en el Senado: el Gobierno busca aprobar el Presupuesto 2027, Súper RIGI y Ley de Hojarasca",
+     "medio": "Cadena3",
      "fecha": "17/12/2026",
-     "url": "https://legislaturacba.gob.ar/cordoba-a-la-vanguardia-la-legislatura-sanciono-la-ley-antidiscriminatoria/"
+     "url": "https://www.cadena3.com/noticia/ahora-pais/sesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-super-rigi-y-ley-de-hojarasca_622716"
     },
     {
-     "titulo": "Triunfo de Llaryora y Pullaro. Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles",
-     "medio": "La Nación",
+     "titulo": "En el Senado. La Legislatura provincial sancionó el Presupuesto 2027 y la Ley Tributaria de Santa Fe",
+     "medio": "Cadena3",
      "fecha": "17/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/por-amplia-mayoria-diputados-sanciono-la-nueva-ley-de-biocombustibles-nid17122026/"
+     "url": "https://www.cadena3.com/noticia/politica-y-economia/la-legislatura-provincial-sanciono-el-presupuesto-2027-y-la-ley-tributaria-de-santa-fe_622838"
     },
     {
-     "titulo": "Los Premios Cóndor 2026 celebraron al deporte cordobés y reconocieron a sus grandes protagonistas",
-     "medio": "Prensa oficial de Córdoba",
+     "titulo": "Sin Paso nacionales, el PJ mantiene las primarias en Buenos Aires y Grabois anuncia su candidatura a gobernador",
+     "medio": "Hoy Dia",
      "fecha": "17/12/2026",
-     "url": "https://prensa.cba.gov.ar/los-premios-condor-2026-celebraron-al-deporte-cordobes-y-reconocieron-a-sus-grandes-protagonistas/"
+     "url": "https://hoydia.com.ar/politica/nacional/sin-paso-nacionales-el-pj-mantiene-las-primarias-en-buenos-aires-y-grabois-anuncia-su-candidatura-a-gobernador/"
+    }
+   ],
+   "imagen": []
+  },
+  "Corrientes": {
+   "top3": [
+    {
+     "titulo": "La Ley Malvinas obtuvo media sanción: qué negoció el gobierno y de qué trata el proyecto",
+     "medio": "El Litoral",
+     "fecha": "17/12/2026",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-8-56-0-la-ley-malvinas-obtuvo-media-sancion-que-negocio-el-gobierno-y-de-que-trata-el-proyecto"
+    },
+    {
+     "titulo": "Ordenan sacarle la tobillera a Cristina Kirchner y anulan la restricción de las visitas",
+     "medio": "El Litoral",
+     "fecha": "17/12/2026",
+     "url": "https://www.ellitoral.com.ar/nacional/2026-12-17-17-5-0-la-justicia-ordeno-sacarle-la-tobillera-a-cristina-kirchner-y-anulo-la-restriccion-de-las-visitas"
     }
    ],
    "imagen": []
@@ -166,16 +241,23 @@
   "Entre Ríos": {
    "top3": [
     {
-     "titulo": "Senadores sesionan este jueves y buscarán aprobar el Presupuesto 2027",
-     "medio": "El Once",
+     "titulo": "El bloque peronista rechazó la ley para suspender las PASO y adelantar las elecciones de 2027 que mandó Frigerio a la Legislatura",
+     "medio": "AFP Digital",
      "fecha": "17/12/2026",
-     "url": "https://www.elonce.com/politica/senadores-seionan-este-jueves-y-buscaran-aprobar-el-presupuesto-2027.htm"
+     "url": "https://www.apfdigital.com.ar/noticias/2026/12/17/483430-el-bloque-peronista-rechazo-la-ley-para-suspender-las-paso-y-adelantar-las-elecciones-de-2027-que-mando-frigerio-a-la-legislatura"
     },
     {
-     "titulo": "Sin las PASO: cómo queda el calendario electoral de 2027 y cuáles serán las fechas clave",
-     "medio": "El Once",
+     "titulo": "Diputados convirtió en ley el proyecto que suspende las PASO en Entre Ríos en 2027",
+     "medio": "Ahora",
      "fecha": "17/12/2026",
-     "url": "https://www.elonce.com/politica/sin-las-paso-como-quedara-el-calendario-electoral-de-2027-y-cuales-seran-las-fechas-clave.htm"
+     "url": "https://ahora.com.ar/politica/diputados-convirtio-en-ley-el-proyecto-que-suspende-las-paso-en-entre-rios-en-2027"
+    },
+    {
+     "titulo": "En vivo: sesiona el Senado para votar el Presupuesto Nacional 2027",
+     "medio": "Ahora",
+     "fecha": "17/12/2026",
+     "url": "https://ahora.com.ar/ultimas-noticias/en-vivo-sesiona-el-senado-para-votar-el-presupuesto-nacional-2027",
+     "tag": "También en AFP Digital"
     }
    ],
    "imagen": []
@@ -189,10 +271,10 @@
      "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109519/diputados-aprob-la-reforma-poltica-y-no-habr-paso-en-las-elecciones-presidenciales-de-2027/"
     },
     {
-     "titulo": "Luis Naidenoff consideró “alentador” el dictamen del procurador y pidió a la oposición construir un proyecto colectivo para Formosa",
+     "titulo": "El Senado sesiona para aprobar el Presupuesto 2027 con el aumento para las universidades",
      "medio": "La Mañana",
      "fecha": "17/12/2026",
-     "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109532/luis-naidenoff-consider-alentador-el-dictamen-del-procurador-y-pidi-a-la-oposicin-construir-un-proyecto-colectivo-para-formosa/"
+     "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109547/el-senado-sesiona-para-aprobar-el-presupuesto-2027-con-el-aumento-para-las-universidades/"
     }
    ],
    "imagen": []
@@ -200,10 +282,24 @@
   "Jujuy": {
    "top3": [
     {
-     "titulo": "Hugo Barro sigue al frente del Concejo Deliberante",
-     "medio": "El Tribuno",
+     "titulo": "Comenzó la sesión en el Senado para tratar el Presupuesto 2027, Súper RIGI y Ley Hojarasca",
+     "medio": "Somos Jujuy",
      "fecha": "17/12/2026",
-     "url": "https://eltribunodejujuy.com/municipios/2026-12-17-0-29-0-hugo-barro-sigue-al-frente-del-concejo-deliberante"
+     "url": "https://www.somosjujuy.com.ar/politica/comenzo-sesion-senado-tratar-presupuesto-2027-super-rigi-ley-hojarasca-n128806",
+     "tag": "También en Todo Jujuy, El Tribuno"
+    },
+    {
+     "titulo": "De China a Jujuy. Gerardo Morales volvió, retomó el control de la UCR y desafía con ser candidato a gobernador",
+     "medio": "La Nación",
+     "fecha": "17/12/2026",
+     "url": "https://www.lanacion.com.ar/politica/gerardo-morales-volvio-a-jujuy-y-desafia-con-ser-candidato-a-gobernador-nid17122026/"
+    },
+    {
+     "titulo": "video Sesión. La Legislatura de Jujuy aprobó el financiamiento de la obra Travesía Urbana Por Claudio Serra",
+     "medio": "Todo Jujuy",
+     "fecha": "17/12/2026",
+     "url": "https://www.todojujuy.com/jujuy/la-legislatura-jujuy-aprobo-el-financiamiento-la-obra-travesia-urbana-n300309",
+     "tag": "También en El Tribuno, Somos Jujuy"
     }
    ],
    "imagen": []
@@ -211,22 +307,23 @@
   "La Pampa": {
    "top3": [
     {
+     "titulo": "El Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
+     "medio": "El Diario de La Pampa",
+     "fecha": "17/12/2026",
+     "url": "https://www.eldiariodelapampa.com.ar/pais/84665/el-senado-sesiona-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades",
+     "tag": "También en La Pampa 24"
+    },
+    {
      "titulo": "El Senado va por el Presupuesto 2027",
      "medio": "La Arena",
      "fecha": "17/12/2026",
      "url": "https://www.laarena.com.ar/el-pais/el-senado-va-por-el-presupuesto-2027-202612170410"
     },
     {
-     "titulo": "El Congreso suspendió las PASO para 2027",
-     "medio": "La Arena",
+     "titulo": "Los diputados provinciales aprobaron la licitación por El Medanito y la oposición dejó sin quórum el proyecto de peajes",
+     "medio": "La Pampa 24",
      "fecha": "17/12/2026",
-     "url": "https://www.laarena.com.ar/el-pais/el-congreso-suspendio-las-paso-para-2027-en-una-sesion-clave-para-el-calendario-politico-la-camara-de-diputados-sanciono-hoy-la-ley-de-reforma-electoral-impulsada-por-el-gobierno-nacional-cuyo-eje-central-es-la-suspension-por-unica-vez-de-las-elecciones-primarias-abiertas-simultaneas-y-obligatorias-paso-previstas-para-2027-la-iniciativa-obtuvo-139-votos-afirmativos-frente-a-113-negativos-y-una-abstencion-mientras-que-el-capitulo-especifico-sobre-las-primarias-se-aprobo-con-133-adhesiones-superando-la-mayoria-absoluta-requerida-el-proyecto-que-ya-contaba-con-media-sancion-del-senado-introduce-ademas-modificaciones-de-fondo-en-el-sistema-de-votacion-y-en-las-reglas-de-competencia-partidaria-una-de-ellas-es-la-ficha-limpia-a-partir-de-la-cual-se-prohibe-la-postulacion-a-cargos-electivos-de-dirigentes-que-cuenten-con-condenas-por-delitos-dolosos-confirmadas-en-segunda-instancia-otra-es-la-boleta-unica-de-papel-bup-ya-que-se-incorpora-un-casillero-de-lista-completa-y-se-establece-un-regimen-de-simultaneidad-con-las-elecciones-provinciales-a-su-vez-en-cuanto-a-las-campanas-y-debates-se-reduce-en-un-50-la-publicidad-gratuita-en-medios-de-comunicacion-se-elimina-la-veda-electoral-y-se-introducen-cambios-en-los-debates-presidenciales-obligatorios-el-financiamiento-y-la-eleccion-de-representantes-del-parlasur-respaldo-de-aliados-el-tramo-final-del-debate-fue-seguido-desde-los-palcos-por-la-secretaria-general-de-la-presidencia-karina-milei-el-jefe-de-gabinete-diego-santilli-y-el-subsecretario-de-gestion-presidencial-eduardo-lule-menem-tras-la-votacion-karina-milei-celebro-la-sancion-y-califico-las-paso-como-un-disparate-que-obligaba-a-los-ciudadanos-a-financiar-con-cientos-de-millones-de-dolares-las-internas-partidarias-en-el-recinto-el-jefe-del-bloque-de-la-libertad-avanza-gabriel-bornoroni-sostuvo-que-la-ley-responde-al-reclamo-social-de-no-acudir-repetidamente-a-las-urnas-para-resolver-disputas-internas-y-defendio-la-ficha-limpia-en-alusion-directa-a-la-situacion-judicial-de-cristina-fernandez-de-kirchner-por-su-parte-desde-el-bloque-provincias-unidas-gisela-scaglia-admitio-reparos-respecto-de-suspender-las-primarias-en-2027-pero-justifico-el-voto-favorable-de-su-bancada-por-la-inclusion-del-mecanismo-de-ficha-limpia-criticas-opositoras-desde-el-peronismo-y-otros-bloques-opositores-cuestionaron-tanto-el-impacto-politico-de-la-reforma-como-su-legalidad-el-titular-de-la-bancada-de-union-por-la-patria-german-martinez-califico-la-norma-de-profundamente-antiperonista-y-aseguro-que-ningun-artilugio-electoral-dividira-a-su-espacio-ni-impedira-su-triunfo-el-proximo-ano-en-la-misma-linea-maria-teresa-garcia-apunto-contra-el-pro-y-la-ucr-por-acompanar-al-oficialismo-mientras-que-vanesa-siley-y-eduardo-valdes-advirtieron-que-la-ficha-limpia-transfiere-el-poder-del-voto-popular-a-una-justicia-cuestionada-otras-bancadas-tambien-marcaron-disidencias-miguel-angel-pichetto-acuso-al-ejecutivo-de-buscar-debilitar-a-los-partidos-opositores-y-evitar-que-una-primaria-adversa-afecte-la-marcha-economica-a-mitad-de-ano-a-su-vez-maximiliano-ferraro-coalicion-civica-critico-el-boton-de-lista-completa-por-desvirtuar-la-boleta-unica-y-retrotraer-el-sistema-a-la-vieja-boleta-sabana-y-romina-del-pla-frente-de-izquierda-tildo-la-iniciativa-de-cinica-al-mencionar-las-causas-judiciales-que-involucran-a-funcionarios-del-gobierno-202612170300"
-    },
-    {
-     "titulo": "Diputados aprobó la suspensión de las PASO",
-     "medio": "El Diario de La Pampa",
-     "fecha": "17/12/2026",
-     "url": "https://www.eldiariodelapampa.com.ar/pais/84605/diputados--el-oficialismo-consiguio-quorum-para-debatir-la-suspension-de-las-paso"
+     "url": "https://lapampa24.com.ar/la-pampa-hoy/los-diputados-provinciales-autorizaron-nueva-licitacion-de-el-medanito-pero-no-definieron-que-pasara-despues-de-febrero/"
     }
    ],
    "imagen": []
@@ -234,10 +331,22 @@
   "La Rioja": {
    "top3": [
     {
-     "titulo": "En un largo debate, Diputados aprobó en general la Ley Malvinas",
+     "titulo": "Presupuesto 2027: Rejal solicitó la inclusión de fondos extra para La Rioja",
      "medio": "Nueva Rioja",
      "fecha": "17/12/2026",
-     "url": "https://nuevarioja.com.ar/politica/en-un-largo-debate-diputados-aprobo-en-general-la-ley-malvinas.htm"
+     "url": "https://nuevarioja.com.ar/politica/presupuesto-2027-rejal-solicito-la-inclusion-de-fondos-extra-para-la-rioja.htm"
+    },
+    {
+     "titulo": "Con críticas de la oposición, el Senado debate el Presupuesto 2027 y se encamina a votarlo después de las 20",
+     "medio": "Nueva Rioja",
+     "fecha": "17/12/2026",
+     "url": "https://nuevarioja.com.ar/politica/con-criticas-de-la-oposicion-el-senado-debate-el-presupuesto-2027-y-se-encamina-a-votarlo-despues-de-las-20.htm"
+    },
+    {
+     "titulo": "SIN PASO NI VEDA, MODIFICACIONES EN EL FINANCIAMIENTO Y EN EL DEBATE. LOS CAMBIOS CLAVE DE LA REFORMA ELECTORAL",
+     "medio": "Rioja Virtual",
+     "fecha": "17/12/2026",
+     "url": "https://riojavirtual.com.ar/sin-paso-ni-veda-cambios-en-el-financiamiento-y-en-el-debate-los-cambios-clave-de-la-reforma-electoral/"
     }
    ],
    "imagen": []
@@ -251,16 +360,17 @@
      "url": "https://www.diariouno.com.ar/politica/cornejo-anticipo-que-la-legislatura-avanzara-la-suspension-las-paso-mendoza-antes-fin-ano-n1626674"
     },
     {
-     "titulo": "El otro Cornejo: su rol como abuelo, sus planes de fin de año y el después del 2027",
+     "titulo": "La Justicia ordenó sacarle la tobillera a Cristina Kirchner y autorizarle visitas sin restricciones",
      "medio": "Diario UNO - MDZ",
      "fecha": "17/12/2026",
-     "url": "https://www.diariouno.com.ar/politica/el-otro-cornejo-su-rol-como-abuelo-sus-planes-fin-ano-y-el-despues-del-2027-n1626709"
+     "url": "https://www.diariouno.com.ar/politica/la-justicia-ordeno-sacarle-la-tobillera-cristina-kirchner-y-autorizarle-visitas-restricciones-n1627009",
+     "tag": "También en Mendoza Post"
     },
     {
-     "titulo": "Parque Provincial Aconcagua: cómo sacar los tickets de ingresos y aspectos a tener en cuenta para los visitantes",
-     "medio": "Prensa oficial de Mendoza",
+     "titulo": "El Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
+     "medio": "Memo",
      "fecha": "17/12/2026",
-     "url": "https://prensa.mendoza.gob.ar/parque-provincial-aconcagua-como-sacar-los-tickets-de-ingresos-y-aspectos-a-tener-en-cuenta-para-los-visitantes/"
+     "url": "https://www.memo.com.ar/poder/el-senado-sesiona-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades/"
     }
    ],
    "imagen": []
@@ -268,10 +378,22 @@
   "Misiones": {
    "top3": [
     {
+     "titulo": "El Senado sesiona para aprobar el Presupuesto 2027",
+     "medio": "Primera Edición",
+     "fecha": "17/12/2026",
+     "url": "https://www.primeraedicion.com.ar/nota/101170181/el-senado-sesiona-para-aprobar-el-presupuesto-2027/"
+    },
+    {
      "titulo": "TODO SIGUE IGUAL Misiones: la Justicia frenó el nuevo sistema electoral de Posadas que elimina la Ley de Lemas Por Letra P | Periodismo Político",
      "medio": "Letra P",
      "fecha": "17/12/2026",
      "url": "https://www.letrap.com.ar/politica/misiones-la-justicia-freno-el-nuevo-sistema-electoral-posadas-que-elimina-la-ley-lemas-n5429081"
+    },
+    {
+     "titulo": "Después de más de una década, la Legislatura deja atrás los espacios reservados a Rovira; Arjol destacó el gesto de apertura y diálogo",
+     "medio": "Misiones Cuatro",
+     "fecha": "17/12/2026",
+     "url": "https://misionescuatro.com/politica/despues-de-mas-de-una-decada-la-legislatura-deja-atras-los-espacios-reservados-a-rovira-arjol-destaco-el-gesto-de-apertura-y-dialogo/"
     }
    ],
    "imagen": []
@@ -279,10 +401,25 @@
   "Neuquén": {
    "top3": [
     {
+     "titulo": "La Provincia ofrece quitas de intereses para regularizar deudas y descuentos de hasta el 35 por ciento para cumplidores",
+     "medio": "Prensa oficial de Neuquén",
+     "fecha": "17/12/2026",
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/17/269026-la-provincia-ofrece-quitas-de-intereses-para-regularizar-deudas-y-descuentos-de-hasta-el-35-por-ciento-para-cumplidores",
+     "tag": "También en Noticias NQN, Neuquén al Instante"
+    },
+    {
+     "titulo": "Presentaron el Simposio Wapa Neuquén 2027: “Confluencia, latido ancestral y territorio vivo”",
+     "medio": "Prensa oficial de Neuquén",
+     "fecha": "17/12/2026",
+     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/17/269083-presentaron-el-simposio-wapa-neuquen-2027-confluencia-latido-ancestral-y-territorio-vivo",
+     "tag": "También en Neuquén al Instante"
+    },
+    {
      "titulo": "El Gobierno logró en Diputados la media sanción de la \"Ley Malvinas\": ¿Cómo votaron los legisladores por Neuquén",
      "medio": "Neuquén al Instante",
      "fecha": "17/12/2026",
-     "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/17/151051-el-gobierno-logro-en-diputados-la-media-sancion-de-la-ley-malvinas-como-votaron-los-legisladores-por-neuquen"
+     "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/17/151051-el-gobierno-logro-en-diputados-la-media-sancion-de-la-ley-malvinas-como-votaron-los-legisladores-por-neuquen",
+     "tag": "También en Noticias NQN"
     }
    ],
    "imagen": []
@@ -290,22 +427,25 @@
   "Río Negro": {
    "top3": [
     {
-     "titulo": "Bariloche: libertarios, peronistas y la izquierda se unieron contra una iniciativa del intendente para reducir el Concejo Deliberante",
-     "medio": "Infobae",
+     "titulo": "Por iniciativa de Weretilneck, Río Negro suma fondos energéticos para rutas 22 y 151 y el Tren del Valle",
+     "medio": "Prensa oficial de Río Negro",
      "fecha": "17/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/17/bariloche-libertarios-peronistas-y-la-izquierda-se-unieron-contra-una-iniciativa-del-intendente-para-reducir-el-concejo-deliberante/"
+     "url": "https://prensa.rionegro.gov.ar/articulo/63559/por-iniciativa-de-weretilneck-rio-negro-suma-fondos-energeticos-para-rutas-22-y-151-y-el-tren-del-valle",
+     "tag": "También en AN Roca, LCR y 1 más"
     },
     {
-     "titulo": "Ley Malvinas: Diputados dio media sanción al proyecto que endurece las sanciones por explotación petrolera",
-     "medio": "Diario Rio Negro",
+     "titulo": "Sin Victoria Villarruel al frente del recinto, el Senado vota el Presupuesto 2027",
+     "medio": "AN Roca",
      "fecha": "17/12/2026",
-     "url": "https://www.rionegro.com.ar/politica/ley-malvinas-diputados-dio-media-sancion-al-proyecto-que-endurece-las-sanciones-por-explotacion-petrolera-4839781/"
+     "url": "https://www.anroca.com.ar/noticias/2026/12/17/237547-sin-victoria-villarruel-al-frente-del-recinto-el-senado-vota-el-presupuesto-2027",
+     "tag": "También en Noticias Net"
     },
     {
-     "titulo": "La Legislatura de Río Negro tratará un nuevo aporte millonario para las rutas 22 y 151 y el Tren del Valle: así es el plan de obras completo",
-     "medio": "Diario Rio Negro",
+     "titulo": "Desafíos Rionegrinos: Río Negro financiará 12 proyectos de innovación",
+     "medio": "Prensa oficial de Río Negro",
      "fecha": "17/12/2026",
-     "url": "https://www.rionegro.com.ar/politica/la-legislatura-de-rio-negro-tratara-un-nuevo-aporte-millonario-para-las-rutas-22-y-151-y-el-tren-del-valle-weretilneck-confirmo-nuevas-obras/"
+     "url": "https://prensa.rionegro.gov.ar/articulo/63565/desafios-rionegrinos-rio-negro-financiara-12-proyectos-de-innovacion",
+     "tag": "También en AN Roca, LCR y 1 más"
     }
    ],
    "imagen": []
@@ -313,22 +453,80 @@
   "Salta": {
    "top3": [
     {
-     "titulo": "Con más de 2600 actividades en toda la provincia, el Gobierno presentó su Calendario de Verano 2027",
-     "medio": "Prensa oficial de Salta",
+     "titulo": "Sin las PASO, cómo quedará el calendario electoral y cuáles serán las fechas clave en las elecciones de 2027",
+     "medio": "Nuevo Diario de Salta",
      "fecha": "17/12/2026",
-     "url": "https://www.salta.gob.ar/prensa/noticias/con-mas-de-2600-actividades-en-toda-la-provincia-el-gobierno-presento-su-calendario-de-verano-2027-111610"
+     "url": "https://nuevodiariodesalta.com.ar/sin-las-paso-como-quedara-el-calendario-electoral-y-cuales-seran-las-fechas-clave-en-las-elecciones-de-2027/"
     },
     {
-     "titulo": "Triunfo oficial: las elecciones de 2027 serán sin PASO y con Ficha Limpia",
-     "medio": "El Tribuno",
+     "titulo": "Gustavo Sáenz confirmó cambios en el gabinete de Salta para 2027",
+     "medio": "Que Pasa Salta",
      "fecha": "17/12/2026",
-     "url": "https://www.eltribuno.com/nacionales/2026-12-17-1-50-0-triunfo-oficial-las-elecciones-de-2027-seran-sin-paso-y-con-ficha-limpia"
+     "url": "https://www.quepasasalta.com.ar/politica/confirmado-por-saenz-habra-cambios-en-el-gabinete-provincial-para-el-2027/"
     },
     {
-     "titulo": "Continúa la renovación del Pase Libre Estudiantil para el ciclo lectivo 2027",
+     "titulo": "Gobierno de la Provincia y gremios estatales acordaron un bono de $400.000",
      "medio": "Prensa oficial de Salta",
      "fecha": "17/12/2026",
-     "url": "https://www.salta.gob.ar/prensa/noticias/continua-la-renovacion-del-pase-libre-estudiantil-para-el-ciclo-lectivo-2027-111542"
+     "url": "https://www.salta.gob.ar/prensa/noticias/gobierno-de-la-provincia-y-gremios-estatales-acordaron-un-bono-de-400000-111652",
+     "tag": "También en Cuarto"
+    }
+   ],
+   "imagen": []
+  },
+  "San Juan": {
+   "top3": [
+    {
+     "titulo": "El Senado debate el Presupuesto 2027 con fondos para universidades",
+     "medio": "El Zonda",
+     "fecha": "17/12/2026",
+     "url": "https://www.diarioelzondasj.com.ar/politica/el-senado-debate-el-presupuesto-2027-con-fondos-para-universidades",
+     "tag": "También en Tiempo de San Juan, Huarpe y 1 más"
+    },
+    {
+     "titulo": "Lascano destacó el Presupuesto 2027 y la reforma electoral en San Juan",
+     "medio": "El Zonda",
+     "fecha": "17/12/2026",
+     "url": "https://www.diarioelzondasj.com.ar/politica/lascano-destaco-el-presupuesto-2027-y-la-reforma-electoral-en-san-juan",
+     "tag": "También en 0264 Noticias"
+    },
+    {
+     "titulo": "La Legislatura de San Juan eliminó la Ley de Lemas e implementará la Boleta Única para las elecciones de 2027",
+     "medio": "Infobae",
+     "fecha": "17/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/17/la-legislatura-de-san-juan-elimino-la-ley-de-lemas-e-implementara-la-boleta-unica-para-las-elecciones-de-2027/"
+    }
+   ],
+   "imagen": [
+    {
+     "titulo": "Después de más de 10 años, el agua volvió al puente de Albardón",
+     "medio": "0264 Noticias",
+     "fecha": "17/12/2026",
+     "url": "https://www.0264noticias.com.ar/noticias/2026/12/17/121084-despues-de-mas-de-10-anos-el-agua-volvio-al-puente-de-albardon",
+     "tag": "También en San Juan 8, Tiempo de San Juan"
+    }
+   ]
+  },
+  "San Luis": {
+   "top3": [
+    {
+     "titulo": "Reforma electoral: suspendieron las PASO de 2027 y aprobaron cambios en Ficha Limpia, la Boleta Única y las afiliaciones partidarias",
+     "medio": "La Gaceta Digital",
+     "fecha": "17/12/2026",
+     "url": "https://lagacetadigital.com.ar/2026/12/17/reforma-electoral-suspendieron-las-paso-de-2027-y-aprobaron-cambios-en-ficha-limpia-la-boleta-unica-y-las-afiliaciones-partidarias/"
+    },
+    {
+     "titulo": "El Gobierno decretó asueto administrativo para el 24 y 31 de diciembre",
+     "medio": "Prensa oficial de San Luis",
+     "fecha": "17/12/2026",
+     "url": "https://agenciasanluis.com/2026/12/17/1244120-el-gobierno-decreto-asueto-administrativo-para-el-24-y-31-de-diciembre-3/",
+     "tag": "También en La Gaceta Digital, San Luis 24"
+    },
+    {
+     "titulo": "El Gobernador adjudicó la reconstrucción de 373 losas de la Autopista de las Serranías Puntanas",
+     "medio": "Prensa oficial de San Luis",
+     "fecha": "17/12/2026",
+     "url": "https://agenciasanluis.com/2026/12/17/1244261-el-gobernador-adjudico-la-reconstruccion-de-373-losas-de-la-autopista-de-las-serranias-puntanas/"
     }
    ],
    "imagen": []
@@ -336,23 +534,25 @@
   "Santa Cruz": {
    "top3": [
     {
-     "titulo": "Reforma electoral. Elecciones 2027 sin PASO y con Ficha Limpia: cómo votaron los cinco representantes de Santa Cruz",
+     "titulo": "Compartir Reforma electoral. Elecciones 2027 sin PASO y con Ficha Limpia: cómo votaron los cinco representantes de Santa Cruz",
      "medio": "Winfo",
      "fecha": "17/12/2026",
      "url": "https://winfo.ar/politica/2026/12/elecciones-2027-sin-paso-y-con-ficha-limpia-como-votaron-los-cinco-representantes-de-santa-cruz",
-     "tag": "También en El Diario Nuevo Día"
+     "tag": "También en La Opinión Austral"
     },
     {
-     "titulo": "Santa Cruz Diputados convocó a dos sesiones extraordinarias: tratarán el Presupuesto 2027",
-     "medio": "Tiempo Sur",
+     "titulo": "Santa Cruz: cayó la sesión extraordinaria para tratar los presupuestos 2027 por falta de quórum",
+     "medio": "La Opinión Austral",
      "fecha": "17/12/2026",
-     "url": "https://www.tiemposur.com.ar/politica/diputados-convoco-a-dos-sesiones-extraordinarias-trataran-el-presupuesto-2027-y-el-informe-de-gestion-del-gobierno"
+     "url": "https://laopinionaustral.com.ar/politica-y-economia/santa-cruz-cayo-la-sesion-extraordinaria-para-tratar-los-presupuestos-2027-por-falta-de-quorum-745085.html",
+     "tag": "También en Mediatíca"
     },
     {
-     "titulo": "Diputados Jornada eufórica para el Gobierno: el oficialismo logró aprobar la Ley Malvinas",
-     "medio": "Tiempo Sur",
+     "titulo": "Por Santa Cruz cuestionó a Unión por la Patria por incumplir el acuerdo para tratar el Presupuesto 2027",
+     "medio": "Prensa oficial de Santa Cruz",
      "fecha": "17/12/2026",
-     "url": "https://www.tiemposur.com.ar/politica/jornada-euforica-para-el-gobierno-el-oficialismo-logro-aprobar-la-ley-malvinas"
+     "url": "https://noticias.santacruz.gob.ar/organismos/gobernacion/por-santa-cruz-cuestiono-a-union-por-la-patria-por-incumplir-el-acuerdo-para-tratar-el-presupuesto-2027",
+     "tag": "También en Tiempo Sur"
     }
    ],
    "imagen": []
@@ -360,46 +560,55 @@
   "Santa Fe": {
    "top3": [
     {
-     "titulo": "Triunfo de Llaryora y Pullaro. Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles",
-     "medio": "La Nación",
+     "titulo": "El senado aprobó el Presupuesto 2027 y la Ley Tributaria: cuánto prevé gastar la Provincia y qué cambia en los impuestos",
+     "medio": "UNO - SF",
      "fecha": "17/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/por-amplia-mayoria-diputados-sanciono-la-nueva-ley-de-biocombustibles-nid17122026/"
+     "url": "https://www.unosantafe.com.ar/santa-fe/el-senado-santa-fe-aprobo-el-presupuesto-2027-y-la-ley-tributaria-cuanto-preve-gastar-la-provincia-y-que-cambia-los-impuestos-n10298194.html",
+     "tag": "También en Agencia Fe, Pausa"
     },
     {
-     "titulo": "Farías intimó a San Lorenzo por una deuda salarial",
-     "medio": "Agencia Fe",
-     "fecha": "17/12/2026",
-     "url": "https://agenciafe.com/nota/405145-Farias-intimo-a-San-Lorenzo-por-una-deuda-salarial",
-     "tag": "También en Aire"
-    },
-    {
-     "titulo": "Política de fuentes no identificadas",
+     "titulo": "Este jueves Presupuesto 2027 en el Congreso: el Senado debate proyectos claves para negociar apoyos",
      "medio": "Aire",
      "fecha": "17/12/2026",
-     "url": "https://www.airedesantafe.com.ar/politica-de-fuentes-no-identificadas"
+     "url": "https://www.airedesantafe.com.ar/politica/presupuesto-2027-el-senado-debate-proyectos-claves-negociar-apoyos-n680415"
+    },
+    {
+     "titulo": "El Senado provincial convirtió en ley el Presupuesto 2027 y el nuevo esquema impositivo de Santa Fe",
+     "medio": "Rosario3",
+     "fecha": "17/12/2026",
+     "url": "https://www.rosario3.com/informaciongeneral/el-senado-provincial-convirtio-en-ley-el-presupuesto-2027-y-el-nuevo-esquema-impositivo-de-santa-fe-20261217-0071.html",
+     "tag": "También en La Capital"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Encuesta de la Fundación Cauces Jóvenes de clubes de Santa Fe, preocupados por la salud mental y los consumos",
+     "medio": "Aire",
+     "fecha": "17/12/2026",
+     "url": "https://www.airedesantafe.com.ar/santa-fe/jovenes-clubes-santa-fe-preocupados-la-salud-mental-y-los-consumos-n680501"
+    }
+   ]
   },
   "Santiago del Estero": {
    "top3": [
     {
-     "titulo": "Presentan ante el Concejo el proyecto del Presupuesto 2027",
+     "titulo": "El Senado debate el Presupuesto 2027: qué cambios habrá para las universidades y qué otros proyectos se votan",
      "medio": "El Liberal",
      "fecha": "17/12/2026",
-     "url": "https://www.elliberal.com.ar/nota/101375/2026/12/presentan-ante-el-concejo-el-proyecto-del-presupuesto-2027"
+     "url": "https://www.elliberal.com.ar/nota/101404/2026/12/el-senado-debate-el-presupuesto-2027--que-cambios-habra-para-las-universidades-y-que-otros-proyectos-se-votan"
     },
     {
-     "titulo": "Diputados aprobó la Ley Malvinas: qué cambia y cuáles son los puntos que generan polémica",
+     "titulo": "Duro revés para Trump: el Congreso anuló su veto a la ley sobre los archivos de Epstein",
      "medio": "Diario Panorama",
      "fecha": "17/12/2026",
-     "url": "https://www.diariopanorama.com/noticia/576531/diputados-aprobo-ley-malvinas-cambia-cuales-son-puntos-generan-polemica"
+     "url": "https://www.diariopanorama.com/noticia/576620/duro-reves-para-trump-congreso-anulo-veto-ley-sobre-archivos-epstein",
+     "tag": "También en El Liberal"
     },
     {
-     "titulo": "Elías Suárez: Santiago mantiene un \"presupuesto equilibrado, pero con la gente adentro\"",
-     "medio": "El Liberal",
+     "titulo": "Ley Malvinas: qué aprobó Diputados y cuáles son los puntos que generan polémica",
+     "medio": "Nuevo Diario Web",
      "fecha": "17/12/2026",
-     "url": "https://www.elliberal.com.ar/nota/101264/2026/12/elias-suarez--santiago-mantiene-un-presupuesto-equilibrado-pero-con-la-gente-adentro"
+     "url": "https://nuevodiarioweb.com.ar/politica/ley-malvinas-que-aprobo-diputados-y-cuales-son-los-puntos-que-generan-polemica.htm"
     }
    ],
    "imagen": []
@@ -407,16 +616,22 @@
   "Tierra del Fuego": {
    "top3": [
     {
+     "titulo": "Scott Bessent confesó los planes de Trump con Milei: \"Desde Tierra del Fuego a Groenlandia\"",
+     "medio": "El Destape",
+     "fecha": "17/12/2026",
+     "url": "https://www.eldestapeweb.com/politica/bessent-admitio-swap-argentina-controlar-hemisferio-tierra-fuego-groenlandia-20261217090429"
+    },
+    {
      "titulo": "López adelantó su rechazo al Presupuesto 2027",
      "medio": "El Diario del Fin del Mundo",
      "fecha": "17/12/2026",
      "url": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/17/119144-lopez-adelanto-su-rechazo-al-presupuesto-2027"
     },
     {
-     "titulo": "Preocupación por la reforma de la Ley de Salud Mental",
-     "medio": "El Diario del Fin del Mundo",
+     "titulo": "“La situación es caótica”. El conflicto del puerto de Ushuaia deja pasajeros a bordo y enciende alarmas en el turismo",
+     "medio": "La Nación",
      "fecha": "17/12/2026",
-     "url": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/17/119133-preocupacion-por-la-reforma-de-la-ley-de-salud-mental"
+     "url": "https://www.lanacion.com.ar/politica/la-situacion-es-caotica-el-conflicto-del-puerto-de-ushuaia-deja-pasajeros-a-bordo-y-enciende-alarmas-nid17122026/"
     }
    ],
    "imagen": []
@@ -424,25 +639,34 @@
   "Tucumán": {
    "top3": [
     {
-     "titulo": "La Cámara de Diputados sancionó la Ley de Biocombustibles",
+     "titulo": "EL FANTASMA DEL NORTE GRANDE Jaldo puso sus votos para suspender las PASO y espera un gesto de la Casa Rosada a favor de su reelección Por Lucio Di Giuseppe",
+     "medio": "Letra P",
+     "fecha": "17/12/2026",
+     "url": "https://www.letrap.com.ar/politica/osvaldo-jaldo-puso-sus-votos-sacar-las-paso-y-espera-un-gesto-la-casa-rosada-favor-su-reeleccion-n5429110"
+    },
+    {
+     "titulo": "Milei aceptó la propuesta de Pedro Rosemblat y le dará una entrevista en vivo en Casa Rosada",
      "medio": "La Gaceta - Tucumán",
      "fecha": "17/12/2026",
-     "url": "https://www.lagaceta.com.ar/nota/1167355/politica/camara-diputados-sanciono-ley-biocombustibles.html"
+     "url": "https://www.lagaceta.com.ar/nota/1167446/politica/milei-acepto-propuesta-pedro-rosemblat-le-dara-entrevista-vivo-casa-rosada.html",
+     "tag": "También en Los Primeros, Contexto"
     },
     {
-     "titulo": "Cuánto se ahorra el Gobierno con la suspensión de las PASO",
+     "titulo": "Alderetes: Jaldo inauguró la nueva sede de la Guardia de Infantería",
      "medio": "Los Primeros",
      "fecha": "17/12/2026",
-     "url": "https://www.losprimeros.tv/politica/cuanto-se-ahorra-el-gobierno-con-la-suspension-de-las-paso_a6b239a2cd642ae6fefe82493"
-    },
-    {
-     "titulo": "La Ley de Biocombustibles fue sancionada en Diputados y eleva el corte al 15%",
-     "medio": "Los Primeros",
-     "fecha": "17/12/2026",
-     "url": "https://www.losprimeros.tv/politica/la-ley-de-biocombustibles-fue-sancionada-en-diputados-y-eleva-el-corte-al-15-_a6b2397bad642ae6fefe80ec3"
+     "url": "https://www.losprimeros.tv/politica/alderetes--jaldo-inauguro-la-nueva-sede-de-la-guardia-de-infanteria_a6b2474aa1aa56c5981e0649f",
+     "tag": "También en Contexto, LV12"
     }
    ],
-   "imagen": []
+   "imagen": [
+    {
+     "titulo": "Ficha Limpia: los dirigentes y exfuncionarios que no podrán ser candidatos en 2027 tras la sanción de la reforma electoral",
+     "medio": "Tucumán Despierta",
+     "fecha": "17/12/2026",
+     "url": "https://tucumandespierta.com/ficha-limpia-los-dirigentes-y-exfuncionarios-que-no-podran-ser-candidatos-en-2027-tras-la-sancion-de-la-reforma-electoral/"
+    }
+   ]
   }
  },
  "fuentes_no_accesibles": [
@@ -451,6 +675,7 @@
   "https://www.hcdiputados-ba.gov.ar/",
   "https://www.diputadosalta.gob.ar/",
   "http://www.legislaturasconectadas.gob.ar/Noticias/global/3",
+  "https://prensa.cba.gov.ar/",
   "https://www.santafe.gov.ar/noticias",
   "https://www.tucuman.gob.ar/noticias/",
   "https://www.utdt.edu/ver_contenido.php?id_contenido=1439&id_item_menu=2964",
