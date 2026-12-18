@@ -1,13 +1,7 @@
 {
- "actualizado": "18/12 03:05",
+ "actualizado": "18/12 10:32",
  "fuentes_con_error": [],
  "tendencias_x": [
-  {
-   "tema": "Wanda",
-   "url": "https://x.com/search?q=Wanda",
-   "relevante": false,
-   "temas": []
-  },
   {
    "tema": "Rosemblat",
    "url": "https://x.com/search?q=Rosemblat",
@@ -15,20 +9,20 @@
    "temas": []
   },
   {
+   "tema": "Wanda",
+   "url": "https://x.com/search?q=Wanda",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenViernes",
+   "url": "https://x.com/search?q=%23BuenViernes",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "#QuieroLaPrimeraVuelta",
    "url": "https://x.com/search?q=%23QuieroLaPrimeraVuelta",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Icardi",
-   "url": "https://x.com/search?q=Icardi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lali",
-   "url": "https://x.com/search?q=Lali",
    "relevante": false,
    "temas": []
   },
@@ -45,6 +39,48 @@
    "temas": []
   },
   {
+   "tema": "Lali",
+   "url": "https://x.com/search?q=Lali",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Horacio MarÃ­n",
+   "url": "https://x.com/search?q=Horacio%20Mar%C3%83%C2%ADn",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Icardi",
+   "url": "https://x.com/search?q=Icardi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Cristina",
+   "url": "https://x.com/search?q=Cristina",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Puerto Madero",
+   "url": "https://x.com/search?q=Puerto%20Madero",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "El Senado",
+   "url": "https://x.com/search?q=El%20Senado",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "SÃºper RIGI",
+   "url": "https://x.com/search?q=S%C3%83%C2%BAper%20RIGI",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Marvel",
    "url": "https://x.com/search?q=Marvel",
    "relevante": false,
@@ -57,15 +93,15 @@
    "temas": []
   },
   {
-   "tema": "Ficha Limpia",
-   "url": "https://x.com/search?q=Ficha%20Limpia",
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Cristina",
-   "url": "https://x.com/search?q=Cristina",
-   "relevante": true,
+   "tema": "Ficha Limpia",
+   "url": "https://x.com/search?q=Ficha%20Limpia",
+   "relevante": false,
    "temas": []
   },
   {
@@ -75,26 +111,8 @@
    "temas": []
   },
   {
-   "tema": "ESE 18",
-   "url": "https://x.com/search?q=ESE%2018",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pedrito",
-   "url": "https://x.com/search?q=Pedrito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Loki",
-   "url": "https://x.com/search?q=Loki",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "billie",
-   "url": "https://x.com/search?q=billie",
+   "tema": "Michelo",
+   "url": "https://x.com/search?q=Michelo",
    "relevante": false,
    "temas": []
   },
@@ -103,114 +121,96 @@
    "url": "https://x.com/search?q=%23saltatwt",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "#GranHermanosCHV",
-   "url": "https://x.com/search?q=%23GranHermanosCHV",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gelatina",
-   "url": "https://x.com/search?q=Gelatina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Michelo",
-   "url": "https://x.com/search?q=Michelo",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "hay escena post credito en doomsday",
-   "busquedas": "100+",
-   "nota": "He visto la escena post-créditos de 'Vengadores: Doomsday'. Te explico qué significa para 'Secret Wars', lo próximo de Marvel, y si merece la pena quedarse a verla",
-   "nota_url": "https://www.espinof.com/estrenos/he-visto-escena-post-creditos-vengadores-doomsday-te-explico-que-significa-para-secret-wars-merece-pena-quedarse-a-verla",
-   "medio": "Espinof",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "avengers",
-   "busquedas": "100+",
-   "nota": "What Is ‘Avengers: Secret Wars’ About? Marvel Comics Storyline & Battleworld Explained",
-   "nota_url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvel-comics-231614048.html",
-   "medio": "Yahoo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "avengers secret wars",
+   "tema": "vuelo",
    "busquedas": "200+",
-   "nota": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-   "nota_url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-   "medio": "Variety",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "canal 13",
-   "busquedas": "200+",
-   "nota": "Identificaron al conductor que murió en el vuelco de un camión en Ruta 20",
-   "nota_url": "https://www.sanjuan8.com/identificaron-al-conductor-que-murio-el-vuelco-un-camion-ruta-20-n1627120",
-   "medio": "San Juan 8",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "juzgado",
-   "busquedas": "200+",
-   "nota": "Escándalo: de casualidad descubren que un secretario judicial proveía de drogas a una banda narco peruana",
-   "nota_url": "https://www.clarin.com/policiales/escandalo-casualidad-descubren-secretario-judicial-proveia-drogas-banda-narco-peruana_0_hQ2Lsaq4NS.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "manu ginobili",
-   "busquedas": "200+",
-   "nota": "Se estrena Manu por Ginóbili: cuándo y dónde ver la docuserie sobre la leyenda del básquet argentino",
-   "nota_url": "https://www.rionegro.com.ar/deportes/se-estrena-manu-por-ginobili-cuando-y-donde-ver-la-docuserie-sobre-la-leyenda-del-basquet-argentino-4839150/",
-   "medio": "Diario Río Negro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "marta fort",
-   "busquedas": "200+",
-   "nota": "CRECE LA INTERNA FAMILIAR ENTRE LOS FORT",
-   "nota_url": "https://www.americatv.com.ar/crece-la-interna-familiar-los-fort-n1626122",
-   "medio": "www.americatv.com.ar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ámbito financiero",
-   "busquedas": "100+",
-   "nota": "Bessent, jefe de campaña para la reelección de Milei",
-   "nota_url": "https://www.lanacion.com.ar/politica/bessent-jefe-de-campana-para-la-reeleccion-de-milei-nid17122026/",
-   "medio": "La Nación",
+   "nota": "Paro en los aeropuertos: ATE ANAC advierte que afectará el 25% de los vuelos durante las fiestas",
+   "nota_url": "https://www.primeraedicion.com.ar/nota/101170265/paro-en-los-aeropuertos-ate-anac-advierte-que-afectara-el-25-de-los-vuelos-durante-las-fiestas/",
+   "medio": "Primera Edición",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "carmen barbieri",
-   "busquedas": "1000+",
-   "nota": "Carmen Barbieri fue internada y preocupa su salud",
-   "nota_url": "https://www.eldia.com/espectaculos/carmen-barbieri-fue-internada-y-preocupa-su-salud-espectaculos_1797552365",
+   "tema": "el chaltén",
+   "busquedas": "500+",
+   "nota": "Buscan a dos turistas que se separaron de su grupo en El Chaltén",
+   "nota_url": "https://www.eldia.com/informacion-general/buscan-a-dos-turistas-que-se-separaron-de-su-grupo-en-el-chalten-informacion-general_1797594735",
    "medio": "Diario El Día de La Plata",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "rocio robles",
+   "tema": "noticia",
    "busquedas": "200+",
-   "nota": "Adrián Suar le dedicó un tierno mensaje a Rocío Robles por su cumpleaños: \"Te merecés todo\"",
-   "nota_url": "https://www.minutouno.com/espectaculos/adrian-suar-le-dedico-un-tierno-mensaje-rocio-robles-su-cumpleanos-te-mereces-todo-n6354150",
-   "medio": "MinutoUno",
+   "nota": "Con viento a favor de los mercados, el Gobierno completa una semana financiera con un abanico de datos positivos",
+   "nota_url": "https://www.infobae.com/economia/2026/12/18/con-viento-a-favor-de-los-mercados-el-gobierno-completa-una-semana-financiera-con-un-abanico-de-datos-positivos/",
+   "medio": "Infobae",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "culturismo",
+   "busquedas": "500+",
+   "nota": "Dolor en el fisicoculturismo: murió a los 30 años Amélie Trisson, campeona europea",
+   "nota_url": "https://www.cba24n.com.ar/deportes/dolor-en-el-fisicoculturismo--murio-a-los-30-anos-amelie-trisson--campeona-europea_a6b24213a814c4eae107f0d37",
+   "medio": "Cba24n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ypf",
+   "busquedas": "1000+",
+   "nota": "Alarma en la torre de YPF: hallaron un paquete explosivo",
+   "nota_url": "https://www.ambito.com/energia/alarma-la-torre-ypf-hallaron-un-paquete-explosivo-n6357274",
+   "medio": "Ambito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "viento",
+   "busquedas": "500+",
+   "nota": "Hay alerta amarilla por lluvias para este viernes 18 de diciembre en Río Negro: las zonas afectadas",
+   "nota_url": "https://tn.com.ar/clima/alertas/2026/12/18/hay-alerta-amarilla-por-lluvias-para-este-viernes-18-de-diciembre-en-rio-negro-las-zonas-afectadas/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "estrella de belén",
+   "busquedas": "100+",
+   "nota": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+   "nota_url": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
+   "medio": "EL PAÍS",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "desaparición de loan peña",
+   "busquedas": "200+",
+   "nota": "La escucha telefónica que revela cómo guionaban a Camila Núñez en el caso Loan: “Acordate lo que tenés que decir”",
+   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/12/17/la-escucha-telefonica-que-revela-como-guionaban-a-camila-nunez-en-el-caso-loan-acordate-lo-que-tenes-que-decir/",
+   "medio": "eltrecetv",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "la capital",
+   "busquedas": "100+",
+   "nota": "Pullaro firmó el decreto que declara asueto los días 24 y 31 de diciembre en Santa Fe",
+   "nota_url": "https://www.reconquistahoy.com/94700-pullaro-firmo-el-decreto-que-declara-asueto-los-dias-24-y-31-de-diciembre-en-santa-fe",
+   "medio": "ReconquistaHOY",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "clima mendoza",
+   "busquedas": "200+",
+   "nota": "PRONÓSTICO PARA MENDOZA: CALUROSO E INESTABLE",
+   "nota_url": "https://www.mendozapost.com/sociedad/pronostico-del-tiempo-18-de-diciembre-de-2026/",
+   "medio": "Mendoza Post",
    "relevante": false,
    "temas": []
   }
