@@ -1,64 +1,10 @@
 {
- "actualizado": "18/12 15:32",
+ "actualizado": "18/12 19:34",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Tagliafico",
    "url": "https://x.com/search?q=Tagliafico",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "AcuÃ±a",
-   "url": "https://x.com/search?q=Acu%C3%83%C2%B1a",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Medina",
-   "url": "https://x.com/search?q=Medina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ligue 1",
-   "url": "https://x.com/search?q=Ligue%201",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ortega",
-   "url": "https://x.com/search?q=Ortega",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Zeus",
-   "url": "https://x.com/search?q=Zeus",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Malena",
-   "url": "https://x.com/search?q=Malena",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lyon",
-   "url": "https://x.com/search?q=Lyon",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Qatar",
-   "url": "https://x.com/search?q=Qatar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Cruz del Eje",
-   "url": "https://x.com/search?q=Cruz%20del%20Eje",
    "relevante": false,
    "temas": []
   },
@@ -69,148 +15,202 @@
    "temas": []
   },
   {
-   "tema": "#nadiedicenada",
-   "url": "https://x.com/search?q=%23nadiedicenada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Montoro",
-   "url": "https://x.com/search?q=Montoro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Abascal",
-   "url": "https://x.com/search?q=Abascal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Albil",
-   "url": "https://x.com/search?q=Albil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Puerto Madero",
-   "url": "https://x.com/search?q=Puerto%20Madero",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ESE 18",
-   "url": "https://x.com/search?q=ESE%2018",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Lali",
    "url": "https://x.com/search?q=Lali",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Carlos Tevez",
-   "url": "https://x.com/search?q=Carlos%20Tevez",
+   "tema": "Cristina",
+   "url": "https://x.com/search?q=Cristina",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Wanda",
+   "url": "https://x.com/search?q=Wanda",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "SelecciÃ³n Argentina",
-   "url": "https://x.com/search?q=Selecci%C3%83%C2%B3n%20Argentina",
+   "tema": "#santafetwt",
+   "url": "https://x.com/search?q=%23santafetwt",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#QuieroLaPrimeraVuelta",
+   "url": "https://x.com/search?q=%23QuieroLaPrimeraVuelta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Doom",
+   "url": "https://x.com/search?q=Doom",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "El Senado",
+   "url": "https://x.com/search?q=El%20Senado",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Malena",
+   "url": "https://x.com/search?q=Malena",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Miranda",
+   "url": "https://x.com/search?q=Miranda",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Michelo",
+   "url": "https://x.com/search?q=Michelo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#saltatwt",
+   "url": "https://x.com/search?q=%23saltatwt",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gelatina",
+   "url": "https://x.com/search?q=Gelatina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ligue 1",
+   "url": "https://x.com/search?q=Ligue%201",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "AcuÃ±a",
+   "url": "https://x.com/search?q=Acu%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Icardi",
+   "url": "https://x.com/search?q=Icardi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#sefuelarga",
+   "url": "https://x.com/search?q=%23sefuelarga",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Marvel",
+   "url": "https://x.com/search?q=Marvel",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "página 12",
+   "tema": "luli gonzalez",
+   "busquedas": "200+",
+   "nota": "Cami Mayan lista para subir al ring de Párense de Manos IV: cuánto pesó y qué anticipó del combate",
+   "nota_url": "https://elintransigente.com/2026/12/18/cami-mayan-lista-subir-ring-parense-manos-iv-cuanto-peso-anticipo-combate/",
+   "medio": "El Intransigente",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "twitch",
    "busquedas": "500+",
-   "nota": "Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados Unidos",
-   "nota_url": "https://www.clarin.com/politica/traspie-milei-trump-senado-dilata-aprobacion-acuerdo-comercial-estados-unidos_0_cDO4yRZhKc.html",
-   "medio": "Clarin.com",
-   "relevante": true,
+   "nota": "Streamer Vanillamace Is ‘Romanticizing’ Everyday Life, Proving That Twitch Doesn’t Have to Be ‘One Set Thing’ (Exclusive)",
+   "nota_url": "https://people.com/streamer-vanillamace-is-defying-what-it-means-to-be-a-twitch-creator-exclusive-12379603",
+   "medio": "People.com",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "nestor lopez periodista",
+   "tema": "tiempo tucuman",
    "busquedas": "200+",
-   "nota": "Murió Néstor, periodista y protagonista de uno de los videos más virales en pandemia",
-   "nota_url": "https://ahora.com.ar/sociedad/murio-nestor-periodista-y-protagonista-de-uno-de-los-videos-mas-virales-en-pandemia",
-   "medio": "AHORA Entre Ríos",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "patrice evra",
-   "busquedas": "100+",
-   "nota": "Criticó a Messi en el Mundial y ahora jugarán juntos en la despedida de Carlos Tévez",
-   "nota_url": "https://www.lanacion.com.ar/deportes/critico-a-messi-en-el-mundial-y-ahora-jugaran-juntos-en-la-despedida-de-carlos-tevez-lo-siento-pero-nid09122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lazio",
-   "busquedas": "200+",
-   "nota": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
-   "nota_url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-   "medio": "Goal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "asignación universal por hijo",
-   "busquedas": "20000+",
-   "nota": "ANSES: quiénes cobran jubilaciones, AUH y asignaciones este viernes 18 de diciembre",
-   "nota_url": "https://tn.com.ar/economia/2026/12/18/anses-quienes-cobran-jubilaciones-auh-y-asignaciones-este-viernes-18-de-diciembre/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "acuña",
-   "busquedas": "100+",
-   "nota": "El fuerte mensaje de la esposa de un futbolista de la Selección Argentina que llamó la atención: “Vos calladito”",
-   "nota_url": "https://viapais.com.ar/deportes/huevoacuna-river-ponzio-seleccionargentina-belgrano-tapia-final-trofeodecampeones_0_iMn0cJy4Hn.html",
-   "medio": "Vía País",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "frosinone - lazio",
+   "tema": "posiciones de bayern contra werder bremen",
    "busquedas": "1000+",
-   "nota": "Frosinone-Lazio: Bracaglia fouls Tavares, no penalty given",
-   "nota_url": "https://www.tufutbolero.com/en/news/frosinone-lazio-bracaglia-fouls-tavares-no-penalty-given-0b78b0",
+   "nota": "Preview: FC Bayern vs. Werder Bremen, Bundesliga",
+   "nota_url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+   "medio": "FC Bayern",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima tucuman",
+   "busquedas": "500+",
+   "nota": "Tucumán arde: revelan cuáles son las provincias más calientes de la Argentina",
+   "nota_url": "https://www.eltucumano.com/noticia/libre/329443/tucuman-arde-revelan-cuales-son-las-provincias-mas-calientes-de-la-argentina",
+   "medio": "el tucumano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima la plata",
+   "busquedas": "200+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "posiciones de us lecce contra inter milan",
+   "busquedas": "5000+",
+   "nota": "Stankovic back in Inter's XI as a January loan stays on the table",
+   "nota_url": "https://www.tufutbolero.com/en/news/stankovic-back-in-inter-s-xi-as-a-january-loan-stays-on-the-7a25ca",
    "medio": "Tu Futbolero",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pensión",
-   "busquedas": "2000+",
-   "nota": "¿Estás obligado a pagar los gastos de tus padres mayores si tus hermanos no quieren colaborar? Esto dice la ley",
-   "nota_url": "https://www.lavozdelsur.es/actualidad/sociedad/estas-obligado-a-pagar-los-gastos-de-tus-padres-mayores-si-tus-hermanos-no-quieren-colaborar-esto-dice-la-ley.html",
-   "medio": "lavozdelsur.es",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "kasımpaşa - fenerbahçe",
-   "busquedas": "500+",
-   "nota": "Fenerbahçe’de Kasımpaşa maçı öncesi Lukaku ve Mert Hakan kadroya döndü",
-   "nota_url": "https://12punto.com.tr/spor/fenerbahcede-kasimpasa-maci-oncesi-lukaku-ve-mert-hakan-kadroya-dondu-172710",
-   "medio": "12punto",
+   "tema": "clima formosa",
+   "busquedas": "200+",
+   "nota": "Clima en ciudad de Formosa hoy: cuál es el pronóstico del tiempo para el 17 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/formosa/clima-en-ciudad-de-formosa-hoy-cual-es-el-pronostico-del-tiempo-para-el-17-de-diciembre-de-2026-nid16122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pablo guede",
-   "busquedas": "200+",
-   "nota": "Guede tiene un sueño pendiente en Argentina: su confesión sobre San Lorenzo tras ser campeón con Alianza",
-   "nota_url": "https://depor.com/futbol-peruano/descentralizado/pablo-guede-alianza-lima-tiene-un-sueno-pendiente-en-argentina-su-confesion-sobre-san-lorenzo-tras-ser-campeon-nacional-liga-1-2027-noticia/",
-   "medio": "Depor",
+   "tema": "lautaro martínez",
+   "busquedas": "1000+",
+   "nota": "1-5. El Inter no afloja y emula al Lazio con una goleada",
+   "nota_url": "https://www.infobae.com/espana/agencias/2026/12/18/1-5-el-inter-no-afloja-y-emula-al-lazio-con-una-goleada/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "brian sarmiento",
+   "busquedas": "100+",
+   "nota": "Quién es Emiliano Vecchio, el boxeador en Parense de Manos: Durmió en la calle, se cruzó con un árbitro y ahora pelea",
+   "nota_url": "https://www.eldestapeweb.com/centroatras/polideportivo/quien-emiliano-vecchio-boxeador-parense-manos-durmio-calle-cruzo-andres-merlos-ahora-pelea-20261217152509",
+   "medio": "El Destape",
    "relevante": false,
    "temas": []
   }
