@@ -1,7 +1,13 @@
 {
- "actualizado": "19/12 10:44",
+ "actualizado": "19/12 14:59",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Momo",
+   "url": "https://x.com/search?q=Momo",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "#ParenseDeManosIV",
    "url": "https://x.com/search?q=%23ParenseDeManosIV",
@@ -9,8 +15,26 @@
    "temas": []
   },
   {
-   "tema": "Momo",
-   "url": "https://x.com/search?q=Momo",
+   "tema": "Maurito",
+   "url": "https://x.com/search?q=Maurito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Andoni",
+   "url": "https://x.com/search?q=Andoni",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Donnarumma",
+   "url": "https://x.com/search?q=Donnarumma",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Shelao",
+   "url": "https://x.com/search?q=Shelao",
    "relevante": false,
    "temas": []
   },
@@ -27,26 +51,14 @@
    "temas": []
   },
   {
-   "tema": "tagliafico",
-   "url": "https://x.com/search?q=tagliafico",
+   "tema": "Tagliafico",
+   "url": "https://x.com/search?q=Tagliafico",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#unsabadomejor",
-   "url": "https://x.com/search?q=%23unsabadomejor",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenSabado",
-   "url": "https://x.com/search?q=%23BuenSabado",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Cami Mayan",
-   "url": "https://x.com/search?q=Cami%20Mayan",
+   "tema": "#sabadodeplp",
+   "url": "https://x.com/search?q=%23sabadodeplp",
    "relevante": false,
    "temas": []
   },
@@ -57,26 +69,20 @@
    "temas": []
   },
   {
-   "tema": "joaco lÃ³pez",
-   "url": "https://x.com/search?q=joaco%20l%C3%83%C2%B3pez",
+   "tema": "Cami Mayan",
+   "url": "https://x.com/search?q=Cami%20Mayan",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#estefinde",
-   "url": "https://x.com/search?q=%23estefinde",
+   "tema": "CONICET",
+   "url": "https://x.com/search?q=CONICET",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "brian sarmiento",
-   "url": "https://x.com/search?q=brian%20sarmiento",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "mortedor",
-   "url": "https://x.com/search?q=mortedor",
+   "tema": "Suar",
+   "url": "https://x.com/search?q=Suar",
    "relevante": false,
    "temas": []
   },
@@ -87,8 +93,26 @@
    "temas": []
   },
   {
+   "tema": "Joaco",
+   "url": "https://x.com/search?q=Joaco",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Brian Sarmiento",
+   "url": "https://x.com/search?q=Brian%20Sarmiento",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Agusneta",
    "url": "https://x.com/search?q=Agusneta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hull City",
+   "url": "https://x.com/search?q=Hull%20City",
    "relevante": false,
    "temas": []
   },
@@ -97,120 +121,96 @@
    "url": "https://x.com/search?q=Balanza",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "#felizsabado",
-   "url": "https://x.com/search?q=%23felizsabado",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "VECCHIO",
-   "url": "https://x.com/search?q=VECCHIO",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bauleti",
-   "url": "https://x.com/search?q=Bauleti",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Maravilla",
-   "url": "https://x.com/search?q=Maravilla",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima san luis",
+   "tema": "atucha",
+   "busquedas": "100+",
+   "nota": "La empresa que opera las centrales nucleares del país lanzará una licitación para sumar un nuevo reactor en el predio de Atucha",
+   "nota_url": "https://tn.com.ar/economia/2026/12/19/la-empresa-que-opera-las-centrales-nucleares-del-pais-lanzara-una-licitacion-para-sumar-un-nuevo-reactor-en-el-predio-de-atucha/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "diego sinagra",
+   "busquedas": "100+",
+   "nota": "Diego Maradona Junior rompió el silencio sobre la guerra entre Dalma, Gianinna y Jana: “Digo lo que pienso”",
+   "nota_url": "https://www.eltrecetv.com.ar/noticias/2026/12/18/diego-maradona-junior-rompio-el-silencio-sobre-la-guerra-entre-dalma-gianinna-y-jana-digo-lo-que-pienso/",
+   "medio": "eltrecetv",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "fiesta",
    "busquedas": "200+",
-   "nota": "Anticipan un martes de buen tiempo y sin probabilidades de lluvia",
-   "nota_url": "https://agenciasanluis.com/2026/12/15/1242818-anticipan-un-martes-de-buen-tiempo-y-sin-probabilidades-de-lluvia/",
-   "medio": "Agencia de Noticias San Luis",
+   "nota": "Wanda Nara celebró sus 40 años con una megafiesta en el lugar donde se casó con Mauro Icardi: las mejores fotos",
+   "nota_url": "https://www.ciudad.com.ar/espectaculos/2026/12/18/wanda-nara-celebro-sus-40-anos-con-una-megafiesta-en-el-lugar-donde-se-caso-con-mauro-icardi-las-mejores-fotos/",
+   "medio": "Ciudad Magazine",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "a que hora es la despedida de tevez",
-   "busquedas": "2000+",
-   "nota": "Partido de despedida de Carlos Tevez: hora, TV, formaciones y más",
-   "nota_url": "https://www.tycsports.com/boca-juniors/partido-de-despedida-de-carlos-tevez-formaciones-tv-horario-y-mas-id775755.html",
-   "medio": "TyC Sports",
+   "tema": "hull city",
+   "busquedas": "100+",
+   "nota": "Gianluigi Donnarumma'dan akılalmaz hata, Manchester City korkulu anları atlattı",
+   "nota_url": "https://www.goal.com/tr/haber/gianluigi-donnarumma-dan-akilalmaz-hata-manchester-city-korkulu-anlari-atlatti/blt28fc1a88d620cd25",
+   "medio": "Goal.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "brentford contra newcastle",
+   "tema": "posiciones de manchester city contra hull city",
+   "busquedas": "5000+",
+   "nota": "¡EN VIVO! Manchester City enfrenta a Hull City en la Premier League",
+   "nota_url": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17657315/manchester-city-vs-hull-city-premier-league-equipo-fecha-hora-y-tv-en-vivo",
+   "medio": "ESPN Argentina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "luis landriscina",
+   "busquedas": "5000+",
+   "nota": "Murió Luis Landriscina, histórico referente del humor argentino",
+   "nota_url": "https://www.canal26.com/espectaculos/2026/12/19/murio-luis-landriscina-historico-referente-del-humor-argentino/",
+   "medio": "Canal26",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "osasuna - villarreal",
    "busquedas": "500+",
-   "nota": "Premier League Free Bets & Betting Offers for Gameweek 16 - Brentford vs Newcastle",
-   "nota_url": "https://bookies.com/uk/news/premier-league-free-bets-betting-offers-2026-27-brentford-v-newcastle",
-   "medio": "Bookies.com",
+   "nota": "Osasuna vs Villarreal en directo hoy: dónde ver el partido por televisión y online",
+   "nota_url": "https://www.goal.com/es-ar/noticias/osasuna-vs-villarreal-en-directo-hoy-donde-ver-el-partido-por-television-y-online/bltcb26e0efe9adc876",
+   "medio": "Goal.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "sevilla - racing de santander",
+   "tema": "milan",
    "busquedas": "500+",
-   "nota": "Sevilla vs. Racing de Santander, Liga de España 2026: día, hora y cómo seguir online",
-   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/sevilla-vs-racing-de-santander-liga-de-espana-2026-dia-hora-y-como-seguir-online-nid18122026/",
-   "medio": "La Nación",
+   "nota": "'People said Leicester would fall away' - Cesc Fabregas talks up Lazio's Scudetto hopes and praises Ruben Amorim's AC Milan before Serie A showdown",
+   "nota_url": "https://www.goal.com/en-us/news/cesc-fabregas-lazio-title-race-ac-milan-serie-a-como/bltcd5915e9fadfb76a",
+   "medio": "Goal.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "carolina baldini",
-   "busquedas": "200+",
-   "nota": "Fiesta, motos y torta temática: así celebró Carolina Baldini sus 53 años",
-   "nota_url": "https://www.infobae.com/teleshow/2026/12/15/fiesta-motos-y-torta-tematica-asi-celebro-carolina-baldini-sus-53-anos/",
-   "medio": "Infobae",
+   "tema": "rb leipzig - dortmund",
+   "busquedas": "1000+",
+   "nota": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
+   "nota_url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/",
+   "medio": "fussballdaten.de",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "martín menem",
-   "busquedas": "200+",
-   "nota": "“Inapropiado y ofensivo”: la embajada británica cuestionó al diputado que rompió una bandera del Reino Unido",
-   "nota_url": "https://www.infobae.com/politica/2026/12/17/inapropiado-y-ofensivo-la-embajada-britanica-cuestiono-al-diputado-que-rompio-una-bandera-del-reino-unido/",
-   "medio": "Infobae",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "brentford - newcastle",
-   "busquedas": "2000+",
-   "nota": "Match Summary",
-   "nota_url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
-   "medio": "BBC",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cumpleaños de wanda nara",
-   "busquedas": "200+",
-   "nota": "Wanda Nara dejó afuera a Evangelina Anderson de la fiesta por sus 40 años: el rol de Mauro Icardi en la decisión",
-   "nota_url": "https://www.clarin.com/fama/wanda-nara-dejo-afuera-evangelina-anderson-fiesta-40-anos-rol-mauro-icardi-decision_0_MlN27uK0ZK.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "estado de inundación cerca de río paraná",
-   "busquedas": "500+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "felicidades película netflix",
-   "busquedas": "500+",
-   "nota": "Felicidades, la comedia negra que reúne a Suar y Siciliani en Netflix",
-   "nota_url": "https://www.lt10.com.ar/noticia/516794--felicidades-la-comedia-negra-que-reune-a-suar-y-siciliani-en-netflix&seccion=espectaculos",
-   "medio": "LT10",
+   "tema": "sassuolo contra parma fc",
+   "busquedas": "100+",
+   "nota": "Sassuolo-Parma Calcio 1913 en directo hoy: ¿dónde ver el partido por televisión y streaming?",
+   "nota_url": "https://www.goal.com/es-ar/noticias/sassuolo-parma-calcio-1913-en-directo-hoy-donde-ver-el-partido-por-television-y-streaming/blt19600ddddf69947b",
+   "medio": "Goal.com",
    "relevante": false,
    "temas": []
   }
