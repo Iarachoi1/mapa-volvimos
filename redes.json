@@ -1,5 +1,5 @@
 {
- "actualizado": "20/12 13:35",
+ "actualizado": "20/12 17:23",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -21,8 +21,20 @@
    "temas": []
   },
   {
+   "tema": "CONICET",
+   "url": "https://x.com/search?q=CONICET",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Belgrano",
    "url": "https://x.com/search?q=Belgrano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Arsenal",
+   "url": "https://x.com/search?q=Arsenal",
    "relevante": false,
    "temas": []
   },
@@ -39,26 +51,20 @@
    "temas": []
   },
   {
-   "tema": "ColÃ³n",
-   "url": "https://x.com/search?q=Col%C3%83%C2%B3n",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Peinipil",
    "url": "https://x.com/search?q=Peinipil",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CONICET",
-   "url": "https://x.com/search?q=CONICET",
+   "tema": "ColÃ³n",
+   "url": "https://x.com/search?q=Col%C3%83%C2%B3n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#ParenseDeManosIV",
-   "url": "https://x.com/search?q=%23ParenseDeManosIV",
+   "tema": "Manchester United",
+   "url": "https://x.com/search?q=Manchester%20United",
    "relevante": false,
    "temas": []
   },
@@ -69,8 +75,14 @@
    "temas": []
   },
   {
-   "tema": "Andoni",
-   "url": "https://x.com/search?q=Andoni",
+   "tema": "Konsa",
+   "url": "https://x.com/search?q=Konsa",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#ParenseDeManosIV",
+   "url": "https://x.com/search?q=%23ParenseDeManosIV",
    "relevante": false,
    "temas": []
   },
@@ -81,32 +93,14 @@
    "temas": []
   },
   {
-   "tema": "#EsteFinde",
-   "url": "https://x.com/search?q=%23EsteFinde",
+   "tema": "Andoni",
+   "url": "https://x.com/search?q=Andoni",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Montiel",
-   "url": "https://x.com/search?q=Montiel",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Trofeo de Campeones",
-   "url": "https://x.com/search?q=Trofeo%20de%20Campeones",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Shelao",
-   "url": "https://x.com/search?q=Shelao",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenDomingo",
-   "url": "https://x.com/search?q=%23BuenDomingo",
+   "tema": "Arteta",
+   "url": "https://x.com/search?q=Arteta",
    "relevante": false,
    "temas": []
   },
@@ -117,100 +111,106 @@
    "temas": []
   },
   {
-   "tema": "Driussi",
-   "url": "https://x.com/search?q=Driussi",
+   "tema": "Fausto Vera",
+   "url": "https://x.com/search?q=Fausto%20Vera",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Trofeo de Campeones",
+   "url": "https://x.com/search?q=Trofeo%20de%20Campeones",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "ajax",
+   "tema": "farid chaâl",
    "busquedas": "100+",
-   "nota": "Live: Go Ahead Eagles-Ajax | Ajax onder druk gezet in begin wedstrijd op Adelaarshorst",
-   "nota_url": "https://www.parool.nl/sport/live-go-ahead-eagles-ajax-ajax-onder-druk-gezet-in-begin-wedstrijd-op-adelaarshorst~bbb3e6e0/",
-   "medio": "Het Parool",
+   "nota": "Impactante video: un arquero le salvó la vida a un rival tras un choque entre ambos que dejó inconsciente al jugador",
+   "nota_url": "https://www.infobae.com/deportes/2026/12/20/impactante-video-un-arquero-le-salvo-la-vida-a-un-rival-tras-un-choque-entre-ambos-que-dejo-inconsciente-al-jugador/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ricardo zielinski",
-   "busquedas": "1000+",
-   "nota": "Tras la derrota con River, la feroz crítica de Uvita Fernández para el DT de Belgrano",
-   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/belgrano/tras-la-derrota-con-river-la-feroz-critica-de-uvita-fernandez-para-el-dt-de-belgrano-nid20122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "posiciones de rayo vallecano contra málaga cf",
+   "tema": "schalke 04",
    "busquedas": "200+",
-   "nota": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
-   "nota_url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
-   "medio": "Sports Mole",
+   "nota": "Kellerduell live: Hee-Chan Hwang schießt für Schalke 04 das erste Heimtor!",
+   "nota_url": "https://www.tipico.de/wett-tipps/sportwetten-news/kellerduell-live-hee-chan-hwang-schiesst-fuer-schalke-04-das-erste-heimtor",
+   "medio": "Tipico",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "monza fc",
-   "busquedas": "100+",
-   "nota": "Venezia without Kike Pérez, Yeboah and Sohm against Monza",
-   "nota_url": "https://www.tufutbolero.com/en/news/venezia-without-kike-perez-yeboah-and-sohm-against-monza-4368d0",
+   "tema": "posiciones de alavés contra elche c. f.",
+   "busquedas": "200+",
+   "nota": "Alavés - Elche LIVE. LALIGA EA Sports latest updates",
+   "nota_url": "https://www.marca.com/en/soccer/laliga-ea-sports/alaves-elche/2026/12/20/01_0101_20261220_173_954-live.html",
+   "medio": "MARCA",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "deportivo - real madrid",
+   "busquedas": "10000+",
+   "nota": "Sólo Huijsen y Asencio se pierden el último entrenamiento del Real Madrid antes de Riazor",
+   "nota_url": "https://www.infobae.com/america/agencias/2026/12/19/solo-huijsen-y-asencio-se-pierden-el-ultimo-entrenamiento-del-real-madrid-antes-de-riazor/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "atalanta - napoli",
+   "busquedas": "1000+",
+   "nota": "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\"",
+   "nota_url": "https://www.tuttomercatoweb.com/serie-a/atalanta-bellanova-tiene-alta-guardia-ancora-migliorare-2305806",
+   "medio": "TUTTOmercatoWEB",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "psv",
+   "busquedas": "500+",
+   "nota": "MATCHDAY | Peter Bosz wijzigt PSV op liefst zeven(!) plekken",
+   "nota_url": "https://www.psvfans.nl/matchday-peter-bosz-wijzigt-psv-op-liefst-zeven-plekken/",
+   "medio": "PSVFans",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "raúl padovani murió",
+   "busquedas": "5000+",
+   "nota": "Murió Raúl Padovani, figura del pop juvenil de los 70",
+   "nota_url": "https://www.eldia.com/espectaculos/murio-raul-padovani-figura-del-pop-juvenil-de-los-70-espectaculos_1797795704",
+   "medio": "Diario El Día de La Plata",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mauricio macri",
+   "busquedas": "200+",
+   "nota": "\"Obvio que sueño con dirigir a Boca, pero va a llegar cuando tenga que llegar\"",
+   "nota_url": "https://www.ole.com.ar/boca-juniors/obvio-sueno-dirigir-boca-va-llegar-llegar_3_FLfTIGRnu1.html",
+   "medio": "Olé",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "atalanta",
+   "busquedas": "200+",
+   "nota": "Atalanta-Napoli: Sarri and Allegri name their starting XIs",
+   "nota_url": "https://www.tufutbolero.com/en/news/atalanta-napoli-sarri-and-allegri-name-their-starting-xis-9ba1bd",
    "medio": "Tu Futbolero",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "arsenal - manchester united",
-   "busquedas": "5000+",
-   "nota": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-   "nota_url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-   "medio": "The Guardian",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "paris fc",
+   "tema": "batistuta",
    "busquedas": "200+",
-   "nota": "UWCL play-off opposition confirmed",
-   "nota_url": "https://www.arsenal.com/news/uwcl-play-off-opposition-confirmed-aVpb08i9LuUE",
-   "medio": "Arsenal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "al-nassr - al-kholood club",
-   "busquedas": "2000+",
-   "nota": "Bento: Super Cup title just two wins away",
-   "nota_url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
-   "medio": "YSscores",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "bahía blanca",
-   "busquedas": "100+",
-   "nota": "Cortes de calles por La Noche del Centro",
-   "nota_url": "https://frenteacano.com.ar/cortes-de-calles-por-la-noche-del-centro/",
-   "medio": "frente a Cano",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "perro",
-   "busquedas": "1000+",
-   "nota": "El doctor Romero reveló cómo proteger a nuestras mascotas de la pirotecnia durante Navidad y Año Nuevo: \"No es",
-   "nota_url": "https://www.cronica.com.ar/sociedad/el-doctor-romero-revelo-como-proteger-a-nuestras-mascotas-de-la-pirotecnia-durante-navidad-y-ano-nuevo-no-es-recomendable-utilizar-tranquilizantes/",
-   "medio": "Crónica",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "friburgo - stuttgart",
-   "busquedas": "200+",
-   "nota": "Freiburg vs. Stuttgart, por la Bundesliga 2026: día, hora y cómo seguir online",
-   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/freiburg-vs-stuttgart-por-la-bundesliga-2026-dia-hora-y-como-seguir-online-nid19122026/",
-   "medio": "La Nación",
+   "nota": "Encuentro de goleadores: el ida y vuelta entre Bianchi y Batistuta antes de la despedida de Tevez",
+   "nota_url": "https://www.ole.com.ar/boca-juniors/boca-juniors-despedida-carlos-tevez-encuentro-carlos-bianchi_0_EQEAyVDIhD.html",
+   "medio": "Olé",
    "relevante": false,
    "temas": []
   }
