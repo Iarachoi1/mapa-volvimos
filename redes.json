@@ -1,10 +1,16 @@
 {
- "actualizado": "20/12 21:05",
+ "actualizado": "21/12 03:42",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Messi",
    "url": "https://x.com/search?q=Messi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Tevez",
+   "url": "https://x.com/search?q=Tevez",
    "relevante": false,
    "temas": []
   },
@@ -15,8 +21,26 @@
    "temas": []
   },
   {
-   "tema": "Tevez",
-   "url": "https://x.com/search?q=Tevez",
+   "tema": "kim taehyung",
+   "url": "https://x.com/search?q=kim%20taehyung",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "taekook",
+   "url": "https://x.com/search?q=taekook",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Wanchope",
+   "url": "https://x.com/search?q=Wanchope",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Riquelme",
+   "url": "https://x.com/search?q=Riquelme",
    "relevante": false,
    "temas": []
   },
@@ -33,20 +57,20 @@
    "temas": []
   },
   {
-   "tema": "Gales",
-   "url": "https://x.com/search?q=Gales",
+   "tema": "Buffon",
+   "url": "https://x.com/search?q=Buffon",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ArÃ©valo",
-   "url": "https://x.com/search?q=Ar%C3%83%C2%A9valo",
+   "tema": "RomÃ¡n",
+   "url": "https://x.com/search?q=Rom%C3%83%C2%A1n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Giggs",
-   "url": "https://x.com/search?q=Giggs",
+   "tema": "Maradona",
+   "url": "https://x.com/search?q=Maradona",
    "relevante": false,
    "temas": []
   },
@@ -57,56 +81,14 @@
    "temas": []
   },
   {
-   "tema": "Buffon",
-   "url": "https://x.com/search?q=Buffon",
+   "tema": "Sancor Seguros",
+   "url": "https://x.com/search?q=Sancor%20Seguros",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Ferdinand",
-   "url": "https://x.com/search?q=Ferdinand",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "TitÃ¡n",
-   "url": "https://x.com/search?q=Tit%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Batistuta",
-   "url": "https://x.com/search?q=Batistuta",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Mancini",
-   "url": "https://x.com/search?q=Mancini",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Sorin",
-   "url": "https://x.com/search?q=Sorin",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chiellini",
-   "url": "https://x.com/search?q=Chiellini",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ADVINCULA",
-   "url": "https://x.com/search?q=ADVINCULA",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Clemente",
-   "url": "https://x.com/search?q=Clemente",
+   "tema": "#Lacunza2027",
+   "url": "https://x.com/search?q=%23Lacunza2027",
    "relevante": false,
    "temas": []
   },
@@ -117,104 +99,120 @@
    "temas": []
   },
   {
-   "tema": "Leo Montero",
-   "url": "https://x.com/search?q=Leo%20Montero",
+   "tema": "Giggs",
+   "url": "https://x.com/search?q=Giggs",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gales",
+   "url": "https://x.com/search?q=Gales",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ritondo",
+   "url": "https://x.com/search?q=Ritondo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Van der Sar",
+   "url": "https://x.com/search?q=Van%20der%20Sar",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "tiempo de mañana",
-   "busquedas": "200000+",
-   "nota": "¿Mesa adentro o mesa afuera? El pronóstico del tiempo para recibir la Navidad en Buenos Aires",
-   "nota_url": "https://tn.com.ar/sociedad/2026/12/20/mesa-adentro-o-mesa-afuera-el-pronostico-del-tiempo-para-recibir-la-navidad-en-buenos-aires/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "pelicans - spurs",
+   "tema": "lance henriksen",
    "busquedas": "200+",
-   "nota": "Pelicans face the Spurs on 3-game slide",
-   "nota_url": "https://www.foxsports.com/articles/nba/pelicans-face-the-spurs-on-3game-slide",
-   "medio": "FOX Sports",
+   "nota": "Lance Henriksen Dies at 86 — What Is Known About How He Died",
+   "nota_url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/lance-henriksen-dies-86-known-031408572.html",
+   "medio": "Yahoo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "paredes",
-   "busquedas": "10000+",
-   "nota": "La confusión de Leonardo Ponzio cuando le preguntaron por las dos finales que River jugará ante Boca en 2027",
-   "nota_url": "https://tn.com.ar/deportes/2026/12/20/la-confusion-de-leonardo-ponzio-cuando-le-preguntaron-por-las-dos-finales-que-river-jugara-ante-boca-en-2027/",
-   "medio": "TN",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "weather tomorrow",
-   "busquedas": "1000+",
-   "nota": "Video Dangerous weather moves across the US",
-   "nota_url": "https://abcnews.com/video/139071937/",
-   "medio": "ABC News - Breaking News, Latest News and Videos",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "telekino 2459",
-   "busquedas": "500+",
-   "nota": "Lotería. Telekino: los números ganadores del sorteo 2.459 del domingo 20 de diciembre de 2026",
-   "nota_url": "https://www.lavoz.com.ar/servicios/telekino-numeros-ganadores-sorteo-2459-domingo-20-diciembre-2026_0_V1bHZpfT4O.html",
-   "medio": "La Voz del Interior",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "chris evans",
+   "tema": "loto",
    "busquedas": "100+",
-   "nota": "Alba Baptista Builds Acting Career While Raising Family With Chris Evans",
-   "nota_url": "https://cwibc.co.id/en/alba-baptista-chris-evans-family",
-   "medio": "cwibc.co.id",
+   "nota": "Resultados del Loto Hoy, sábado 19 de diciembre de 2026",
+   "nota_url": "https://radiomitre.cienradios.com/sociedad/loto-los-resultados-de-hoy-sabado-19-de-diciembre-de-2026/",
+   "medio": "Radio Mitre",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "cavaliers - jazz",
+   "tema": "clippers - pacers",
    "busquedas": "200+",
-   "nota": "Cleveland plays Utah on 5-game home skid",
-   "nota_url": "https://www.foxsports.com/articles/nba/cleveland-plays-utah-on-5game-home-skid",
-   "medio": "FOX Sports",
+   "nota": "CLIPPERS POSTCAST: Nice start for Brandon Ingram but still no Aaron Gordon",
+   "nota_url": "https://www.wcnc.com/video/sports/locked-on/lo-la/postcast-locked-on-clippers/clippers-postcast-nice-start-for-brandon-ingram-but-still-no-aaron-gordon/535-081befdc-ff57-4354-8bf5-d59b38a3869e",
+   "medio": "WCNC",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "heat - kings",
-   "busquedas": "200+",
-   "nota": "Kings vs Heat Prediction 12/20/2026 NBA Picks Today",
-   "nota_url": "https://pickdawgz.com/nba-picks/kings-vs-heat-prediction-12-20-2026-nba-picks-today/",
-   "medio": "PickDawgz",
+   "tema": "betano",
+   "busquedas": "2000+",
+   "nota": "MetaBetting Welcome Offer: Bet £10, Get £10 Free Bet",
+   "nota_url": "https://www.olbg.com/news/metabetting-welcome-offer-bet-10-get-10-free-bet",
+   "medio": "OLBG",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "viudez",
-   "busquedas": "200+",
-   "nota": "Potrero de los Funes: un competidor se descompensó y murió en un triatlón",
-   "nota_url": "https://www.puntal.com.ar/potrero-los-funes/potrero-los-funes-un-competidor-se-descompenso-y-murio-un-triatlon-n270277",
-   "medio": "puntal.com.ar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "paro de colectivos",
+   "tema": "adrian suar",
    "busquedas": "100+",
-   "nota": "El gobierno porteño intimó a garantizar servicios mínimos durante el paro de la CGT y ATE anunció una huelga de 24 horas",
-   "nota_url": "https://www.filo.news/noticia/2026/12/20/el-gobierno-porteno-intimo-a-garantizar-servicios-minimos-durante-el-paro-de-la-cgt-y-ate-anuncio-una-huelga-de-24-horas",
-   "medio": "Filo News",
-   "relevante": true,
-   "temas": [
-    "Ciudad"
-   ]
+   "nota": "Postergado su regreso, crece la expectativa por la despedida de Mirtha: todo lo que se sabe del especial que se verá este lunes, con más de 120 invitados",
+   "nota_url": "https://www.clarin.com/espectaculos/postergado-regreso-crece-expectativa-despedida-mirtha-sabe-especial-vera-lunes-120-invitados_0_5BpOJiXh3J.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rodolfo arruabarrena",
+   "busquedas": "2000+",
+   "nota": "Arruabarrena piensa a futuro: quiénes son los cinco juveniles que harán la pretemporada del Boca multicampeón",
+   "nota_url": "https://www.clarin.com/deportes/arruabarrena-piensa-futuro-juveniles-haran-pretemporada-boca-multicampeon_0_Ly9Sb0sory.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "robert de niro",
+   "busquedas": "200+",
+   "nota": "Ariana Grande Comedy Movie Removed From 134 Theaters Despite Lack Of New Releases To Replace It",
+   "nota_url": "https://screenrant.com/ariana-grande-focker-in-law-box-office-theater-removal-week-3/",
+   "medio": "ScreenRant",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "apple tv",
+   "busquedas": "100+",
+   "nota": "Apple TV anuncia la fecha de estreno del nuevo drama criminal The Wanted Man",
+   "nota_url": "https://television.com.ar/noticias/streaming/apple-tv-anuncia-la-fecha-de-estreno-del-nuevo-drama-criminal-ithe-wanted-man-i/",
+   "medio": "Inicio - Television",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "joaquin giorda quien es",
+   "busquedas": "100+",
+   "nota": "Murió Joaquín Giorda tras un trágico choque frontal en la Ruta 237: su novia está grave",
+   "nota_url": "https://radiomitre.cienradios.com/sociedad/murio-joaquin-giorda-tras-un-tragico-choque-frontal-en-la-ruta-237-su-novia-esta-grave/",
+   "medio": "Radio Mitre",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "penalti",
+   "busquedas": "200+",
+   "nota": "Liverpool venció por 2-1 a Tottenham Hotspur, por la Premier League 2026",
+   "nota_url": "https://www.lanacion.com.ar/deportes/canchallena/liverpool-vencio-por-2-1-a-tottenham-hotspur-por-la-premier-league-2026-nid19122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
   }
  ],
  "youtube": [],
