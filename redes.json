@@ -1,76 +1,22 @@
 {
- "actualizado": "22/12 10:16",
+ "actualizado": "22/12 17:06",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "Mirtha",
-   "url": "https://x.com/search?q=Mirtha",
+   "tema": "Copa Argentina",
+   "url": "https://x.com/search?q=Copa%20Argentina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Berco",
-   "url": "https://x.com/search?q=Berco",
+   "tema": "Maradona",
+   "url": "https://x.com/search?q=Maradona",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Messi",
-   "url": "https://x.com/search?q=Messi",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenMartes",
-   "url": "https://x.com/search?q=%23BuenMartes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Tevez",
-   "url": "https://x.com/search?q=Tevez",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Diego Iglesias",
-   "url": "https://x.com/search?q=Diego%20Iglesias",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Radio Con Vos",
-   "url": "https://x.com/search?q=Radio%20Con%20Vos",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Palermo",
-   "url": "https://x.com/search?q=Palermo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "CONICET",
-   "url": "https://x.com/search?q=CONICET",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#Mesaza",
-   "url": "https://x.com/search?q=%23Mesaza",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#ProtectFelix",
-   "url": "https://x.com/search?q=%23ProtectFelix",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lamine Yamal",
-   "url": "https://x.com/search?q=Lamine%20Yamal",
+   "tema": "Gildo InsfrÃ¡n",
+   "url": "https://x.com/search?q=Gildo%20Insfr%C3%83%C2%A1n",
    "relevante": false,
    "temas": []
   },
@@ -81,137 +27,191 @@
    "temas": []
   },
   {
-   "tema": "Santucho",
-   "url": "https://x.com/search?q=Santucho",
+   "tema": "La Corte Suprema",
+   "url": "https://x.com/search?q=La%20Corte%20Suprema",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Riquelme",
-   "url": "https://x.com/search?q=Riquelme",
+   "tema": "#KNOW_TRAILER",
+   "url": "https://x.com/search?q=%23KNOW_TRAILER",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Pasaron Cosas",
-   "url": "https://x.com/search?q=Pasaron%20Cosas",
+   "tema": "#IcardiANewells",
+   "url": "https://x.com/search?q=%23IcardiANewells",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Olimpia de Oro",
-   "url": "https://x.com/search?q=Olimpia%20de%20Oro",
+   "tema": "Ley Boca",
+   "url": "https://x.com/search?q=Ley%20Boca",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Morla",
+   "url": "https://x.com/search?q=Morla",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#ElClubDelMoro",
-   "url": "https://x.com/search?q=%23ElClubDelMoro",
+   "tema": "Milton GimÃ©nez",
+   "url": "https://x.com/search?q=Milton%20Gim%C3%83%C2%A9nez",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Buffon",
-   "url": "https://x.com/search?q=Buffon",
+   "tema": "Senado",
+   "url": "https://x.com/search?q=Senado",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Tiago Palacios",
+   "url": "https://x.com/search?q=Tiago%20Palacios",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#LaNocheDeML",
-   "url": "https://x.com/search?q=%23LaNocheDeML",
+   "tema": "Formosa",
+   "url": "https://x.com/search?q=Formosa",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "LEE KNOW KNOW TRAILER",
+   "url": "https://x.com/search?q=LEE%20KNOW%20KNOW%20TRAILER",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Monumental",
+   "url": "https://x.com/search?q=Monumental",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Defensores de Villa Ramallo",
+   "url": "https://x.com/search?q=Defensores%20de%20Villa%20Ramallo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Luque",
+   "url": "https://x.com/search?q=Luque",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "SÃºper RIGI",
+   "url": "https://x.com/search?q=S%C3%83%C2%BAper%20RIGI",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Fecha 4",
+   "url": "https://x.com/search?q=Fecha%204",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Defensa y Justicia",
+   "url": "https://x.com/search?q=Defensa%20y%20Justicia",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima corrientes",
-   "busquedas": "200+",
-   "nota": "Importante frente de tormenta afecta a varias localidades del sur de Corrientes",
-   "nota_url": "https://www.radiodos.com.ar/218955-importante-frente-de-tormenta-afecta-a-varias-localidades-del-sur-de-corrientes",
-   "medio": "Radio Dos Corrientes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fausto vera",
-   "busquedas": "200+",
-   "nota": "Cuatro que preparan las valijas en River",
-   "nota_url": "https://www.pagina12.com.ar/2026/12/19/cuatro-que-preparan-las-valijas-en-river/",
-   "medio": "Página|12",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "del sud",
-   "busquedas": "100+",
-   "nota": "Cosenza: Angela Lauretta è il nuovo questore, domani l’insediamento.",
-   "nota_url": "https://www.calnews.it/cosenza-angela-lauretta-e-il-nuovo-questore-domani-linsediamento/",
-   "medio": "CalNews",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tormenta de nieve",
-   "busquedas": "200+",
-   "nota": "[Video] Vuelos cancelados y miles de hogares sin luz en Seattle por un temporal de nieve",
-   "nota_url": "https://www.ellitoral.com/internacionales/vuelos-cancelados-miles-hogares-luz-seattle-temporal-nieve_3_8MikHYbAUI.html",
+   "tema": "cotización dólar oficial dólar blue hoy",
+   "busquedas": "500+",
+   "nota": "Así cerró el dólar en bancos, blue y MEP este martes 22 de diciembre",
+   "nota_url": "https://www.ellitoral.com/economia/cerro-dolar-bancos-argentinos-martes-22-diciembre-2026-blue-mep_0_vGmgxlptN6.html",
    "medio": "El Litoral",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "poder judicial",
-   "busquedas": "200+",
-   "nota": "Una batería de proyectos para crear y modificar departamentos judiciales traba las sesiones en la Legislatura bonaerense",
-   "nota_url": "https://www.pagina12.com.ar/2026/12/21/una-bateria-de-proyectos-para-crear-y-modificar-departamentos-judiciales-traba-las-sesiones-en-la-legislatura-bonaerense/",
-   "medio": "Página|12",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "poder judicial santa fe",
-   "busquedas": "200+",
-   "nota": "Con nueve oferentes, avanzó la licitación para ampliar y modernizar los Tribunales de Esperanza",
-   "nota_url": "https://inforafaela.com.ar/contenido/47262/con-nueve-oferentes-avanzo-la-licitacion-para-ampliar-y-modernizar-los-tribunale",
-   "medio": "Inforafaela",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "aire de santa fe",
-   "busquedas": "100+",
-   "nota": "La tormenta golpeó a Santa Fe: volaron techos, cayeron árboles y hay barrios sin luz",
-   "nota_url": "https://www.unosantafe.com.ar/santa-fe/la-tormenta-golpeo-santa-fe-volaron-techos-cayeron-arboles-y-hay-barrios-luz-n10298898.html",
-   "medio": "Diario Uno Santa Fe",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "taller",
+   "tema": "inter - lazio",
    "busquedas": "2000+",
-   "nota": "Compró un taller mecánico, se quedó sin empleados el primer día y cuatro años después facturaba US$1,4 millone",
-   "nota_url": "https://www.mejorinformado.com/sociedad/compro-taller-mecanico-quedo-empleados-primer-dia-cuatro-anos-despues-facturaba-us-1-4-millones_1797938942",
-   "medio": "MejorInformado.com",
+   "nota": "Lazio, Zaccagni: \"Siamo tranquilli. Ci tappiamo le orecchie, come dopo il Mantova\"",
+   "nota_url": "https://www.tuttomercatoweb.com/serie-a/lazio-zaccagni-siamo-tranquilli-tappiamo-orecchie-mantova-2306396",
+   "medio": "TUTTOmercatoWEB",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fuga de capitales",
-   "busquedas": "1000+",
-   "nota": "Durísimo informe sobre la fuga de divisas durante el macrismo (señalaron a Caputo, Sandleris y Sturzenegger)",
-   "nota_url": "https://primereando.com.ar/index.php/2026/12/22/durisimo-informe-sobre-la-fuga-de-divisas-durante-el-macrismo-senalaron-a-caputo-sandleris-y-sturzenegger/127770/",
-   "medio": "Primereando Las Noticias",
-   "relevante": true,
+   "tema": "inter vs lazio",
+   "busquedas": "200+",
+   "nota": "Lautaro va por su cuarta Supercopa de Italia y un nuevo récord: Inter se mide con Lazio en Milán",
+   "nota_url": "https://www.lanueva.com/nota/2026-12-22-5-0-59-lautaro-va-por-su-cuarta-supercopa-e-italia-y-un-nuevo-record-inter-se-mide-con-lazio-en-milan",
+   "medio": "La Nueva Provincia",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "decreto",
-   "busquedas": "500+",
-   "nota": "Calendario 2026: ¿son feriados el 24 y el 31 de diciembre?",
-   "nota_url": "https://www.infobae.com/sociedad/2026/12/21/calendario-2026-son-feriados-el-24-y-el-31-de-diciembre/",
-   "medio": "Infobae",
-   "relevante": true,
+   "tema": "gustavo del prete",
+   "busquedas": "100+",
+   "nota": "El futbolista de San Lorenzo que tiene un pie afuera del club: quién es",
+   "nota_url": "https://www.dobleamarilla.com.ar/liga-/el-futbolista-de-san-lorenzo-que-tiene-un-pie-afuera-del-club--quien-es_a6b2946cccf4e82f01385c066",
+   "medio": "Doble Amarilla",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "braga - académico de viseu futebol clube",
+   "busquedas": "200+",
+   "nota": "Sporting Braga – Académico de Viseu prediction 22.12.2026 – Betting",
+   "nota_url": "https://www.transfermarkt.com/betting/tips/sporting-braga-vs-academico-de-viseu-prediction-22-12-2026/",
+   "medio": "Transfermarkt",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "braga fc",
+   "busquedas": "200+",
+   "nota": "42 years ago: FC Porto beat SC Braga 3-2 with a Fernando hat-trick",
+   "nota_url": "https://onefootball.com/en/news/42-years-ago-fc-porto-beat-sc-braga-3-2-with-a-fernando-hat-trick-44009733",
+   "medio": "OneFootball",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "martín varsavsky",
+   "busquedas": "100+",
+   "nota": "El magnate tecnológico que compró 350.000 ha en Mendoza dice que la lucha antigranizo no sirve",
+   "nota_url": "https://enolife.com.ar/es/el-magnate-tecnologico-que-compro-350-000-ha-en-mendoza-dice-que-la-lucha-antigranizo-no-sirve/",
+   "medio": "enolife.com.ar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "alberto poletti",
+   "busquedas": "200+",
+   "nota": "Murió Alberto Poletti, el arquero del Estudiantes campeón de la Intercontinental en 1968, a los 80 años",
+   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-la-plata/murio-alberto-poletti-el-arquero-del-estudiantes-campeon-de-la-intercontinental-en-1968-murio-a-los-nid22122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "quinielas de hoy en vivo",
+   "busquedas": "1000+",
+   "nota": "Todos los resultados de la quiniela y loteria de hoy, martes 22 de diciembre",
+   "nota_url": "https://www.lanacion.com.ar/loterias/todos-los-resultados-de-la-quiniela-y-loteria-de-hoy-martes-22-de-diciembre-nid22122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "chris hemsworth",
+   "busquedas": "200+",
+   "nota": "Is Thor's Journey Over? Chris Hemsworth Shares Emotional Message To Fans",
+   "nota_url": "https://menafn.com/1112154059/Is-Thors-Journey-Over-Chris-Hemsworth-Shares-Emotional-Message-To-Fans",
+   "medio": "Mena FN",
+   "relevante": false,
    "temas": []
   }
  ],
