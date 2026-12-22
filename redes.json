@@ -1,7 +1,19 @@
 {
- "actualizado": "21/12 20:22",
+ "actualizado": "22/12 02:00",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Mirtha",
+   "url": "https://x.com/search?q=Mirtha",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Mesaza",
+   "url": "https://x.com/search?q=%23Mesaza",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Messi",
    "url": "https://x.com/search?q=Messi",
@@ -11,6 +23,12 @@
   {
    "tema": "Tevez",
    "url": "https://x.com/search?q=Tevez",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Berco",
+   "url": "https://x.com/search?q=Berco",
    "relevante": false,
    "temas": []
   },
@@ -27,20 +45,14 @@
    "temas": []
   },
   {
-   "tema": "Berco",
-   "url": "https://x.com/search?q=Berco",
+   "tema": "#LaNocheDeML",
+   "url": "https://x.com/search?q=%23LaNocheDeML",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Tini",
-   "url": "https://x.com/search?q=Tini",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Buffon",
-   "url": "https://x.com/search?q=Buffon",
+   "tema": "Marcela",
+   "url": "https://x.com/search?q=Marcela",
    "relevante": false,
    "temas": []
   },
@@ -51,32 +63,32 @@
    "temas": []
   },
   {
+   "tema": "#MasterChefCelebrity",
+   "url": "https://x.com/search?q=%23MasterChefCelebrity",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Tini",
+   "url": "https://x.com/search?q=Tini",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Olimpia de Oro",
+   "url": "https://x.com/search?q=Olimpia%20de%20Oro",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Pasaron Cosas",
    "url": "https://x.com/search?q=Pasaron%20Cosas",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Santucho",
-   "url": "https://x.com/search?q=Santucho",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chelsea",
-   "url": "https://x.com/search?q=Chelsea",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#adiosapache",
-   "url": "https://x.com/search?q=%23adiosapache",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Wanchope",
-   "url": "https://x.com/search?q=Wanchope",
+   "tema": "Buffon",
+   "url": "https://x.com/search?q=Buffon",
    "relevante": false,
    "temas": []
   },
@@ -87,131 +99,119 @@
    "temas": []
   },
   {
+   "tema": "Nacho Viale",
+   "url": "https://x.com/search?q=Nacho%20Viale",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Santucho",
+   "url": "https://x.com/search?q=Santucho",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Giggs",
    "url": "https://x.com/search?q=Giggs",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Evra",
-   "url": "https://x.com/search?q=Evra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Franco",
-   "url": "https://x.com/search?q=Franco",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lacunza",
-   "url": "https://x.com/search?q=Lacunza",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gales",
-   "url": "https://x.com/search?q=Gales",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bianchi",
-   "url": "https://x.com/search?q=Bianchi",
+   "tema": "#adiosapache",
+   "url": "https://x.com/search?q=%23adiosapache",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "posiciones de famalicão contra fc porto",
-   "busquedas": "500+",
-   "nota": "FC Porto wrap up preparations at Olival for trip to Famalicão",
-   "nota_url": "https://onefootball.com/en/news/fc-porto-wrap-up-preparations-at-olival-for-trip-to-famalicao-43997998",
-   "medio": "OneFootball",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima necochea",
-   "busquedas": "100+",
-   "nota": "Alerta naranja para Tres Arroyos y la región",
-   "nota_url": "https://www.lavozdelpueblo.com.ar/alerta-naranja-para-tres-arroyos-y-la-region",
-   "medio": "La Voz del Pueblo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "horóscopo",
-   "busquedas": "100+",
-   "nota": "Estos son los números de la suerte de hoy lunes 21 de diciembre",
-   "nota_url": "https://www.mdzol.com/estilo/2026/12/21/estos-son-los-numeros-de-la-suerte-de-hoy-lunes-21-de-diciembre-2003207.html",
-   "medio": "MDZ Online",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cristian auguadra",
-   "busquedas": "100+",
-   "nota": "Nota de La Nación, \"inspirada\" en portal Data Clave, abrió otro escándalo en la SIDE",
-   "nota_url": "https://urgente24.com/actualidad/nota-la-nacion-inspirada-portal-data-clave-abrio-otro-escandalo-la-side-n638956",
-   "medio": "Urgente24",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiebra",
-   "busquedas": "100+",
-   "nota": "Toledo debe $17.000 millones en cheques impagos y busca evitar quiebra",
-   "nota_url": "https://www.iprofesional.com/negocios/472855-toledo-debe-17000-millones-en-cheques-impagos-y-busca-evitar-quiebra",
-   "medio": "iProfesional",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "isla verde",
-   "busquedas": "100+",
-   "nota": "Alerta naranja por tormentas en Río Cuarto",
-   "nota_url": "https://www.lv16.com.ar/sg/nota-222716/alerta-naranja-por-tormentas-en-rio-cuarto",
-   "medio": "Lv16.com.ar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "dique florentino ameghino",
-   "busquedas": "100+",
-   "nota": "Un operativo conjunto de búsqueda permitió localizar a dos personas en el Dique Florentino Ameghino",
-   "nota_url": "https://www.diariocronica.com.ar/policiales/un-operativo-conjunto-de-busqueda-permitio-localizar-a-dos-personas-en-el-dique-florentino-ameghino/",
-   "medio": "Crónica, Comodoro Rivadavia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "belgrano cargas",
+   "tema": "clippers - nuggets",
    "busquedas": "200+",
-   "nota": "Privatización del Belgrano Cargas: cuatro consorcios se presentaron para operar la red de carga más extensa del país",
-   "nota_url": "https://www.infobae.com/economia/2026/12/21/privatizacion-del-belgrano-cargas-cuatro-consorcios-se-presentaron-para-operar-la-red-de-carga-mas-extensa-del-pais/",
+   "nota": "Aaron Gordon trade shows why the Knicks are playing hardball with Karl-Anthony Towns",
+   "nota_url": "https://dailyknicks.com/aaron-gordon-trade-shows-why-knicks-playing-hardball-karl-anthony-towns",
+   "medio": "Daily Knicks",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "roblox replay 2026",
+   "busquedas": "200+",
+   "nota": "Roblox Wrapped 2026: How to See Your Roblox Replay and Check Your Year in Review",
+   "nota_url": "https://aktualita.co/en/tech/roblox-wrapped-2026-how-to-see-roblox-replay",
+   "medio": "Aktualita.co",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mauro icardi",
+   "busquedas": "1000+",
+   "nota": "Sin club, Icardi suena para reforzar al Rojo",
+   "nota_url": "https://www.eldia.com/deportes/sin-club-icardi-suena-para-reforzar-al-rojo-deportes_1797886861",
+   "medio": "Diario El Día de La Plata",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "alejandro bercovich radio",
+   "busquedas": "5000+",
+   "nota": "Elecciones, fin de ciclo y giro editorial en Radio con Vos: echan a Bercovich y salen Tenembaum y Sietecase",
+   "nota_url": "https://www.letrap.com.ar/medios/elecciones-fin-ciclo-y-giro-editorial-radio-vos-echan-bercovich-y-salen-tenembaum-y-sietecase-n5429189",
+   "medio": "Letra P",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "nacho viale",
+   "busquedas": "500+",
+   "nota": "Juana Viale puso en duda su continuidad en El Trece y lanzó una picante frase: “Muy Tato Bores”",
+   "nota_url": "https://www.pronto.com.ar/espectaculos/2026/12/13/juana-viale-hablo-de-2027-y-puso-en-duda-su-continuidad-televisiva-267428.html",
+   "medio": "Pronto",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lakers - pacers",
+   "busquedas": "1000+",
+   "nota": "【@~NBA Broadcast+++】 Pacers vs Lakers Live Week 10 NBA",
+   "nota_url": "https://www.enterprise-journal.com/node/559242",
+   "medio": "The Enterprise Journal",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "detención",
+   "busquedas": "200+",
+   "nota": "Condenados en libertad: Giménez apuntó contra la lentitud de la Justicia fueguina",
+   "nota_url": "https://www.minutofueguino.com.ar/judiciales/condenados-en-libertad-gimnez-apunt-contra-la-lentitud-de-la-justicia-fueguina.htm",
+   "medio": "Minuto Fueguino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "daniel tinayre",
+   "busquedas": "1000+",
+   "nota": "Así Mirtha Legrand regresó a la TV: “Señores, este es mi último programa”",
+   "nota_url": "https://www.infobae.com/teleshow/2026/12/22/mirtha-legrand-regreso-a-la-tv-senores-este-es-mi-ultimo-programa/",
    "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "película de superhéroes",
+   "tema": "fuego",
    "busquedas": "200+",
-   "nota": "Vengadores: Secret Wars se estrenará en 2027: ya conocemos varios detalles sobre el rodaje y qué podemos esperar de la secuela de Doomsday",
-   "nota_url": "https://www.vidaextra.com/cine/vengadores-secret-wars-se-estrenara-2027-conocemos-varios-detalles-rodaje-que-podemos-esperar-secuela-doomsday",
-   "medio": "VidaExtra",
+   "nota": "Evacuaron a vecinos de un edificio del centro por un incendio que se originó en una casilla de gas",
+   "nota_url": "https://www.rosario3.com/informaciongeneral/evacuaron-a-vecinos-de-un-edificio-del-centro-por-un-incendio-que-se-origino-en-una-casilla-de-gas-20261221-0076.html",
+   "medio": "Rosario3",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "sandra pettovello",
-   "busquedas": "2000+",
-   "nota": "El Ministerio de Salud usará una cartera de $426.000 millones para cubrir el déficit del Fondo Solidario de Redistribución",
-   "nota_url": "https://www.ambito.com/economia/el-ministerio-salud-usara-una-cartera-426000-millones-cubrir-el-deficit-del-fondo-solidario-redistribucion-n6358002",
-   "medio": "Ambito",
-   "relevante": true,
+   "tema": "consejo de seguridad de las naciones unidas",
+   "busquedas": "100+",
+   "nota": "La sucesión de António Guterres en la ONU se convierte en problema diplomático",
+   "nota_url": "https://www.dw.com/es/sucesi%C3%B3n-de-guterres-en-la-onu-un-quebradero-de-cabeza-diplom%C3%A1tico/a-80259869",
+   "medio": "DW.com",
+   "relevante": false,
    "temas": []
   }
  ],
