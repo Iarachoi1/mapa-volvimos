@@ -1,10 +1,16 @@
 {
- "actualizado": "22/12 21:56",
+ "actualizado": "23/12 03:49",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "#CadenaNacional",
-   "url": "https://x.com/search?q=%23CadenaNacional",
+   "tema": "Clint Eastwood",
+   "url": "https://x.com/search?q=Clint%20Eastwood",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Tini",
+   "url": "https://x.com/search?q=Tini",
    "relevante": false,
    "temas": []
   },
@@ -15,98 +21,80 @@
    "temas": []
   },
   {
-   "tema": "Egipto",
-   "url": "https://x.com/search?q=Egipto",
+   "tema": "Maradona",
+   "url": "https://x.com/search?q=Maradona",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Lazio",
-   "url": "https://x.com/search?q=Lazio",
+   "tema": "Bercovich",
+   "url": "https://x.com/search?q=Bercovich",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rauw Alejandro",
-   "url": "https://x.com/search?q=Rauw%20Alejandro",
+   "tema": "Mirtha",
+   "url": "https://x.com/search?q=Mirtha",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Congreso",
-   "url": "https://x.com/search?q=Congreso",
+   "tema": "Radio con Vos",
+   "url": "https://x.com/search?q=Radio%20con%20Vos",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#KNOW_TRAILER",
+   "url": "https://x.com/search?q=%23KNOW_TRAILER",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#CadenaNacional",
+   "url": "https://x.com/search?q=%23CadenaNacional",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Di Carlo",
+   "url": "https://x.com/search?q=Di%20Carlo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gran Torino",
+   "url": "https://x.com/search?q=Gran%20Torino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#EsMiSueÃ±o",
+   "url": "https://x.com/search?q=%23EsMiSue%C3%83%C2%B1o",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "LEE KNOW KNOW TRAILER",
+   "url": "https://x.com/search?q=LEE%20KNOW%20KNOW%20TRAILER",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ley Boca",
+   "url": "https://x.com/search?q=Ley%20Boca",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "Arce",
-   "url": "https://x.com/search?q=Arce",
+   "tema": "Madison",
+   "url": "https://x.com/search?q=Madison",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Leonardo Ponzio",
-   "url": "https://x.com/search?q=Leonardo%20Ponzio",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Spence",
-   "url": "https://x.com/search?q=Spence",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Presupuesto 2027",
-   "url": "https://x.com/search?q=Presupuesto%202027",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "Ariel Rojas",
-   "url": "https://x.com/search?q=Ariel%20Rojas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Paulo Ferrari",
-   "url": "https://x.com/search?q=Paulo%20Ferrari",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Primera Nacional 2027",
-   "url": "https://x.com/search?q=Primera%20Nacional%202027",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "#IcardiANewells",
-   "url": "https://x.com/search?q=%23IcardiANewells",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "La Corte Suprema",
-   "url": "https://x.com/search?q=La%20Corte%20Suprema",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Rodrigo Rey",
-   "url": "https://x.com/search?q=Rodrigo%20Rey",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gildo InsfrÃ¡n",
-   "url": "https://x.com/search?q=Gildo%20Insfr%C3%83%C2%A1n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Copa Argentina",
-   "url": "https://x.com/search?q=Copa%20Argentina",
+   "tema": "Santucho",
+   "url": "https://x.com/search?q=Santucho",
    "relevante": false,
    "temas": []
   },
@@ -117,101 +105,113 @@
    "temas": []
   },
   {
-   "tema": "Maradona",
-   "url": "https://x.com/search?q=Maradona",
+   "tema": "#ProtectFelix",
+   "url": "https://x.com/search?q=%23ProtectFelix",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "bregman",
+   "url": "https://x.com/search?q=bregman",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Luque",
+   "url": "https://x.com/search?q=Luque",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "puma rodriguez",
+   "tema": "clima mar del plata",
    "busquedas": "200+",
-   "nota": "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO",
-   "nota_url": "https://www.tvnotas.com.mx/espectaculos-mexico/hijas-jose-luis-rodriguez-el-puma-y-lila-morillo-de-luto",
-   "medio": "TVNotas",
+   "nota": "Clima en Mar del Plata: martes con arranque inestable y mejoras paulatinas",
+   "nota_url": "https://ahoramardelplata.com.ar/2/clima-en-mar-del-plata-martes-con-arranque-inestable-y-mejoras-paulatinas",
+   "medio": "AHORA Mar del Plata",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "el trece tv",
-   "busquedas": "500+",
-   "nota": "Es mi sueño: quiénes son los 8 finalistas, cómo se define el ganador y cómo votar en la final por el premio multimillonario",
-   "nota_url": "https://www.ciudad.com.ar/espectaculos/2026/12/22/es-mi-sueno-quienes-son-los-8-finalistas-como-se-define-el-ganador-y-como-votar-en-la-final-por-el-premio-multimillonario/",
-   "medio": "Ciudad Magazine",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela nacional nocturna",
-   "busquedas": "2000+",
-   "nota": "Todos los resultados de la quiniela y loteria de hoy, martes 22 de diciembre",
-   "nota_url": "https://www.lanacion.com.ar/loterias/todos-los-resultados-de-la-quiniela-y-loteria-de-hoy-martes-22-de-diciembre-nid22122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "martín marinucci",
-   "busquedas": "100+",
-   "nota": "Lo dice la Ley de Tránsito: qué pasa si tomás mate, comés o fumás al volante",
-   "nota_url": "https://radiomitre.cienradios.com/sociedad/lo-dice-la-ley-de-transito-que-pasa-si-tomas-mate-comes-o-fumas-al-volante/",
-   "medio": "Radio Mitre",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "clima rio cuarto",
-   "busquedas": "200+",
-   "nota": "Clima en Río Cuarto hoy: cuál es el pronóstico del tiempo para el 21 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/cordoba/rio-cuarto/clima-en-rio-cuarto-hoy-cual-es-el-pronostico-del-tiempo-para-el-21-de-diciembre-de-2026-nid20122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "edesur cortes",
+   "tema": "fixture futbol argentino",
    "busquedas": "1000+",
-   "nota": "En medio de las altas temperaturas, cerca de 30 mil usuarios siguen sin luz en el AMBA: las principales zonas afectadas",
-   "nota_url": "https://www.infobae.com/sociedad/2026/12/22/mas-de-30000-usuarios-sin-luz-durante-la-madrugada-en-el-amba-cuales-son-las-zonas-mas-afectadas/",
-   "medio": "Infobae",
+   "nota": "Cuáles son los fines de semana en los que no habrá fútbol en 2027 y qué excepciones habrá",
+   "nota_url": "https://www.tycsports.com/liga-profesional-de-futbol/cuales-son-los-fines-de-semana-en-los-que-no-habra-futbol-en-2027-y-que-excepciones-habra-id776151.html",
+   "medio": "TyC Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "avellaneda",
-   "busquedas": "100+",
-   "nota": "La ciudad bajo agua: el temporal dejó más de 115 mm caídos en Reconquista",
-   "nota_url": "https://www.vialibre.ar/128004-la-ciudad-bajo-agua-el-temporal-dejo-mas-de-115-mm-caidos-en-reconquista",
-   "medio": "Via Libre",
+   "tema": "christmas 2026",
+   "busquedas": "1000+",
+   "nota": "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
+   "nota_url": "https://www.foxweather.com/weather-news/exclusive-fox-weather-white-christmas-forecast-regions-2026",
+   "medio": "FOX Weather",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "wizards - raptors",
+   "tema": "radar",
+   "busquedas": "200+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima bahia blanca",
    "busquedas": "500+",
-   "nota": "Raptors vs. Wizards Injury Report: Four Out For Third Matchup",
-   "nota_url": "https://roundtable.io/sports/nba/raptors/news/raptors-vs-wizards-injury-report-four-out-for-third-matchup",
-   "medio": "roundtable.io",
+   "nota": "Bahía Blanca tendrá este sábado 19 de diciembre una máxima de 33 grados",
+   "nota_url": "https://www.bhinfo.com.ar/noticia/31164-Bahia_Blanca_tendra_este_sabado_19_de_diciembre_una_maxima_de_33_grados-05112026",
+   "medio": "BHInfo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima moreno",
+   "tema": "reconquista hoy",
+   "busquedas": "200+",
+   "nota": "Investigan el fallecimiento de un joven abogado de 27 años en Reconquista",
+   "nota_url": "https://infovera.com.ar/web/2026/12/23/investigan-el-fallecimiento-de-un-joven-abogado-de-27-anos-en-reconquista/",
+   "medio": "INFO VERA",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "reconquista noticias",
    "busquedas": "100+",
-   "nota": "Clima en Quilmes hoy: cuál es el pronóstico del tiempo para el 22 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/quilmes/clima-en-quilmes-hoy-cual-es-el-pronostico-del-tiempo-para-el-22-de-diciembre-de-2026-nid21122026/",
+   "nota": "El río Paraná se acercará a los 6 metros en Santa Fe a fin de año",
+   "nota_url": "https://www.lt10.com.ar/noticia/517152--el-rio-parana-se-acercara-a-los-6-metros-en-santa-fe-a-fin-de-ano",
+   "medio": "LT10",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "navidad",
+   "busquedas": "20000+",
+   "nota": "Navidad 2026: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de diciembre",
+   "nota_url": "https://www.lanacion.com.ar/sociedad/navidad-2026-en-vivo-llueve-en-nochebuena-y-todo-lo-que-hay-que-saber-para-el-24-de-diciembre-nid22122026/",
    "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "la niña",
-   "busquedas": "500+",
-   "nota": "Un estudio en PNAS estima la probabilidad de La Niña en 2027",
-   "nota_url": "https://foro3d.com/2026/diciembre/un-estudio-en-pnas-estima-la-probabilidad-de-la-nina-en-2027.html",
-   "medio": "Foro3D",
-   "relevante": true,
+   "tema": "warriors - mavericks",
+   "busquedas": "2000+",
+   "nota": "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks",
+   "nota_url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-100-deposit-match-up-to-50-for-tuesday-warriors-vs-mavericks-230000744.html",
+   "medio": "Yahoo Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "di carlo",
+   "busquedas": "200+",
+   "nota": "Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos temporadas en River",
+   "nota_url": "https://www.lanacion.com.ar/deportes/futbol/operativo-leon-ponzio-paso-de-entrenador-interino-a-firmar-un-contrato-por-dos-temporadas-en-river-nid22122026/",
+   "medio": "La Nación",
+   "relevante": false,
    "temas": []
   }
  ],
