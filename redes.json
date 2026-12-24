@@ -1,11 +1,17 @@
 {
- "actualizado": "24/12 05:06",
+ "actualizado": "24/12 13:01",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Milei",
    "url": "https://x.com/search?q=Milei",
    "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Feliz Navidad",
+   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "relevante": false,
    "temas": []
   },
   {
@@ -21,8 +27,14 @@
    "temas": []
   },
   {
-   "tema": "Clint Eastwood",
-   "url": "https://x.com/search?q=Clint%20Eastwood",
+   "tema": "Coldplay",
+   "url": "https://x.com/search?q=Coldplay",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Nochebuena",
+   "url": "https://x.com/search?q=Nochebuena",
    "relevante": false,
    "temas": []
   },
@@ -33,26 +45,14 @@
    "temas": []
   },
   {
+   "tema": "Christmas",
+   "url": "https://x.com/search?q=Christmas",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Digamos",
    "url": "https://x.com/search?q=Digamos",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gago",
-   "url": "https://x.com/search?q=Gago",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Javo",
-   "url": "https://x.com/search?q=Javo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Majul",
-   "url": "https://x.com/search?q=Majul",
    "relevante": false,
    "temas": []
   },
@@ -63,26 +63,50 @@
    "temas": []
   },
   {
+   "tema": "Clint Eastwood",
+   "url": "https://x.com/search?q=Clint%20Eastwood",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Javo",
+   "url": "https://x.com/search?q=Javo",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Pampita",
    "url": "https://x.com/search?q=Pampita",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Feliz Navidad",
-   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "tema": "Majul",
+   "url": "https://x.com/search?q=Majul",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Palermo",
-   "url": "https://x.com/search?q=Palermo",
+   "tema": "Gago",
+   "url": "https://x.com/search?q=Gago",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#btsbestband",
-   "url": "https://x.com/search?q=%23btsbestband",
+   "tema": "LEE KNOW TRACKLIST FOR KNOW",
+   "url": "https://x.com/search?q=LEE%20KNOW%20TRACKLIST%20FOR%20KNOW",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Felices Fiestas",
+   "url": "https://x.com/search?q=Felices%20Fiestas",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#LeeKnowSoloDebut",
+   "url": "https://x.com/search?q=%23LeeKnowSoloDebut",
    "relevante": false,
    "temas": []
   },
@@ -93,124 +117,100 @@
    "temas": []
   },
   {
-   "tema": "Casa Rosada",
-   "url": "https://x.com/search?q=Casa%20Rosada",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gracias Pedro",
-   "url": "https://x.com/search?q=Gracias%20Pedro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bien Pedro",
-   "url": "https://x.com/search?q=Bien%20Pedro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "EDET",
-   "url": "https://x.com/search?q=EDET",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#PedroEsLibertario",
-   "url": "https://x.com/search?q=%23PedroEsLibertario",
+   "tema": "#btsbestband",
+   "url": "https://x.com/search?q=%23btsbestband",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "bet365",
-   "busquedas": "100+",
-   "nota": "ProphetX Promo Code ALCOM: Trade $40, get $40 to trade College Football Playoff games today",
-   "nota_url": "https://www.al.com/betting/2026/12/prophetx-promo-code-alcom-trade-40-get-40-to-trade-college-football-playoff-games-today.html",
-   "medio": "AL.com",
+   "tema": "meteorología",
+   "busquedas": "500+",
+   "nota": "Sanidad recomienda extremar las precauciones ante el episodio de calima",
+   "nota_url": "https://teldeactualidad.com/art/187175/calima-canarias-recomendaciones-salud",
+   "medio": "Telde Actualidad",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima santa rosa",
+   "tema": "goztepe",
    "busquedas": "100+",
-   "nota": "Clima en Santa Rosa hoy: cuál es el pronóstico del tiempo para el 23 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/la-pampa/clima-en-santa-rosa-hoy-cual-es-el-pronostico-del-tiempo-para-el-23-de-diciembre-de-2026-nid22122026/",
+   "nota": "Göztepe'nin kupada rakibi Çorum FK",
+   "nota_url": "https://www.ahaber.com.tr/turkiye-kupasi/2026/12/24/ziraat-turkiye-kupasinda-goztepe-corum-fk-mucadelesi",
+   "medio": "A Haber",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "sky",
+   "busquedas": "100+",
+   "nota": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "nota_url": "https://www.bbc.com/news/articles/c84gg2ew9rdgo",
+   "medio": "BBC",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "quiniela de mendoza",
+   "busquedas": "200+",
+   "nota": "Resultados de la Quiniela de Mendoza y Nacional Hoy, lunes 21 de diciembre de 2026",
+   "nota_url": "https://laventanasanrafael.com.ar/resultados-de-la-quiniela-de-mendoza-y-nacional-hoy-lunes-21-de-diciembre-de-2026/",
+   "medio": "La Ventana San Rafael",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "agua",
+   "busquedas": "100+",
+   "nota": "En víspera de Navidad, el agua complica el tránsito en algunas zonas de la región",
+   "nota_url": "https://www.lacapital.com.ar/la-region/en-vispera-navidad-el-agua-complica-el-transito-algunas-zonas-la-region-n10299374.html",
+   "medio": "La Capital",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "josé luis rodríguez el puma",
+   "busquedas": "200+",
+   "nota": "Luto en la familia de José Luis Rodríguez \"El Puma\": la muerte que golpea a sus dos hijas en la víspera de la Navidad",
+   "nota_url": "https://www.ambito.com/mexico/que-ver/luto-la-familia-jose-luis-rodriguez-el-puma-la-muerte-que-golpea-sus-dos-hijas-la-vispera-la-navidad-n6359418",
+   "medio": "Ambito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "vuelo",
+   "busquedas": "2000+",
+   "nota": "Un cóctel de fenómenos extremos golpea a EE.UU. en plena ola de viajes por las fiestas",
+   "nota_url": "https://www.lanacion.com.ar/estados-unidos/un-coctel-de-fenomenos-extremos-golpea-a-eeuu-en-plena-ola-de-viajes-por-las-fiestas-nid23122026/",
    "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima santiago del estero",
+   "tema": "charlie sheen",
+   "busquedas": "500+",
+   "nota": "Will the stars of \"Two and a Half Men\" reunite? Charlie Sheen talks about his relationship with Jon Cryer",
+   "nota_url": "https://unn.ua/en/news/will-the-stars-of-two-and-a-half-men-reunite-charlie-sheen-talks-about-his-relationship-with-jon-cryer",
+   "medio": "Українські Національні Новини (УНН)",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "squishy",
+   "busquedas": "200+",
+   "nota": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+   "nota_url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+   "medio": "The Guardian",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mensaje de navidad",
    "busquedas": "100+",
-   "nota": "Agobiante calor en la Madre de Ciudades: en horas de la siesta el termómetro marcó 50°C",
-   "nota_url": "https://www.elliberal.com.ar/nota/102059/2026/12/agobiante-calor-en-la-madre-de-ciudades--en-horas-de-la-siesta-el-termometro-marco-50%EF%BF%BDc",
-   "medio": "El Liberal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "kings - mavericks",
-   "busquedas": "200+",
-   "nota": "Mavericks Kings Basketball",
-   "nota_url": "https://www.idahostatejournal.com/sports/national/mavericks-kings-basketball/image_97782b62-06fa-50e0-b3fd-cc849fcdb5ad.html",
-   "medio": "Idaho State Journal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "russell hoult",
-   "busquedas": "200+",
-   "nota": "A tribute to Russell Hoult",
-   "nota_url": "https://www.wba.co.uk/news/tribute-russell-hoult",
-   "medio": "West Bromwich Albion",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "georgina melatini",
-   "busquedas": "200+",
-   "nota": "Quién era Georgina Melatini, la doble medallista argentina de surf adaptado que murió a los 27 años",
-   "nota_url": "https://www.canal26.com/deportes/2026/12/23/quien-era-georgina-melatini-la-doble-medallista-argentina-de-surf-adaptado-que-murio-a-los-27-anos/",
-   "medio": "Canal26",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "thanos",
-   "busquedas": "100+",
-   "nota": "Robert Downey Jr.’s Avengers: Doomsday Costars React to “Intimidating” Dr. Doom Transformation",
-   "nota_url": "https://www.eonline.com/news/1438872/robert-downey-jr-s-avengers-costars-react-to-dr-doom-transformation",
-   "medio": "E! News",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clippers - warriors",
-   "busquedas": "1000+",
-   "nota": "Stephen Curry, Draymond Green injury updates for Clippers game",
-   "nota_url": "https://sports.yahoo.com/nba/articles/stephen-curry-draymond-green-injury-002229733.html",
-   "medio": "Yahoo Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lakers - nuggets",
-   "busquedas": "1000+",
-   "nota": "Nuggets blow Lakers out on Thursday",
-   "nota_url": "https://www.nba.com/nuggets/news/nuggets-blow-lakers-out-on-thursday",
-   "medio": "NBA.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "leandro bolmaro",
-   "busquedas": "200+",
-   "nota": "Video: el durísimo golpazo que sufrió Bolmaro en la cabeza y preocupó a todos los presentes",
-   "nota_url": "https://www.ole.com.ar/basquet/video-durisimo-golpazo-leandro-bolmaro-euroliga-caida_0_ifShWkySt2.html",
-   "medio": "Olé",
+   "nota": "Las 47 mejores felicitaciones de Navidad por WhatsApp para este 2026",
+   "nota_url": "https://es.euronews.com/2026/12/24/no-reenvie-los-mensajes-navidenos-en-whatsapp-aqui-tiene-las-47-mejores-felicitaciones",
+   "medio": "Euronews.com",
    "relevante": false,
    "temas": []
   }
