@@ -1,13 +1,7 @@
 {
- "actualizado": "23/12 22:02",
+ "actualizado": "24/12 05:06",
  "fuentes_con_error": [],
  "tendencias_x": [
-  {
-   "tema": "Lali",
-   "url": "https://x.com/search?q=Lali",
-   "relevante": false,
-   "temas": []
-  },
   {
    "tema": "Milei",
    "url": "https://x.com/search?q=Milei",
@@ -15,32 +9,20 @@
    "temas": []
   },
   {
-   "tema": "Pampita",
-   "url": "https://x.com/search?q=Pampita",
+   "tema": "Lali",
+   "url": "https://x.com/search?q=Lali",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Coldplay",
-   "url": "https://x.com/search?q=Coldplay",
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Libra",
-   "url": "https://x.com/search?q=Libra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Javo",
-   "url": "https://x.com/search?q=Javo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gago",
-   "url": "https://x.com/search?q=Gago",
+   "tema": "Clint Eastwood",
+   "url": "https://x.com/search?q=Clint%20Eastwood",
    "relevante": false,
    "temas": []
   },
@@ -51,44 +33,56 @@
    "temas": []
   },
   {
-   "tema": "Majul",
-   "url": "https://x.com/search?q=Majul",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Digamos",
    "url": "https://x.com/search?q=Digamos",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#pedroeslibertario",
-   "url": "https://x.com/search?q=%23pedroeslibertario",
+   "tema": "Gago",
+   "url": "https://x.com/search?q=Gago",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#MasDeLoMismo",
-   "url": "https://x.com/search?q=%23MasDeLoMismo",
+   "tema": "Javo",
+   "url": "https://x.com/search?q=Javo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Gracias Pedro",
-   "url": "https://x.com/search?q=Gracias%20Pedro",
+   "tema": "Majul",
+   "url": "https://x.com/search?q=Majul",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "HuyÃ³",
-   "url": "https://x.com/search?q=Huy%C3%83%C2%B3",
+   "tema": "Libra",
+   "url": "https://x.com/search?q=Libra",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Si Pedro",
-   "url": "https://x.com/search?q=Si%20Pedro",
+   "tema": "Pampita",
+   "url": "https://x.com/search?q=Pampita",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Feliz Navidad",
+   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Palermo",
+   "url": "https://x.com/search?q=Palermo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#btsbestband",
+   "url": "https://x.com/search?q=%23btsbestband",
    "relevante": false,
    "temas": []
   },
@@ -99,20 +93,14 @@
    "temas": []
   },
   {
-   "tema": "Luisito",
-   "url": "https://x.com/search?q=Luisito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lorenzino",
-   "url": "https://x.com/search?q=Lorenzino",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Casa Rosada",
    "url": "https://x.com/search?q=Casa%20Rosada",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gracias Pedro",
+   "url": "https://x.com/search?q=Gracias%20Pedro",
    "relevante": false,
    "temas": []
   },
@@ -121,96 +109,108 @@
    "url": "https://x.com/search?q=Bien%20Pedro",
    "relevante": false,
    "temas": []
+  },
+  {
+   "tema": "EDET",
+   "url": "https://x.com/search?q=EDET",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#PedroEsLibertario",
+   "url": "https://x.com/search?q=%23PedroEsLibertario",
+   "relevante": false,
+   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "quiniela nocturna",
-   "busquedas": "200+",
-   "nota": "Quiniela Nacional: resultado del sorteo de la Vespertina de hoy, miércoles 23 de diciembre",
-   "nota_url": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-vespertina-hoy-miercoles-23-diciembre_0_tD4af24z7G.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "celtics - trail blazers",
-   "busquedas": "200+",
-   "nota": "12/23 Game Preview: Trail Blazers at Celtics",
-   "nota_url": "https://www.nba.com/celtics/news/gamepreview-20261223-porbos",
-   "medio": "NBA.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "heat - bulls",
-   "busquedas": "200+",
-   "nota": "BULLS PREGAME: Can Patrick Williams & the Bulls Fight to Avoid a HEAT SWEEP?! | CHGO Bulls",
-   "nota_url": "https://bvmsports.com/2026/12/23/bulls-pregame-can-patrick-williams-the-bulls-fight-to-avoid-a-heat-sweep-chgo-bulls/",
-   "medio": "BVM Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "hawks - pistons",
+   "tema": "bet365",
    "busquedas": "100+",
-   "nota": "Pistons vs. Hawks Discussion: Game Time, TV, Odds, and More",
-   "nota_url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51816/pistons-vs-hawks-discussion-game-time-tv-odds-and-more",
-   "medio": "Detroit Bad Boys",
+   "nota": "ProphetX Promo Code ALCOM: Trade $40, get $40 to trade College Football Playoff games today",
+   "nota_url": "https://www.al.com/betting/2026/12/prophetx-promo-code-alcom-trade-40-get-40-to-trade-college-football-playoff-games-today.html",
+   "medio": "AL.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "quiniela mendoza",
+   "tema": "clima santa rosa",
    "busquedas": "100+",
-   "nota": "Resultados de la Quiniela de Mendoza y Nacional Hoy, lunes 21 de diciembre de 2026",
-   "nota_url": "https://laventanasanrafael.com.ar/resultados-de-la-quiniela-de-mendoza-y-nacional-hoy-lunes-21-de-diciembre-de-2026/",
-   "medio": "La Ventana San Rafael",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela",
-   "busquedas": "5000+",
-   "nota": "Todos los resultados de la quiniela y loteria de hoy, miércoles 23 de diciembre",
-   "nota_url": "https://www.lanacion.com.ar/loterias/todos-los-resultados-de-la-quiniela-y-loteria-de-hoy-miercoles-23-de-diciembre-nid23122026/",
+   "nota": "Clima en Santa Rosa hoy: cuál es el pronóstico del tiempo para el 23 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/la-pampa/clima-en-santa-rosa-hoy-cual-es-el-pronostico-del-tiempo-para-el-23-de-diciembre-de-2026-nid22122026/",
    "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "quinielas de hoy",
+   "tema": "clima santiago del estero",
+   "busquedas": "100+",
+   "nota": "Agobiante calor en la Madre de Ciudades: en horas de la siesta el termómetro marcó 50°C",
+   "nota_url": "https://www.elliberal.com.ar/nota/102059/2026/12/agobiante-calor-en-la-madre-de-ciudades--en-horas-de-la-siesta-el-termometro-marco-50%EF%BF%BDc",
+   "medio": "El Liberal",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "kings - mavericks",
    "busquedas": "200+",
-   "nota": "Conocé los resultados de la Quiniela y la Tómbola vespertina del martes 22 de diciembre de 2026",
-   "nota_url": "https://www.elpais.com.uy/informacion/servicios/conoce-los-resultados-de-la-quiniela-y-la-tombola-vespertina-del-martes-22-de-diciembre-de-2026",
-   "medio": "EL PAÍS Uruguay",
+   "nota": "Mavericks Kings Basketball",
+   "nota_url": "https://www.idahostatejournal.com/sports/national/mavericks-kings-basketball/image_97782b62-06fa-50e0-b3fd-cc849fcdb5ad.html",
+   "medio": "Idaho State Journal",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "loteria nacional",
+   "tema": "russell hoult",
+   "busquedas": "200+",
+   "nota": "A tribute to Russell Hoult",
+   "nota_url": "https://www.wba.co.uk/news/tribute-russell-hoult",
+   "medio": "West Bromwich Albion",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "georgina melatini",
+   "busquedas": "200+",
+   "nota": "Quién era Georgina Melatini, la doble medallista argentina de surf adaptado que murió a los 27 años",
+   "nota_url": "https://www.canal26.com/deportes/2026/12/23/quien-era-georgina-melatini-la-doble-medallista-argentina-de-surf-adaptado-que-murio-a-los-27-anos/",
+   "medio": "Canal26",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "thanos",
    "busquedas": "100+",
-   "nota": "Un “cachito” de esperanza: abarrotan tabasqueños puestos de lotería por el Gordo de Navidad",
-   "nota_url": "https://oem.com.mx/elheraldodetabasco/local/un-cachito-de-esperanza-abarrotan-tabasquenos-puestos-de-loteria-por-el-gordo-de-navidad-33713154",
-   "medio": "El Sol de México",
+   "nota": "Robert Downey Jr.’s Avengers: Doomsday Costars React to “Intimidating” Dr. Doom Transformation",
+   "nota_url": "https://www.eonline.com/news/1438872/robert-downey-jr-s-avengers-costars-react-to-dr-doom-transformation",
+   "medio": "E! News",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "wizards - cavaliers",
-   "busquedas": "100+",
-   "nota": "Cleveland takes on Washington for conference matchup",
-   "nota_url": "https://www.foxsports.com/articles/nba/cleveland-takes-on-washington-for-conference-matchup",
-   "medio": "FOX Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "nets - spurs",
-   "busquedas": "500+",
-   "nota": "Is Victor Wembanyama playing vs. Nets after missing Bucks game? Latest injury update",
-   "nota_url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-vs-nets-153927163.html",
+   "tema": "clippers - warriors",
+   "busquedas": "1000+",
+   "nota": "Stephen Curry, Draymond Green injury updates for Clippers game",
+   "nota_url": "https://sports.yahoo.com/nba/articles/stephen-curry-draymond-green-injury-002229733.html",
    "medio": "Yahoo Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lakers - nuggets",
+   "busquedas": "1000+",
+   "nota": "Nuggets blow Lakers out on Thursday",
+   "nota_url": "https://www.nba.com/nuggets/news/nuggets-blow-lakers-out-on-thursday",
+   "medio": "NBA.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "leandro bolmaro",
+   "busquedas": "200+",
+   "nota": "Video: el durísimo golpazo que sufrió Bolmaro en la cabeza y preocupó a todos los presentes",
+   "nota_url": "https://www.ole.com.ar/basquet/video-durisimo-golpazo-leandro-bolmaro-euroliga-caida_0_ifShWkySt2.html",
+   "medio": "Olé",
    "relevante": false,
    "temas": []
   }
