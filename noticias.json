@@ -1,143 +1,37 @@
 {
- "semana": "23 de diciembre de 2026",
- "fecha": "2026-12-23",
- "actualizado": "23/12 11:35",
+ "semana": "25 de diciembre de 2026",
+ "fecha": "2026-12-25",
+ "actualizado": "25/12 06:46",
  "items": {
-  "NACIONAL": {
-   "top3": [
-    {
-     "titulo": "Lacunza le respondió a Ritondo y desafió al PRO a una interna",
-     "medio": "Bardeo (columnas de Manu Jove)",
-     "fecha": "23/12/2026",
-     "url": "https://bardeo.news/politica/lacunza-le-respondio-a-ritondo-y-desafio-al-pro-a-una-interna_a6b2bd86de3dc44542e0f9e70"
-    },
-    {
-     "titulo": "El “muro” de dólares de Milei para blindar al Gobierno ante una corrida cambiaria en 2027",
-     "medio": "Bardeo (columnas de Manu Jove)",
-     "fecha": "23/12/2026",
-     "url": "https://bardeo.news/economia/el--muro--de-dolares-de-milei-para-blindar-al-gobierno-ante-una-corrida-cambiaria-en-2027_a6b2baa08e3dc44542e0746e4"
-    },
-    {
-     "titulo": "Milei en cadena nacional: «Hubo 18 meses difíciles para el país»",
-     "medio": "Cenital - Off the record (Iván Schargrodsky)",
-     "fecha": "23/12/2026",
-     "url": "https://cenital.com/milei-en-cadena-nacional-hubo-18-meses-dificiles-para-el-pais/",
-     "tag": "También en Cenital - Sistema 2 (Pablo Ibáñez)"
-    }
-   ],
-   "imagen": []
-  },
   "CABA": {
    "top3": [
     {
-     "titulo": "Presupuesto 2027. Qué ganaron y qué resignaron los gobernadores en la negociación con Milei",
-     "medio": "La Nación",
-     "fecha": "23/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-que-ganaron-y-que-resignaron-los-gobernadores-en-la-negociacion-con-milei-nid23122026/",
-     "tag": "Política"
-    },
-    {
-     "titulo": "En tres años de gobierno Milei firmó más DNU que las leyes que sancionó el Congreso: 124 decretos contra 104 Hoy 11:15",
-     "medio": "Perfil",
-     "fecha": "23/12/2026",
-     "url": "https://www.perfil.com/politica/milei-firmo-mas-dnu-que-las-leyes-que-sanciono-el-congreso-124-decretos-contra-104-akX1X4x1LXvB",
-     "tag": "Gestión"
-    },
-    {
-     "titulo": "Javier Milei reconoció que el 2026 fue difícil y garantizó que el Gobierno tiene reservas para evitar inestabilidad durante el año electoral",
+     "titulo": "Tras las nuevas declaraciones de Milei sobre $LIBRA, la oposición ampliará el pedido de juicio político",
      "medio": "Infobae",
-     "fecha": "23/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/23/la-paradoja-de-los-18-meses-y-todos-los-mensajes-electorales-de-milei-antes-del-2027/",
-     "tag": "Calendario electoral"
-    },
-    {
-     "titulo": "Minuto a minuto. Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento” en la previa a su entrevista con Pedro Rosemblat",
-     "medio": "La Nación",
-     "fecha": "23/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/",
-     "tag": "Política · También en Clarín, El Destape"
-    },
-    {
-     "titulo": "La letra chica del Presupuesto de Milei: qué puede cambiar para universidades, discapacidad, colectivos y peajes",
-     "medio": "El Destape",
-     "fecha": "23/12/2026",
-     "url": "https://www.eldestapeweb.com/politica/presupuesto-2027-dice-ley-universidades-discapacidad-colectivos-peajes-20261223092941",
+     "fecha": "25/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/25/tras-las-nuevas-declaraciones-de-milei-sobre-libra-la-oposicion-ampliara-el-pedido-de-juicio-politico/",
      "tag": "Política"
     },
     {
-     "titulo": "Política Cómo será la entrevista de Milei con Rosemblat: qué pidieron en Casa Rosada y en Gelatina Hoy 08:47 ⁞ Pilar Caputo",
-     "medio": "Perfil",
-     "fecha": "23/12/2026",
-     "url": "https://www.perfil.com/politica/como-sera-la-entrevista-de-milei-con-rosemblat-que-pidieron-en-casa-rosada-y-en-gelatina-akq5I8M1ElDF",
-     "tag": "Política · También en El Destape"
-    },
-    {
-     "titulo": "Tensión con Bullrich. Cortocircuitos en el Gobierno tras la postergación del acuerdo con EE.UU. y la ley de Malvinas",
-     "medio": "La Nación",
-     "fecha": "23/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/escalan-los-cortocircuitos-entre-la-casa-rosada-y-el-senado-tras-la-postergacion-del-acuerdo-con-nid23122026/",
-     "tag": "Política"
-    },
-    {
-     "titulo": "Milei, cadena nacional y la burbuja de 2027",
-     "medio": "Letra P",
-     "fecha": "23/12/2026",
-     "url": "https://www.letrap.com.ar/milei-cadena-nacional-y-la-burbuja-2027-n5429231",
-     "tag": "Política · También en Infobae"
-    },
-    {
-     "titulo": "Volvió Bullrich con un video insinuante: la fecha \"10 de diciembre de 2027\" y ella llegando a la Casa Rosada",
-     "medio": "El Parlamentario",
-     "fecha": "23/12/2026",
-     "url": "https://www.parlamentario.com/2026/12/23/volvio-bullrich-con-un-video-insinuante-la-fecha-10-de-diciembre-de-2027-y-ella-llegando-a-la-casa-rosada/",
-     "tag": "Política"
-    },
-    {
-     "titulo": "Milei cierra el año eufórico, pero en el oficialismo advierten sobre el riesgo de otro “veranito” político",
+     "titulo": "Los frentes externos que abrió el Gobierno en 2026: de la tensión con Chile y Reino Unido a la crisis con Brasil",
      "medio": "Infobae",
-     "fecha": "23/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/23/milei-cierra-el-ano-euforico-pero-en-el-oficialismo-advierten-sobre-el-riesgo-de-otro-veranito-politico/",
+     "fecha": "25/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/25/los-frentes-externos-que-abrio-el-gobierno-en-2026-de-la-tension-con-chile-y-reino-unido-a-la-crisis-con-brasil/",
      "tag": "Política"
-    }
-   ],
-   "imagen": []
-  },
-  "Buenos Aires": {
-   "top3": [
-    {
-     "titulo": "Patricia Bullrich cantó truco y ya se ve presidenta en 2027",
-     "medio": "Info Cielo",
-     "fecha": "23/12/2026",
-     "url": "https://www.infocielo.com/politica-y-economia/patricia-bullrich-canto-truco-y-ya-se-ve-presidenta-en-2027"
     },
     {
-     "titulo": "Bullrich volvió a alimentar las especulaciones sobre una posible candidatura con un video en redes",
-     "medio": "Diagonales",
-     "fecha": "23/12/2026",
-     "url": "https://www.diagonales.com/nacion/bullrich-volvio-a-alimentar-las-especulaciones-sobre-una-posible-candidatura-con-un-video-en-redes_a6b2bcfb1e3dc44542e0d9ba7"
+     "titulo": "Los mensajes de Javier Milei y el resto del arco político por Navidad: “En paz, unión y alegría”",
+     "medio": "Infobae",
+     "fecha": "25/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/25/los-mensajes-de-javier-milei-y-el-resto-del-arco-politico-por-navidad-en-paz-union-y-alegria/",
+     "tag": "Política"
     },
     {
-     "titulo": "La Provincia evalúa modificar el régimen del nivel secundario: ¿Vuelve la repitencia?",
-     "medio": "Info Cielo",
-     "fecha": "23/12/2026",
-     "url": "https://www.infocielo.com/politica-y-economia/la-provincia-evalua-modificar-el-regimen-del-nivel-secundario-vuelve-la-repitencia"
-    }
-   ],
-   "imagen": []
-  },
-  "Catamarca": {
-   "top3": [
-    {
-     "titulo": "Rumbo a las elecciones Bullrich publicó un video jugando al truco y lanzó un sugestivo mensaje: \"Nos vemos en 2027\"",
-     "medio": "El Ancasti",
-     "fecha": "23/12/2026",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/bullrich-publico-un-video-jugando-al-truco-y-lanzo-un-sugestivo-mensaje-nos-vemos-2027-n628533"
-    },
-    {
-     "titulo": "Será en Casa Rosada Mano a mano con Pedro Rosemblat: hoy Milei se sentará por primera vez frente a un periodista crítico de su gestión",
-     "medio": "El Ancasti",
-     "fecha": "23/12/2026",
-     "url": "https://www.elancasti.com.ar/politica-y-economia/mano-mano-pedro-rosemblat-hoy-milei-se-sentara-primera-vez-frente-un-periodista-critico-su-gestion-n628525"
+     "titulo": "El mapa del poder que deja 2026: quiénes ganaron autonomía y quiénes perdieron influencia en el entorno de Milei",
+     "medio": "Infobae",
+     "fecha": "25/12/2026",
+     "url": "https://www.infobae.com/politica/2026/12/25/el-mapa-del-poder-que-deja-2026-quienes-ganaron-autonomia-y-quienes-perdieron-influencia-en-el-entorno-de-milei/",
+     "tag": "Política"
     }
    ],
    "imagen": []
@@ -145,139 +39,16 @@
   "Chubut": {
    "top3": [
     {
-     "titulo": "El Tribunal Electoral evalúa las cinco alianzas y confirma el ingreso de dos partidos municipales a Unidos por Chubut",
-     "medio": "ADN Sur",
-     "fecha": "23/12/2026",
-     "url": "https://www.adnsur.com.ar/politica/el-tribunal-electoral-evalua-las-cinco-alianzas-y-confirma-el-ingreso-de-dos-partidos-municipales-a-unidos-por-chubut_a6b2bd72f8c4c21c6b464873f"
+     "titulo": "El Tribunal Electoral Provincial analizó la presentación de alianzas",
+     "medio": "Diario Jornada",
+     "fecha": "25/12/2026",
+     "url": "https://www.diariojornada.com.ar/429353/politica/el_tribunal_electoral_provincial_analizo_la_presentacion_de_alianzas"
     },
     {
-     "titulo": "Cerraron las alianzas en Chubut: Torres va por la reelección y la única duda es qué hará La Libertad Avanza",
-     "medio": "Infobae",
-     "fecha": "23/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/23/cerraron-las-alianzas-en-chubut-torres-va-por-la-reeleccion-y-la-unica-duda-es-que-hara-la-libertad-avanza/"
-    },
-    {
-     "titulo": "El Tribunal Electoral Provincial sesionó para analizar la presentación de alianzas",
-     "medio": "El Chubut",
-     "fecha": "23/12/2026",
-     "url": "https://www.elchubut.com.ar/regionales/2026-12-23-11-14-0-el-tribunal-electoral-provincial-sesiono-para-analizar-la-presentacion-de-alianzas"
-    }
-   ],
-   "imagen": []
-  },
-  "Córdoba": {
-   "top3": [
-    {
-     "titulo": "Mensaje al país. Milei agradeció a los argentinos por “soportar 18 meses difíciles\" y prometió crecimiento para 2027",
-     "medio": "Cadena3",
-     "fecha": "23/12/2026",
-     "url": "https://www.cadena3.com/noticia/politica-y-economia/milei-agradecio-a-los-argentinos-por-soportar-18-meses-dificiles-y-prometio-crecimiento-para-2027_624102"
-    },
-    {
-     "titulo": "Sin quórum, la Legislatura postergó y desdobló la sesión entre este miércoles y el lunes",
-     "medio": "Hoy Dia",
-     "fecha": "23/12/2026",
-     "url": "https://hoydia.com.ar/politica/cordoba/sin-quorum-la-legislatura-postergo-y-desdoblo-la-sesion-entre-manana-y-el-lunes/"
-    },
-    {
-     "titulo": "PEDIDOS YA Córdoba: qué exige García Elorrio para jugar adentro de una alianza que enfrente a Llaryora Por Yanina Babiachuk",
-     "medio": "Letra P",
-     "fecha": "23/12/2026",
-     "url": "https://www.letrap.com.ar/politica/cordoba-que-exige-aurelio-garcia-elorrio-jugar-adentro-una-alianza-que-enfrente-llaryora-n5429184"
-    }
-   ],
-   "imagen": [
-    {
-     "titulo": "De cara a 2027. Bullrich volvió a alimentar las versiones sobre una candidatura: \"Nos vemos en 2027\"",
-     "medio": "Cadena3",
-     "fecha": "23/12/2026",
-     "url": "https://www.cadena3.com/noticia/politica-y-economia/bullrich-volvio-a-alimentar-las-versiones-sobre-una-candidatura-nos-vemos-en-2027_624250"
-    }
-   ]
-  },
-  "Corrientes": {
-   "top3": [
-    {
-     "titulo": "La UNNE aprobó un presupuesto reconducido para el 2027",
-     "medio": "El Litoral",
-     "fecha": "23/12/2026",
-     "url": "https://www.ellitoral.com.ar/sociedad/2026-12-23-9-5-0-la-unne-aprobo-un-presupuesto-reconducido-para-el-2027"
-    },
-    {
-     "titulo": "Milei oficializó a Vallejos como juez electoral de Corrientes",
-     "medio": "El Litoral",
-     "fecha": "23/12/2026",
-     "url": "https://www.ellitoral.com.ar/actualidad/2026-12-23-9-53-0-corrientes-milei-oficializo-la-designacion-de-juan-carlos-vallejos-como-juez-federal"
-    }
-   ],
-   "imagen": []
-  },
-  "Entre Ríos": {
-   "top3": [
-    {
-     "titulo": "En cadena nacional, Milei agradeció a los argentinos por “soportar 18 meses difíciles” y prometió crecimiento para 2027",
-     "medio": "AFP Digital",
-     "fecha": "23/12/2026",
-     "url": "https://www.apfdigital.com.ar/noticias/2026/12/23/484042-en-cadena-nacional-milei-agradecio-a-los-argentinos-por-soportar-18-meses-dificiles-y-prometio-crecimiento-para-2027"
-    },
-    {
-     "titulo": "Lluvias y crecida del río en Paraná: adelantan a qué altura podría llegar los primeros días de 2027",
-     "medio": "Ahora",
-     "fecha": "23/12/2026",
-     "url": "https://ahora.com.ar/ultimas-noticias/lluvias-y-crecida-del-rio-en-parana-adelantan-a-que-altura-podria-llegar-los-primeros-dias-de-2027"
-    },
-    {
-     "titulo": "Las seis herramientas que anunció Milei para blindar el dólar en 2027",
-     "medio": "El Once",
-     "fecha": "23/12/2026",
-     "url": "https://www.elonce.com/economia/las-seis-herramientas-que-anuncio-milei-con-las-que-buscara-blindar-el-dolar-en-2027.htm"
-    }
-   ],
-   "imagen": []
-  },
-  "Formosa": {
-   "top3": [
-    {
-     "titulo": "Elecciones en Formosa. Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral de 2027”",
-     "medio": "La Nación",
-     "fecha": "23/12/2026",
-     "url": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/"
-    },
-    {
-     "titulo": "Legislatura: los ocho diputados de la oposición solicitan una sesión extraordinaria para tratar la emergencia hídrica",
-     "medio": "La Mañana",
-     "fecha": "23/12/2026",
-     "url": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109696/legislatura-los-ocho-diputados-de-la-oposicin-solicitan-una-sesin-extraordinaria-para-tratar-la-emergencia-hdrica/"
-    },
-    {
-     "titulo": "Coletazos del freno de la Corte a Insfrán: cómo impacta en el camino a la reelección de Jaldo y Sáenz",
-     "medio": "Infobae",
-     "fecha": "23/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/23/coletazos-del-freno-de-la-corte-a-insfran-como-impacta-en-el-camino-a-la-reeleccion-de-jaldo-y-saenz/"
-    }
-   ],
-   "imagen": []
-  },
-  "Jujuy": {
-   "top3": [
-    {
-     "titulo": "Sadir confirmó que buscará la reelección como gobernador",
-     "medio": "El Tribuno",
-     "fecha": "23/12/2026",
-     "url": "https://eltribunodejujuy.com/informacion-general/2026-12-23-0-15-0-sadir-confirmo-que-buscara-la-reeleccion-como-gobernador"
-    },
-    {
-     "titulo": "Jujuy y Salta coordinan acciones de seguridad vial para la temporada de verano",
-     "medio": "Prensa oficial de Jujuy",
-     "fecha": "23/12/2026",
-     "url": "https://prensa.jujuy.gob.ar/jujuy/jujuy-y-salta-coordinan-acciones-seguridad-vial-la-temporada-verano-n126449",
-     "tag": "También en El Tribuno, Somos Jujuy"
-    },
-    {
-     "titulo": "Gimnasia debutará frente a Deportivo Riestra por la Copa Argentina 2027",
-     "medio": "Jujuy al día",
-     "fecha": "23/12/2026",
-     "url": "https://www.jujuyaldia.com.ar/2026/12/23/gimnasia-debutara-frente-a-deportivo-riestra-por-la-copa-argentina-2027/"
+     "titulo": "Luque, Bowen y Coliñir blanquearon a Massoni como candidato del PJ para Trelew",
+     "medio": "Diario Jornada",
+     "fecha": "25/12/2026",
+     "url": "https://www.diariojornada.com.ar/429381/politica/luque_bowen_y_colinir_blanquearon_a_massoni_como_candidato_del_pj_para_trelew"
     }
    ],
    "imagen": []
@@ -285,24 +56,16 @@
   "La Pampa": {
    "top3": [
     {
-     "titulo": "El Gobierno de La Pampa anunció que ingresa proyecto de ley consensuado para la explotación de Medanito",
-     "medio": "La Pampa 24",
-     "fecha": "23/12/2026",
-     "url": "https://lapampa24.com.ar/la-pampa-hoy/el-gobierno-de-la-pampa-anuncio-que-ingresa-proyecto-de-ley-consensuado-para-la-explotacion-de-medanito/",
-     "tag": "También en El Diario de La Pampa"
-    },
-    {
-     "titulo": "El Gobierno trasladó a febrero el aumento en el impuesto a los combustibles",
+     "titulo": "Las Universidades celebraron la aprobación del Presupuesto 2027",
      "medio": "El Diario de La Pampa",
-     "fecha": "23/12/2026",
-     "url": "https://www.eldiariodelapampa.com.ar/pais/84944/el-gobierno-traslado-a-febrero-el-aumento-en-el-impuesto-a-los-combustibles",
-     "tag": "También en La Arena, La Pampa 24"
+     "fecha": "25/12/2026",
+     "url": "https://www.eldiariodelapampa.com.ar/pais/84957/las-universidades-celebraron-la-aprobacion-del-presupuesto-2027--"
     },
     {
-     "titulo": "Sin anuncios, Milei prometió un 2027 mejor",
-     "medio": "La Arena",
-     "fecha": "23/12/2026",
-     "url": "https://www.laarena.com.ar/el-pais/sin-anuncios-milei-prometio-un-2027-mejor-20261223005100"
+     "titulo": "Medanito: la UCR destacó los cambios que incorporó al proyecto de transición",
+     "medio": "El Diario de La Pampa",
+     "fecha": "25/12/2026",
+     "url": "https://www.eldiariodelapampa.com.ar/la-pampa/84992/medanito--la-ucr-destaco-los-cambios-que-incorporo-al-proyecto-de-transicion"
     }
    ],
    "imagen": []
@@ -310,81 +73,10 @@
   "La Rioja": {
    "top3": [
     {
-     "titulo": "Cómo es el “muro” de US$ 120.000 millones para 2027 que anunció Milei",
+     "titulo": "Milei pasó la Nochebuena y celebrará Navidad en Olivos, sin actos ni agenda oficial",
      "medio": "Nueva Rioja",
-     "fecha": "23/12/2026",
-     "url": "https://nuevarioja.com.ar/politica/como-es-el-muro-de-us-120000-millones-para-2027-que-anuncio-milei.htm"
-    }
-   ],
-   "imagen": []
-  },
-  "Mendoza": {
-   "top3": [
-    {
-     "titulo": "La Corte Suprema frenó la reelección de Gildo Insfrán y quedó la mira en dos gobernadores",
-     "medio": "Diario UNO - MDZ",
-     "fecha": "23/12/2026",
-     "url": "https://www.diariouno.com.ar/politica/la-corte-suprema-freno-la-reeleccion-gildo-insfran-y-quedo-la-mira-dos-gobernadores-n1628727"
-    },
-    {
-     "titulo": "Milei cerró el año fortalecido en el Congreso por la alianza con gobernadores",
-     "medio": "Memo",
-     "fecha": "23/12/2026",
-     "url": "https://www.memo.com.ar/poder/milei-cerro-el-ano-con-una-cosecha-de-leyes-y-consolido-su-alianza-con-los-gobernadores/"
-    },
-    {
-     "titulo": "El Gobierno de Mendoza establece nuevos plazos y refuerza las garantías para reactivar Potasio Río Colorado con un plan de inversión superior al inicial",
-     "medio": "Prensa oficial de Mendoza",
-     "fecha": "23/12/2026",
-     "url": "https://prensa.mendoza.gob.ar/el-gobierno-de-mendoza-establece-nuevos-plazos-y-refuerza-las-garantias-para-reactivar-potasio-rio-colorado-con-un-plan-de-inversion-superior-al-inicial/",
-     "tag": "También en Memo"
-    }
-   ],
-   "imagen": []
-  },
-  "Misiones": {
-   "top3": [
-    {
-     "titulo": "Diputados convirtió en ley el Presupuesto 2027, con el aumento a las Universidades",
-     "medio": "Misiones Cuatro",
-     "fecha": "23/12/2026",
-     "url": "https://misionescuatro.com/politica/diputados-convirtio-en-ley-el-presupuesto-2027-con-el-aumento-a-las-universidades/"
-    },
-    {
-     "titulo": "En cadena nacional, Javier Milei agradeció a los argentinos por “soportar 18 meses difíciles” y prometió crecimiento para 2027",
-     "medio": "Misiones Cuatro",
-     "fecha": "23/12/2026",
-     "url": "https://misionescuatro.com/politica/en-cadena-nacional-javier-milei-agradecio-a-los-argentinos-por-soportar-18-meses-dificiles-y-prometio-crecimiento-para-2027/"
-    },
-    {
-     "titulo": "Santo Tomé puso en marcha el Carnaval 2027 y definió el orden de salida de las comparsas",
-     "medio": "El Territorio",
-     "fecha": "23/12/2026",
-     "url": "https://www.elterritorio.com.ar/noticias/2026/12/23/935176-santo-tome-puso-en-marcha-el-carnaval-2027-y-definio-el-orden-de-salida-de-las-comparsas"
-    }
-   ],
-   "imagen": []
-  },
-  "Neuquén": {
-   "top3": [
-    {
-     "titulo": "Neuquén impulsa un nuevo desarrollo en Vaca Muerta con inversiones por más de 23.000 millones de dólares",
-     "medio": "Prensa oficial de Neuquén",
-     "fecha": "23/12/2026",
-     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/23/269470-neuquen-impulsa-un-nuevo-desarrollo-en-vaca-muerta-con-inversiones-por-mas-de-23000-millones-de-dolares",
-     "tag": "También en Noticias NQN, Neuquén al Instante"
-    },
-    {
-     "titulo": "Un proyecto de GeoPark con participación de GyP obtuvo aprobación del RIGI",
-     "medio": "Prensa oficial de Neuquén",
-     "fecha": "23/12/2026",
-     "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/23/269509-un-proyecto-de-geopark-con-participacion-de-gyp-obtuvo-aprobacion-del-rigi"
-    },
-    {
-     "titulo": "Santiago Rostan apunta al top 20 en el Dakar 2027 y se prepara para representar a Neuquén",
-     "medio": "Noticias NQN",
-     "fecha": "23/12/2026",
-     "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/23/365926-santiago-rostan-apunta-al-top-20-en-el-dakar-2027-y-se-prepara-para-representar-a-neuquen"
+     "fecha": "25/12/2026",
+     "url": "https://nuevarioja.com.ar/politica/milei-paso-la-nochebuena-y-celebrara-navidad-en-olivos-sin-actos-ni-agenda-oficial.htm"
     }
    ],
    "imagen": []
@@ -392,24 +84,18 @@
   "Río Negro": {
    "top3": [
     {
-     "titulo": "¡Quiero vale cuatro! Patricia Bullrich agitó la interna libertaria con un provocador video hacia 2027",
+     "titulo": "Paso a paso para hacer una sangría sin alcohol para las Fiestas: queda riquísima",
      "medio": "AN Roca",
-     "fecha": "23/12/2026",
-     "url": "https://www.anroca.com.ar/noticias/2026/12/23/238465-quiero-vale-cuatro-patricia-bullrich-agito-la-interna-libertaria-con-un-provocador-video-hacia-2027",
+     "fecha": "25/12/2026",
+     "url": "https://www.anroca.com.ar/noticias/2026/12/25/238715-paso-a-paso-para-hacer-una-sangria-sin-alcohol-para-las-fiestas-queda-riquisima",
      "tag": "También en Noticias Net"
     },
     {
-     "titulo": "Viedma palpita la Fiesta Nacional del Río 2027: fechas confirmadas y Regata",
-     "medio": "Prensa oficial de Río Negro",
-     "fecha": "23/12/2026",
-     "url": "https://prensa.rionegro.gov.ar/articulo/63663/viedma-palpita-la-fiesta-nacional-del-rio-2027-fechas-confirmadas-y-regata"
-    },
-    {
-     "titulo": "La 32° edición del Pan Dulce Solidario llegará a miles de hogares rionegrinos",
+     "titulo": "Cuál es el poderoso significado de la última luna llena en Cáncer del año",
      "medio": "AN Roca",
-     "fecha": "23/12/2026",
-     "url": "https://www.anroca.com.ar/noticias/2026/12/23/238420-la-32-edicion-del-pan-dulce-solidario-llegara-a-miles-de-hogares-rionegrinos",
-     "tag": "También en LCR, Noticias Net"
+     "fecha": "25/12/2026",
+     "url": "https://www.anroca.com.ar/noticias/2026/12/25/238733-cual-es-el-poderoso-significado-de-la-ultima-luna-llena-en-cancer-del-ano",
+     "tag": "También en Noticias Net"
     }
    ],
    "imagen": []
@@ -417,70 +103,16 @@
   "Salta": {
    "top3": [
     {
-     "titulo": "La Corte le puso un freno a la reelección eterna de Insfrán",
-     "medio": "El Tribuno",
-     "fecha": "23/12/2026",
-     "url": "https://www.eltribuno.com/nacionales/2026-12-23-0-0-0-la-corte-le-puso-un-freno-a-la-reeleccion-eterna-de-insfran",
-     "tag": "También en Infobae"
+     "titulo": "Con la conectividad aérea como eje, el INPROTUR Salta proyectó su agenda de promoción para 2027",
+     "medio": "Prensa oficial de Salta",
+     "fecha": "25/12/2026",
+     "url": "https://www.salta.gob.ar/prensa/noticias/con-la-conectividad-aerea-como-eje-el-inprotur-salta-proyecto-su-agenda-de-promocion-para-2027-111741"
     },
     {
-     "titulo": "Presupuesto 2027: ADIUNSa cuestionó los fondos para las universidades y puso en duda su cumplimiento",
-     "medio": "Informate Salta",
-     "fecha": "23/12/2026",
-     "url": "https://informatesalta.com.ar/educacion/presupuesto-2027--adiunsa-cuestiono-los-fondos-para-las-universidades-y-puso-en-duda-su-cumplimiento_a6b2adedde3dc44542efe5b16"
-    },
-    {
-     "titulo": "El fallo sobre el gobernador de Formosa, Gildo Insfrán, despeja dudas sobre la reelección de Sáenz",
-     "medio": "Nuevo Diario de Salta",
-     "fecha": "23/12/2026",
-     "url": "https://nuevodiariodesalta.com.ar/el-fallo-sobre-el-gobernador-de-formosa-gildo-insfran-despeja-dudas-sobre-la-reeleccion-de-saenz/"
-    }
-   ],
-   "imagen": []
-  },
-  "San Juan": {
-   "top3": [
-    {
-     "titulo": "Milei firmó el decreto de la designación de Gassull y solo falta definir la fecha para que asuma como juez federal de San Juan",
-     "medio": "0264 Noticias",
-     "fecha": "23/12/2026",
-     "url": "https://www.0264noticias.com.ar/noticias/2026/12/23/121879-milei-firmo-el-decreto-de-la-designacion-de-gassull-y-solo-falta-definir-la-fecha-para-que-asuma-como-juez-federal-de-san-juan"
-    },
-    {
-     "titulo": "Rivadavia: el peronismo perfila nombres para 2027",
-     "medio": "El Zonda",
-     "fecha": "23/12/2026",
-     "url": "https://www.diarioelzondasj.com.ar/politica/rivadavia-el-peronismo-perfila-nombres-para-2027"
-    },
-    {
-     "titulo": "De Sanctis: \"A mí no me van a jubilar\", afirmó el ministro de la Corte y tiró un bombazo sobre las fechas Por Fernando Ortiz",
-     "medio": "Diario de Cuyo",
-     "fecha": "23/12/2026",
-     "url": "https://www.diariodecuyo.com.ar/politica/de-sanctis-a-mi-no-me-van-jubilar-afirmo-el-ministro-la-corte-y-tiro-un-bombazo-las-fechas-n6591855"
-    }
-   ],
-   "imagen": [
-    {
-     "titulo": "\"Quiero vale cuatro\": Patricia Bullrich publicó un video jugando al truco y agitó una posible candidatura en 2027 Por Redacción Diario de Cuyo",
-     "medio": "Diario de Cuyo",
-     "fecha": "23/12/2026",
-     "url": "https://www.diariodecuyo.com.ar/politica/quiero-vale-cuatro-patricia-bullrich-publico-un-video-jugando-al-truco-y-agito-una-posible-candidatura-2027-n6591889"
-    }
-   ]
-  },
-  "San Luis": {
-   "top3": [
-    {
-     "titulo": "Servicio Penitenciario: 790 internos accedieron a educación y formación en oficios",
-     "medio": "Prensa oficial de San Luis",
-     "fecha": "23/12/2026",
-     "url": "https://agenciasanluis.com/2026/12/23/1246461-servicio-penitenciario-790-internos-accedieron-a-educacion-y-formacion-en-oficios/"
-    },
-    {
-     "titulo": "El Valle del Conlara mantendrá su conexión aérea con Buenos Aires durante enero",
-     "medio": "Prensa oficial de San Luis",
-     "fecha": "23/12/2026",
-     "url": "https://agenciasanluis.com/2026/12/23/1246438-el-valle-del-conlara-mantendra-su-conexion-aerea-con-buenos-aires-durante-enero/"
+     "titulo": "Modernización cerró la ronda de consultas por la reforma de la Ley de Procedimientos Administrativos",
+     "medio": "Prensa oficial de Salta",
+     "fecha": "25/12/2026",
+     "url": "https://www.salta.gob.ar/prensa/noticias/modernizacion-cerro-la-ronda-de-consultas-por-la-reforma-de-la-ley-de-procedimientos-administrativos-111734"
     }
    ],
    "imagen": []
@@ -488,131 +120,37 @@
   "Santa Cruz": {
    "top3": [
     {
-     "titulo": "Compartir Reemplaza a la Ley de Lemas. Vidal vetó las PASO y los debates obligatorios y promulgó parcialmente el nuevo Código Electoral",
+     "titulo": "Compartir Reunión con el gobernador. Gardonio destacó el respaldo de Vidal: \"Siempre hemos tenido un muy buen diálogo\"",
      "medio": "Winfo",
-     "fecha": "23/12/2026",
-     "url": "https://winfo.ar/politica/2026/12/vidal-veto-las-paso-y-los-debates-obligatorios-y-promulgo-parcialmente-el-nuevo-codigo-electoral"
+     "fecha": "25/12/2026",
+     "url": "https://winfo.ar/politica/2026/12/gardonio-destaco-el-respaldo-de-vidal-siempre-hemos-tenido-un-muy-buen-dialogo",
+     "tag": "También en La Opinión Austral, Tiempo Sur y 1 más"
     },
     {
-     "titulo": "Código Electoral Pedro Muñoz: “Voy a sostener mi posición respecto a las PASO”",
-     "medio": "Tiempo Sur",
-     "fecha": "23/12/2026",
-     "url": "https://www.tiemposur.com.ar/politica/pedro-munoz-voy-a-sostener-mi-posicion-respecto-a-la-necesidad-de-la-paso"
-    },
-    {
-     "titulo": "El Presupuesto Municipal 2027 supera los $180.758 millones",
-     "medio": "Mediatíca",
-     "fecha": "23/12/2026",
-     "url": "https://www.mediaticadigital.com.ar/nota/39968-el-presupuesto-municipal-2027-supera-los-180-758-millones/"
+     "titulo": "Compartir Intendente de Puerto Deseado. Juan Pirri Martínez destacó la importancia de la Ley de Financiamiento: \"si se aclaran algunos puntos podemos avanzar sin problemas\"",
+     "medio": "Winfo",
+     "fecha": "25/12/2026",
+     "url": "https://winfo.ar/politica/2026/12/juan-pirri-martinez-destaco-la-importancia-de-la-ley-de-financiamiento-si-se-aclaran-algunos-puntos-podemos-avanzar-sin-problemas"
     }
    ],
    "imagen": []
-  },
-  "Santa Fe": {
-   "top3": [
-    {
-     "titulo": "¿Va por la reelección? Pullaro habló de su candidatura y sorprendió con su respuesta",
-     "medio": "Rosario3",
-     "fecha": "23/12/2026",
-     "url": "https://www.rosario3.com/politica/va-por-la-reeleccion-pullaro-hablo-de-su-candidatura-y-sorprendio-con-su-respuesta-20261223-0008.html"
-    },
-    {
-     "titulo": "¿Pullaro va por la reelección?: qué dijo el gobernador sobre una nueva candidatura en Santa Fe",
-     "medio": "UNO - SF",
-     "fecha": "23/12/2026",
-     "url": "https://www.unosantafe.com.ar/santa-fe/pullaro-va-la-reeleccion-que-dijo-el-gobernador-una-nueva-candidatura-santa-fe-n10299120.html"
-    },
-    {
-     "titulo": "Milei recibe a Pedro Rosemblat en Casa Rosada: la sátira de Gelatina y cómo ver la nota en vivo",
-     "medio": "Rosario3",
-     "fecha": "23/12/2026",
-     "url": "https://www.rosario3.com/politica/milei-recibe-a-pedro-rosemblat-en-casa-rosada-la-satira-de-gelatina-y-como-ver-la-nota-en-vivo-20261223-0014.html",
-     "tag": "También en UNO - SF"
-    }
-   ],
-   "imagen": [
-    {
-     "titulo": "LAS IMÁGENES Rayos y truenos en Santa Fe: los videos de la tormenta que sorprendió durante la madrugada",
-     "medio": "Aire",
-     "fecha": "23/12/2026",
-     "url": "https://www.airedesantafe.com.ar/santa-fe/rayos-y-truenos-santa-fe-los-videos-la-tormenta-que-sorprendio-la-madrugada-n681102"
-    }
-   ]
   },
   "Santiago del Estero": {
    "top3": [
     {
-     "titulo": "El Gobierno volvió a postergar el aumento de los impuestos a los combustibles: regirá desde febrero de 2027",
-     "medio": "Info del Estero",
-     "fecha": "23/12/2026",
-     "url": "https://infodelestero.com/2026/12/23/el-gobierno-volvio-a-postergar-el-aumento-de-los-impuestos-a-los-combustibles-regira-desde",
-     "tag": "También en Diario Panorama"
-    },
-    {
-     "titulo": "El tiempo en Santiago del Estero para este miércoles 23 de diciembre de 2026: calor extremo, una máxima de 40 °C y posibles tormentas",
-     "medio": "Diario Panorama",
-     "fecha": "23/12/2026",
-     "url": "https://www.diariopanorama.com/noticia/577175/tiempo-santiago-estero-para-este-miercoles-23-diciembre-2026-calor-extremo-maxima-40-c-posibles-tormentas",
-     "tag": "También en Info del Estero, El Liberal"
-    },
-    {
-     "titulo": "Javier Milei designó a tres nuevos jueces y a una Defensora Pública Oficial",
+     "titulo": "Mauricio Macri respaldó el rumbo de Milei, pero advirtió que el PRO marcará lo que haya que corregir",
      "medio": "El Liberal",
-     "fecha": "23/12/2026",
-     "url": "https://www.elliberal.com.ar/nota/101991/2026/12/javier-milei-designo-a-tres-nuevos-jueces-y-a-una-defensora-publica-oficial"
-    }
-   ],
-   "imagen": [
+     "fecha": "25/12/2026",
+     "url": "https://www.elliberal.com.ar/nota/102174/2026/12/mauricio-macri-respaldo-el-rumbo-de-milei-pero-advirtio-que-el-pro-marcara-lo-que-haya-que-corregir"
+    },
     {
-     "titulo": "“Nos vemos en 2027”: Bullrich publicó un video jugando al truco y reavivó las versiones sobre su candidatura",
-     "medio": "Diario Panorama",
-     "fecha": "23/12/2026",
-     "url": "https://www.diariopanorama.com/noticia/577207/nos-vemos-2027-bullrich-publico-video-jugando-al-truco-reavivo-versiones-sobre-candidatura"
-    }
-   ]
-  },
-  "Tierra del Fuego": {
-   "top3": [
-    {
-     "titulo": "Diputados convirtió en ley el Presupuesto 2027",
-     "medio": "El Diario del Fin del Mundo",
-     "fecha": "23/12/2026",
-     "url": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/23/119231-diputados-convirtio-en-ley-el-presupuesto-2027"
+     "titulo": "No Te Va Gustar se suma a la grilla del Termas Rock 2027 en Santiago del Estero",
+     "medio": "El Liberal",
+     "fecha": "25/12/2026",
+     "url": "https://www.elliberal.com.ar/nota/102132/2026/12/no-te-va-gustar-se-suma-a-la-grilla-del-termas-rock-2027-en-santiago-del-estero"
     }
    ],
    "imagen": []
-  },
-  "Tucumán": {
-   "top3": [
-    {
-     "titulo": "Javier Milei y Pedro Rosemblat tendrán una entrevista mano a mano en Casa Rosada: a qué hora es y cómo verla en vivo",
-     "medio": "La Gaceta - Tucumán",
-     "fecha": "23/12/2026",
-     "url": "https://www.lagaceta.com.ar/nota/1168161/politica/javier-milei-pedro-rosemblat-tendran-entrevista-mano-mano-casa-rosada-hora-como-verla-vivo.html",
-     "tag": "También en Contexto"
-    },
-    {
-     "titulo": "\"Un peligroso precedente para el federalismo\": Insfrán cuestionó a la Corte Suprema tras el fallo que lo deja sin reelección",
-     "medio": "La Gaceta - Tucumán",
-     "fecha": "23/12/2026",
-     "url": "https://www.lagaceta.com.ar/nota/1168141/politica/peligroso-precedente-para-federalismo-insfran-cuestiono-corte-suprema-tras-fallo-lo-deja-sin-reeleccion.html",
-     "tag": "También en Contexto"
-    },
-    {
-     "titulo": "Coletazos del freno de la Corte a Insfrán: cómo impacta en el camino a la reelección de Jaldo y Sáenz",
-     "medio": "Infobae",
-     "fecha": "23/12/2026",
-     "url": "https://www.infobae.com/politica/2026/12/23/coletazos-del-freno-de-la-corte-a-insfran-como-impacta-en-el-camino-a-la-reeleccion-de-jaldo-y-saenz/"
-    }
-   ],
-   "imagen": [
-    {
-     "titulo": "Bullrich jugó al truco en un video y alimentó las versiones de una candidatura: “Nos vemos en 2027”",
-     "medio": "Los Primeros",
-     "fecha": "23/12/2026",
-     "url": "https://www.losprimeros.tv/general/bullrich-jugo-al-truco-en-un-video-y-alimento-las-versiones-de-una-candidatura---nos-vemos-en-2027--_a6b2bd544e3dc44542e0ef591"
-    }
-   ]
   }
  },
  "fuentes_no_accesibles": [
@@ -621,25 +159,31 @@
   "https://www.hcdiputados-ba.gov.ar/",
   "https://www.diputadosalta.gob.ar/",
   "http://www.legislaturasconectadas.gob.ar/Noticias/global/3",
-  "https://prensa.cba.gov.ar/",
+  "https://prensa.rionegro.gov.ar/",
   "https://www.santafe.gov.ar/noticias",
   "https://www.tucuman.gob.ar/noticias/",
   "https://www.utdt.edu/ver_contenido.php?id_contenido=1439&id_item_menu=2964",
+  "https://eltermometroweb.com/",
   "https://grupolaprovincia.com/",
   "https://www.elesquiu.com/",
   "https://www.diariochaco.com/",
   "https://www.diarionorte.com/",
   "https://lmdiario.com.ar/",
   "https://www.elcomercial.com.ar/",
+  "https://www.lapampanoticias.com.ar/",
   "https://www.elindependiente.com.ar/",
   "https://www.fenix951.com.ar/",
+  "https://riojavirtual.com.ar/",
   "https://www.mdzol.com/mendoza",
   "https://lavozdemisiones.com/",
   "https://www.minutoneuquen.com/",
+  "https://www.cuarto.com.ar/",
   "https://elexpresodesalta.com.ar/",
   "https://www.quepasasalta.com.ar/",
   "https://todosalta.com/",
   "https://elchorrillero.com/",
+  "https://lagacetadigital.com.ar/",
+  "https://sanluis24.com.ar/",
   "https://elmediadortv.com.ar/",
   "https://www.opisantacruz.com.ar/",
   "https://www.ellitoral.com/",
