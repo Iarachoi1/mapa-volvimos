@@ -1,5 +1,5 @@
 {
- "actualizado": "25/12 13:57",
+ "actualizado": "25/12 18:49",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,14 +9,8 @@
    "temas": []
   },
   {
-   "tema": "Milei",
-   "url": "https://x.com/search?q=Milei",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "papa noel",
-   "url": "https://x.com/search?q=papa%20noel",
+   "tema": "Christmas",
+   "url": "https://x.com/search?q=Christmas",
    "relevante": false,
    "temas": []
   },
@@ -27,8 +21,8 @@
    "temas": []
   },
   {
-   "tema": "Lali",
-   "url": "https://x.com/search?q=Lali",
+   "tema": "Noel",
+   "url": "https://x.com/search?q=Noel",
    "relevante": false,
    "temas": []
   },
@@ -39,20 +33,20 @@
    "temas": []
   },
   {
-   "tema": "Pedrito",
-   "url": "https://x.com/search?q=Pedrito",
+   "tema": "Milei",
+   "url": "https://x.com/search?q=Milei",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Snape",
+   "url": "https://x.com/search?q=Snape",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rosemblat",
-   "url": "https://x.com/search?q=Rosemblat",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Coldplay",
-   "url": "https://x.com/search?q=Coldplay",
+   "tema": "Lali",
+   "url": "https://x.com/search?q=Lali",
    "relevante": false,
    "temas": []
   },
@@ -63,20 +57,8 @@
    "temas": []
   },
   {
-   "tema": "#navidadentn",
-   "url": "https://x.com/search?q=%23navidadentn",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Snape",
-   "url": "https://x.com/search?q=Snape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Libra",
-   "url": "https://x.com/search?q=Libra",
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
    "relevante": false,
    "temas": []
   },
@@ -87,8 +69,20 @@
    "temas": []
   },
   {
-   "tema": "Adobo",
-   "url": "https://x.com/search?q=Adobo",
+   "tema": "Rosemblat",
+   "url": "https://x.com/search?q=Rosemblat",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Di Cesare",
+   "url": "https://x.com/search?q=Di%20Cesare",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Coldplay",
+   "url": "https://x.com/search?q=Coldplay",
    "relevante": false,
    "temas": []
   },
@@ -99,118 +93,124 @@
    "temas": []
   },
   {
+   "tema": "Libra",
+   "url": "https://x.com/search?q=Libra",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Neville",
+   "url": "https://x.com/search?q=Neville",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Olimpia",
+   "url": "https://x.com/search?q=Olimpia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "La Navidad",
+   "url": "https://x.com/search?q=La%20Navidad",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "PerÃ³n",
    "url": "https://x.com/search?q=Per%C3%83%C2%B3n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Fino",
-   "url": "https://x.com/search?q=Fino",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Peter 1",
-   "url": "https://x.com/search?q=Peter%201",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "LeÃ³n XIV",
-   "url": "https://x.com/search?q=Le%C3%83%C2%B3n%20XIV",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima bahia blanca",
-   "busquedas": "100+",
-   "nota": "El pronóstico: cómo estará el tiempo este martes en la ciudad",
-   "nota_url": "https://www.lanueva.com/nota/2026-12-21-16-27-0-el-pronostico-como-estara-el-tiempo-este-martes-en-la-ciudad",
-   "medio": "La Nueva Provincia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clorinda",
+   "tema": "knicks contra spurs",
    "busquedas": "200+",
-   "nota": "Clorinda, bajo el agua: crecida récord, comercios tapiados, vecinos evacuados y el llanto de un taxista",
-   "nota_url": "https://www.eltrecetv.com.ar/videos/arriba-argentinos/2026/12/24/clorinda-bajo-el-agua-crecida-record-comercios-tapiados-vecinos-evacuados-y-el-llanto-de-un-taxista/",
-   "medio": "eltrecetv",
+   "nota": "La versión Disney del partido navideño de la NBA",
+   "nota_url": "https://www.ole.com.ar/basquet/version-disney-partido-navideno-nba_3_VJnITFWUX4.html",
+   "medio": "Olé",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "epic games store",
+   "tema": "misil",
    "busquedas": "100+",
-   "nota": "Epic Games Store Giving Away 30 Hour RPG Completely Free of Charge",
-   "nota_url": "https://gamerant.com/epic-games-store-free-games-list-december-2026-sea-of-stars-egs/",
-   "medio": "GameRant",
+   "nota": "Finlandia identificó que el objeto derribado en su territorio como un posible misil de crucero ruso Kh-101",
+   "nota_url": "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "minería",
-   "busquedas": "100+",
-   "nota": "El interior gana protagonismo en la economía argentina, aunque el agro todavía enfrenta desafíos de competitiv",
-   "nota_url": "https://www.revistachacra.com.ar/actualidad/el-interior-gana-protagonismo-en-la-economia-argentina-aunque-el-agro-todavia-enfrenta-desafios-de-competitividad/",
-   "medio": "Revista Chacra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima moreno",
+   "tema": "lakers - 76ers",
    "busquedas": "200+",
-   "nota": "Clima en Moreno hoy: cuál es el pronóstico del tiempo para el 25 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/moreno/clima-en-moreno-hoy-cual-es-el-pronostico-del-tiempo-para-el-25-de-diciembre-de-2026-nid24122026/",
-   "medio": "La Nación",
+   "nota": "How to watch 76ers vs. Lakers: TV channel and streaming options for December 25 - The Athletic",
+   "nota_url": "https://www.nytimes.com/athletic/7888197/2026/12/25/76ers-vs-lakers-stream-how-to-watch-dec-25/",
+   "medio": "The New York Times",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "knicks - spurs",
-   "busquedas": "500+",
-   "nota": "It’s time for Basketball: San Antonio Spurs at New York Knicks",
-   "nota_url": "https://www.poundingtherock.com/spurs-discussion-threads/112678/its-time-for-basketball-san-antonio-spurs-at-new-york-knicks",
-   "medio": "Pounding The Rock",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "club social y deportivo madryn",
+   "tema": "juez",
    "busquedas": "200+",
-   "nota": "\"Volver a intentarlo está en la esencia del pueblo de Colón y también en la mía\"",
-   "nota_url": "https://www.unosantafe.com.ar/colon/volver-intentarlo-esta-la-esencia-del-pueblo-colon-y-tambien-la-mia-n10299373.html",
-   "medio": "Diario Uno Santa Fe",
+   "nota": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso de liquidación",
+   "nota_url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
+   "medio": "Perfil",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima necochea",
+   "tema": "pauny",
+   "busquedas": "200+",
+   "nota": "Pauny vendió un tractor y abonó parte de la deuda salarial a 417 trabajadores",
+   "nota_url": "https://www.radiocanal.com.ar/noticia/pauny-vendio-un-tractor-y-abono-parte-de-la-deuda-salarial-a-417-trabajadores-188203",
+   "medio": "Radiocanal",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "barra brava independiente",
+   "busquedas": "200+",
+   "nota": "Detuvieron a Mario Nadalich, jefe de la barra de Independiente: de qué se lo acusa y cómo queda la interna",
+   "nota_url": "https://442.perfil.com/noticias/futbol/detuvieron-a-mario-nadalich-jefe-de-la-barra-de-independiente-de-que-se-lo-acusa-y-como-queda-la-interna.phtml",
+   "medio": "Perfil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "soledad aquino",
+   "busquedas": "200+",
+   "nota": "Marcelo Tinelli festejó Navidad con Soledad Aquino y sus hijas Micaela y Candelaria: \"Después de 30 años nos volvimos a encontrar los 4 solos\"",
+   "nota_url": "https://www.losandes.com.ar/espectaculos/marcelo-tinelli-festejo-navidad-soledad-aquino-y-sus-hijas-micaela-y-candelaria-despues-30-anos-nos-volvimos-encontrar-los-4-solos-n6019219",
+   "medio": "Los Andes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "agustín ruberto",
    "busquedas": "100+",
-   "nota": "Comenzó el verano: qué clima se espera para Necochea durante la temporada",
-   "nota_url": "https://elecos.com.ar/comenzo-el-verano-que-clima-se-espera-para-necochea-durante-la-temporada",
-   "medio": "Ecos Diarios Necochea",
+   "nota": "Ponzio festeja: el \"refuerzo\" poco recordado por los hinchas que tendrá a disposición en 2027",
+   "nota_url": "https://www.dobleamarilla.com.ar/liga-/ponzio-festeja--el--refuerzo--poco-recordado-por-los-hinchas-que-tendra-a-disposicion-en-2027_a6b2cd36b68b690d177ec004d",
+   "medio": "Doble Amarilla",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pity alvarez",
+   "tema": "netflix",
    "busquedas": "500+",
-   "nota": "Internaron de urgencia al Pity Álvarez tras sufrir una descompensación",
-   "nota_url": "https://www.lanacion.com.ar/espectaculos/personajes/internaron-de-urgencia-al-pity-alvarez-tras-sufrir-una-descompensacion-nid25122026/",
-   "medio": "La Nación",
+   "nota": "Netflix has the cure for your Dead Week",
+   "nota_url": "https://www.themanual.com/culture/netflix-has-the-cure-for-your-dead-week/",
+   "medio": "The Manual",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "booking",
+   "tema": "airbnb",
    "busquedas": "500+",
-   "nota": "BJP Workers Protest Outside Minister K Muraleedharan's Residence In Thiruvananthapuram | Videos",
-   "nota_url": "https://www.hindustantimes.com/videos/bjp-workers-protest-outside-minister-k-muraleedharans-residence-in-thiruvananthapuram-101798207929854.html",
-   "medio": "Hindustan Times",
+   "nota": "Landlord of Old Montreal building where fatal fire took place sues Airbnb, tenant for $22.5M",
+   "nota_url": "https://www.cbc.ca/news/canada/montreal/old-montreal-fire-lawsuit-9.7474064",
+   "medio": "CBC",
    "relevante": false,
    "temas": []
   }
