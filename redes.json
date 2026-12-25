@@ -1,5 +1,5 @@
 {
- "actualizado": "24/12 18:45",
+ "actualizado": "24/12 23:01",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,26 +15,8 @@
    "temas": []
   },
   {
-   "tema": "#ElProgramaDeLavecchia",
-   "url": "https://x.com/search?q=%23ElProgramaDeLavecchia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Nochebuena",
-   "url": "https://x.com/search?q=Nochebuena",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Noel",
-   "url": "https://x.com/search?q=Noel",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Felices Fiestas",
-   "url": "https://x.com/search?q=Felices%20Fiestas",
+   "tema": "papa noel",
+   "url": "https://x.com/search?q=papa%20noel",
    "relevante": false,
    "temas": []
   },
@@ -45,44 +27,44 @@
    "temas": []
   },
   {
-   "tema": "Inglaterra",
-   "url": "https://x.com/search?q=Inglaterra",
+   "tema": "Paredes",
+   "url": "https://x.com/search?q=Paredes",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Esteban",
-   "url": "https://x.com/search?q=Esteban",
+   "tema": "Faustino",
+   "url": "https://x.com/search?q=Faustino",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#COERSelcaDay",
-   "url": "https://x.com/search?q=%23COERSelcaDay",
+   "tema": "Lavecchia",
+   "url": "https://x.com/search?q=Lavecchia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Stray Kids",
-   "url": "https://x.com/search?q=Stray%20Kids",
+   "tema": "Asado",
+   "url": "https://x.com/search?q=Asado",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "BelÃ©n",
-   "url": "https://x.com/search?q=Bel%C3%83%C2%A9n",
+   "tema": "Oliver",
+   "url": "https://x.com/search?q=Oliver",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Muchas Felicidades",
-   "url": "https://x.com/search?q=Muchas%20Felicidades",
+   "tema": "Grinch",
+   "url": "https://x.com/search?q=Grinch",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Santa",
-   "url": "https://x.com/search?q=Santa",
+   "tema": "Que Dios",
+   "url": "https://x.com/search?q=Que%20Dios",
    "relevante": false,
    "temas": []
   },
@@ -93,14 +75,20 @@
    "temas": []
   },
   {
-   "tema": "$LIBRA",
-   "url": "https://x.com/search?q=%24LIBRA",
+   "tema": "Fernet",
+   "url": "https://x.com/search?q=Fernet",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Tinelli",
-   "url": "https://x.com/search?q=Tinelli",
+   "tema": "Lautaro",
+   "url": "https://x.com/search?q=Lautaro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Vitel",
+   "url": "https://x.com/search?q=Vitel",
    "relevante": false,
    "temas": []
   },
@@ -111,106 +99,118 @@
    "temas": []
   },
   {
-   "tema": "Moria",
-   "url": "https://x.com/search?q=Moria",
+   "tema": "#COERSelcaDay",
+   "url": "https://x.com/search?q=%23COERSelcaDay",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "AÃ±o Nuevo",
-   "url": "https://x.com/search?q=A%C3%83%C2%B1o%20Nuevo",
+   "tema": "Olimpia",
+   "url": "https://x.com/search?q=Olimpia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Esteban",
+   "url": "https://x.com/search?q=Esteban",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Navidad2026",
+   "url": "https://x.com/search?q=%23Navidad2026",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "argentina",
-   "busquedas": "1000+",
-   "nota": "Chile reclamó al Gobierno argentino por un operativo de Gendarmería en Campos de Hielo Sur",
-   "nota_url": "https://www.filo.news/noticia/2026/12/24/chile-reclamo-al-gobierno-argentino-por-un-operativo-de-gendarmeria-en-campos-de-hielo-sur",
-   "medio": "Filo News",
+   "tema": "ricky martin",
+   "busquedas": "100+",
+   "nota": "Ricky Martin cumple 55 años en Navidad: cuatro décadas de música, éxitos y ritmo latino",
+   "nota_url": "https://www.eluniverso.com/entretenimiento/gente/ricky-martin-cumple-55-anos-en-navidad-cuatro-decadas-de-musica-exitos-y-ritmo-latino-nota/",
+   "medio": "El Universo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "bruce willis",
+   "busquedas": "200+",
+   "nota": "Emma Heming Willis Reveals Bruce Willis Lost Iconic Die Hard Line",
+   "nota_url": "https://cwibc.co.id/en/bruce-willis-dementia-die-hard-line",
+   "medio": "cwibc.co.id",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "brad pitt",
+   "busquedas": "100+",
+   "nota": "‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film?",
+   "nota_url": "https://www.yahoo.com/entertainment/movies/articles/heart-beast-ending-explained-does-220000230.html",
+   "medio": "Yahoo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "luna llena",
+   "busquedas": "500+",
+   "nota": "La última superluna de 2026: a qué hora se puede ver hoy en la Argentina",
+   "nota_url": "https://www.infobae.com/america/ciencia-america/2026/12/23/la-ultima-superluna-de-2026-a-que-hora-se-puede-ver-hoy-en-la-argentina/",
+   "medio": "Infobae",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "sensación térmica",
+   "busquedas": "5000+",
+   "nota": "Tras un miércoles infernal, Tucumán se mantiene bajo doble alerta meteorológica este jueves",
+   "nota_url": "https://www.eltucumano.com/noticia/libre/329813/tras-un-miercoles-infernal-tucuman-se-mantiene-bajo-doble-alerta-meteorologica-este-jueves",
+   "medio": "el tucumano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "tiempo en salta",
+   "busquedas": "100+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "el tiempo en san miguel de tucumán",
+   "busquedas": "200+",
+   "nota": "Clima en San Miguel de Tucumán hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/tucuman/clima-en-san-miguel-de-tucuman-hoy-cual-es-el-pronostico-del-tiempo-para-el-24-de-diciembre-de-2026-nid23122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "reino unido",
+   "busquedas": "200+",
+   "nota": "El primer ministro británico les envió un mensaje a los kelpers por Navidad: “Las islas seguirán siendo inglesas mientras ustedes quieran\"",
+   "nota_url": "https://tn.com.ar/internacional/2026/12/24/el-primer-ministro-britanico-les-envio-un-mensaje-a-los-kelpers-las-islas-seguiran-siendo-inglesas-mientras-ustedes-quieran/",
+   "medio": "TN",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "matías biscay",
-   "busquedas": "200+",
-   "nota": "Cuerpo técnico de Huracán: Matías Biscay se lleva cuatro integrantes de River y suma a Rodrigo Mora",
-   "nota_url": "https://www.losandes.com.ar/deportes/cuerpo-tecnico-huracan-matias-biscay-se-lleva-cuatro-integrantes-river-y-suma-rodrigo-mora-n6019135",
-   "medio": "Los Andes",
+   "tema": "clima para amanhã",
+   "busquedas": "100+",
+   "nota": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta quinta-feira",
+   "nota_url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-quinta-feira,807b3485ee7702c51f70d38ebd29a357wh8ek6ha.html",
+   "medio": "Terra",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "christian horner",
+   "tema": "clima salta",
    "busquedas": "500+",
-   "nota": "El bombazo que prepara Ferrari: inició contactos con un histórico de Red Bull en la Fórmula 1",
-   "nota_url": "https://www.tycsports.com/automovilismo/ferrari-mueve-fichas-y-apunta-a-horner-vasseur-formula-1-red-bull-id776086.html",
-   "medio": "TyC Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fabricio bustos",
-   "busquedas": "200+",
-   "nota": "A meses de su salida de River, Bustos sufrió un nuevo revés para su carrera",
-   "nota_url": "https://soydelmillo.com/mercado-de-pases/2026/12/24/meses-salida-river-bustos-sufrio-nuevo-reves-carrera/",
-   "medio": "Soy del Millo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "premios olimpia",
-   "busquedas": "200+",
-   "nota": "“Fue premeditado”: la dura acusación del presidente de la FADA por el escándalo en los Olimpia",
-   "nota_url": "https://www.lanueva.com/nota/2026-12-24-17-8-0-fue-premeditado-la-dura-acusacion-del-presidente-de-la-fada-por-el-escandalo-en-los-olimpia",
-   "medio": "La Nueva Provincia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "jake paul",
-   "busquedas": "100+",
-   "nota": "Licensable picture: Pope Leo celebrates Mass in St. Peter's Basilica at the Vatican",
-   "nota_url": "https://www.reutersconnect.com/item/pope-leo-celebrates-mass-in-st-peters-basilica-at-the-vatican/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktFUEFJSzRKMw",
-   "medio": "Reuters Connect",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela matutina",
-   "busquedas": "100+",
-   "nota": "Resultados de la Quiniela de Catamarca hoy “La Primera”: sábado 19 de diciembre",
-   "nota_url": "https://inforama.com.ar/servicios/2026/12/19/resultados-de-la-quiniela-de-catamarca-hoy-la-primera-sabado-19-de-diciembre/",
-   "medio": "Diario Inforama - Catamarca",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "vehículo",
-   "busquedas": "2000+",
-   "nota": "Un auto con pirotecnia provoca cinco heridos al explotar en el norte de Ciudad de México",
-   "nota_url": "https://elpais.com/mexico/2026-12-23/un-auto-con-pirotecnia-provoca-heridos-al-explotar-en-el-norte-de-ciudad-de-mexico.html",
-   "medio": "EL PAÍS",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "franco colapinto",
-   "busquedas": "2000+",
-   "nota": "Colapinto manejó un TC en San Nicolás y no pudo ocultar su felicidad: \"¡Al fin!\"",
-   "nota_url": "https://www.tycsports.com/automovilismo/colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282.html",
-   "medio": "TyC Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "copa de turquía",
-   "busquedas": "100+",
-   "nota": "Vincenzo Italiano cambia 9 titulares ante el Eskişehirspor",
-   "nota_url": "https://www.tufutbolero.com/novedades/vincenzo-italiano-cambia-9-titulares-ante-el-eskisehirspor-9c41e2",
-   "medio": "Tu Futbolero",
+   "nota": "Fin de semana con tormentas aisladas y temperaturas arriba de 40 grados",
+   "nota_url": "https://fmalba.com.ar/fin-de-semana-con-tormentas-aisladas-y-temperaturas-arriba-de-40-grados/",
+   "medio": "FM Alba",
    "relevante": false,
    "temas": []
   }
