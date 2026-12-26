@@ -1,16 +1,16 @@
 {
- "actualizado": "26/12 16:51",
+ "actualizado": "26/12 20:16",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
-   "tema": "Feliz Navidad",
-   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "tema": "Harry Potter",
+   "url": "https://x.com/search?q=Harry%20Potter",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Harry Potter",
-   "url": "https://x.com/search?q=Harry%20Potter",
+   "tema": "Feliz Navidad",
+   "url": "https://x.com/search?q=Feliz%20Navidad",
    "relevante": false,
    "temas": []
   },
@@ -21,26 +21,20 @@
    "temas": []
   },
   {
-   "tema": "Christmas",
-   "url": "https://x.com/search?q=Christmas",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Snape",
    "url": "https://x.com/search?q=Snape",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Milei",
-   "url": "https://x.com/search?q=Milei",
-   "relevante": true,
+   "tema": "Donnarumma",
+   "url": "https://x.com/search?q=Donnarumma",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "Jimena BarÃ³n",
-   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
+   "tema": "Christmas",
+   "url": "https://x.com/search?q=Christmas",
    "relevante": false,
    "temas": []
   },
@@ -51,20 +45,14 @@
    "temas": []
   },
   {
+   "tema": "Jimena BarÃ³n",
+   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "EPEC",
    "url": "https://x.com/search?q=EPEC",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "JesÃºs",
-   "url": "https://x.com/search?q=Jes%C3%83%C2%BAs",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Enzo",
-   "url": "https://x.com/search?q=Enzo",
    "relevante": false,
    "temas": []
   },
@@ -75,26 +63,38 @@
    "temas": []
   },
   {
+   "tema": "Enzo",
+   "url": "https://x.com/search?q=Enzo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "JesÃºs",
+   "url": "https://x.com/search?q=Jes%C3%83%C2%BAs",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Hagrid",
    "url": "https://x.com/search?q=Hagrid",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Noel",
-   "url": "https://x.com/search?q=Noel",
+   "tema": "Doku",
+   "url": "https://x.com/search?q=Doku",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Hull City",
-   "url": "https://x.com/search?q=Hull%20City",
+   "tema": "Tartu",
+   "url": "https://x.com/search?q=Tartu",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Faustino",
-   "url": "https://x.com/search?q=Faustino",
+   "tema": "Maresca",
+   "url": "https://x.com/search?q=Maresca",
    "relevante": false,
    "temas": []
   },
@@ -105,14 +105,14 @@
    "temas": []
   },
   {
-   "tema": "Isak",
-   "url": "https://x.com/search?q=Isak",
+   "tema": "Faustino",
+   "url": "https://x.com/search?q=Faustino",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Paredes",
-   "url": "https://x.com/search?q=Paredes",
+   "tema": "Hogwarts",
+   "url": "https://x.com/search?q=Hogwarts",
    "relevante": false,
    "temas": []
   },
@@ -125,93 +125,93 @@
  ],
  "google": [
   {
-   "tema": "julio duplaa",
+   "tema": "selección de fútbol de inglaterra",
    "busquedas": "100+",
-   "nota": "Murió Julio Dupláa, el papa de Nancy: la desgarradora despedida de la actriz",
-   "nota_url": "https://radiomitre.cienradios.com/espectaculos/murio-julio-duplaa-el-papa-de-nancy-la-desgarradora-despedida-de-la-actriz/",
-   "medio": "Radio Mitre",
+   "nota": "«¡Nuestra calidad no ha bajado!»: Lammens promete salvar al Manchester United del descenso pese a ser colista",
+   "nota_url": "https://www.goal.com/es/noticias/nuestra-calidad-no-ha-bajado-lammens-promete-salvar-al-manchester-united-del-descenso-pese-a-ser-colista/bltb082cfbe6bfd9206",
+   "medio": "Goal.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "newcastle - manchester city",
-   "busquedas": "5000+",
-   "nota": "Maresca warns Man City must find consistency to catch Arsenal",
-   "nota_url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-warns-man-city-must-find-consistency-to-catch-arsenal-2026-12-26",
-   "medio": "beIN SPORTS",
+   "tema": "río dulce",
+   "busquedas": "100+",
+   "nota": "Desbordó el Canal Sur en Tucumán y preocupa el impacto que podría tener en el río Dulce",
+   "nota_url": "https://www.diariopanorama.com/noticia/577519/desbordo-canal-sur-tucuman-preocupa-impacto-podria-tener-rio-dulce",
+   "medio": "Diario Panorama",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "terremoto",
-   "busquedas": "1000+",
-   "nota": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
-   "nota_url": "https://www.infobae.com/america/agencias/2026/12/25/venezolanos-honran-en-nochebuena-a-victimas-de-los-sismos-en-devastada-region-de-la-guaira/",
-   "medio": "Infobae",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "maximiliano zalazar",
-   "busquedas": "500+",
-   "nota": "Atlético Tucumán, a un paso de sumar a un delantero de Boca que estuvo cerca de jugar en Europa",
-   "nota_url": "https://www.lagaceta.com.ar/nota/1168484/deportes/atletico-tucuman-paso-sumar-delantero-boca-estuvo-cerca-jugar-europa.html",
-   "medio": "La Gaceta",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "alberdi",
+   "tema": "ciclón",
    "busquedas": "200+",
-   "nota": "Intendente de Alberdi pide evacuar: \"No dejen para último momento\"",
-   "nota_url": "https://www.elcomercial.com.ar/59645-intendente-de-alberdi-pide-evacuar-no-dejen-para-ultimo-momento",
-   "medio": "El Comercial",
-   "relevante": true,
+   "nota": "Una “nor’easter” traerá más lluvia, nieve y viento tras la reciente tormenta de Navidad",
+   "nota_url": "https://cnnespanol.cnn.com/2026/12/26/clima-y-tiempo/noreaster-lluvia-nieve-viento-tormenta-navidad-trax",
+   "medio": "CNN en Español",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "wizards - trail blazers",
-   "busquedas": "500+",
-   "nota": "WATCH Trail Blazers vs Wizards Live Free Score Updates, Stats and NBA Play-by-Play 27 December 2026",
-   "nota_url": "https://steady.page/en/a85b65b2-c85f-4a29-92ac-ebbea3c9ee12/posts/fa4bea08-4262-45a6-893c-652b3532036c?hlu",
+   "tema": "álex arce",
+   "busquedas": "200+",
+   "nota": "Fue el goleador de la Libertadores y Vila le puso precio para River",
+   "nota_url": "https://elintransigente.com/2026/12/26/alex-arce-river-independiente-rivadavia-liga-de-quito-porcentaje-vila/",
+   "medio": "El Intransigente",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "buque de guerra",
+   "busquedas": "200+",
+   "nota": "Donald Trump fijó un plazo de dos semanas para definir una intervención militar en Cuba",
+   "nota_url": "https://www.lanueva.com/puntaalta/nota/2026-12-26-9-50-0-donald-trump-fijo-un-plazo-de-dos-semanas-para-definir-una-intervencion-militar-en-cuba",
+   "medio": "La Nueva Provincia",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "río paraguay",
+   "busquedas": "200+",
+   "nota": "Frontera de Posadas: sin demoras para vehículos particulares, persiste la extensísima fila de camiones hacia Encarnación por el cierre del paso en Clorinda - Falcón",
+   "nota_url": "https://misionesonline.net/2026/12/26/frontera-de-posadas-sin-demoras-para-vehiculos-particulares/",
+   "medio": "MisionesOnline",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "jazz - pacers",
+   "busquedas": "200+",
+   "nota": "(LIVESTREAMs!)! Utah Jazz vs Indiana Pacers Live Free NBA 26, December 2026",
+   "nota_url": "https://steady.page/en/df3dfcba-1291-47a8-9f14-c4d51b9af5b5/posts/6bf0eef0-66f7-4055-9729-369a6a763ac8",
    "medio": "Steady",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fernando iglesias",
-   "busquedas": "200+",
-   "nota": "Quién fue el primer invitado de Milei a Olivos tras la Nochebuena y de qué hablaron",
-   "nota_url": "https://www.eldia.com/politica-y-economia/quien-fue-el-primer-invitado-de-milei-a-olivos-tras-la-nochebuena-y-de-que-hablaron-politica-y-economia_1798236323",
-   "medio": "Diario El Día de La Plata",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "hija de gualberto ibarreto",
+   "tema": "macaulay culkin",
    "busquedas": "100+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
+   "nota": "Inside Macaulay Culkin's bittersweet Home Alone sequel return after family abuse, Jacko friendship and drug arrest",
+   "nota_url": "https://www.thesun.co.uk/tvandshowbiz/41319111/macaulay-culkin-home-alone-sequel-family-turmoil/",
+   "medio": "The Sun",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "estadio alberto j. armando \"la bombonera\"",
-   "busquedas": "500+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
+   "tema": "dólar hoy",
+   "busquedas": "100+",
+   "nota": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre",
+   "nota_url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-26-de-diciembre-nid26122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ministro de economía",
+   "tema": "goleador",
    "busquedas": "200+",
-   "nota": "El Gobierno eliminó 127 áreas del ministerio de Economía y ahorrará más de $5.000 millones",
-   "nota_url": "https://www.iprofesional.com/politica/473309-el-gobierno-elimino-127-areas-del-ministerio-de-economia-y-ahorrara-mas-de-5000-millones",
-   "medio": "iProfesional",
-   "relevante": true,
+   "nota": "El club que compró Messi tendrá un refuerzo argentino: viene de ser el goleador del fútbol nacional",
+   "nota_url": "https://www.lmneuquen.com/deportes/el-club-que-compro-messi-tendra-un-refuerzo-argentino-viene-ser-el-goleador-del-futbol-nacional-n1266261",
+   "medio": "Lmneuquen.com",
+   "relevante": false,
    "temas": []
   }
  ],
