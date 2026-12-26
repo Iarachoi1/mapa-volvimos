@@ -1,5 +1,5 @@
 {
- "actualizado": "26/12 05:11",
+ "actualizado": "26/12 12:26",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -27,15 +27,15 @@
    "temas": []
   },
   {
-   "tema": "Milei",
-   "url": "https://x.com/search?q=Milei",
-   "relevante": true,
+   "tema": "Cuba",
+   "url": "https://x.com/search?q=Cuba",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "Noel",
-   "url": "https://x.com/search?q=Noel",
-   "relevante": false,
+   "tema": "Milei",
+   "url": "https://x.com/search?q=Milei",
+   "relevante": true,
    "temas": []
   },
   {
@@ -45,14 +45,8 @@
    "temas": []
   },
   {
-   "tema": "Cuba",
-   "url": "https://x.com/search?q=Cuba",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Hagrid",
-   "url": "https://x.com/search?q=Hagrid",
+   "tema": "Noel",
+   "url": "https://x.com/search?q=Noel",
    "relevante": false,
    "temas": []
   },
@@ -69,8 +63,32 @@
    "temas": []
   },
   {
+   "tema": "valu cervantes",
+   "url": "https://x.com/search?q=valu%20cervantes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hagrid",
+   "url": "https://x.com/search?q=Hagrid",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Faustino",
    "url": "https://x.com/search?q=Faustino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Leeds",
+   "url": "https://x.com/search?q=Leeds",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenSabado",
+   "url": "https://x.com/search?q=%23BuenSabado",
    "relevante": false,
    "temas": []
   },
@@ -81,8 +99,20 @@
    "temas": []
   },
   {
-   "tema": "Neville",
-   "url": "https://x.com/search?q=Neville",
+   "tema": "Voldemort",
+   "url": "https://x.com/search?q=Voldemort",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Jimena BarÃ³n",
+   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hogwarts",
+   "url": "https://x.com/search?q=Hogwarts",
    "relevante": false,
    "temas": []
   },
@@ -91,126 +121,96 @@
    "url": "https://x.com/search?q=Dumbledore",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "Lali",
-   "url": "https://x.com/search?q=Lali",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Hedwig",
-   "url": "https://x.com/search?q=Hedwig",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Voldemort",
-   "url": "https://x.com/search?q=Voldemort",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Alan Rickman",
-   "url": "https://x.com/search?q=Alan%20Rickman",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Pedrito",
-   "url": "https://x.com/search?q=Pedrito",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "clima santiago del estero",
+   "tema": "cerrillos",
    "busquedas": "100+",
-   "nota": "El tiempo en Santiago del Estero para este sábado 26 de diciembre de 2026: alerta naranja por tormentas y un marcado descenso de temperatura",
-   "nota_url": "https://www.diariopanorama.com/noticia/577445/tiempo-santiago-estero-para-este-sabado-26-diciembre-2026-alerta-naranja-tormentas-marcado-descenso-temperatura",
-   "medio": "Diario Panorama",
+   "nota": "VIDEO. Un violento aguacero azotó el Valle de Lerma",
+   "nota_url": "https://www.eltribuno.com/municipios/2026-12-26-10-27-0-video-un-violento-aguacero-azoto-el-valle-de-lerma",
+   "medio": "El Tribuno",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "viento",
-   "busquedas": "2000+",
-   "nota": "Alerta por Zonda e intenso calor en Navidad: el viento reaparece hoy en pleno diciembre",
-   "nota_url": "https://www.losandes.com.ar/sociedad/alerta-zonda-e-intenso-calor-navidad-el-viento-reaparece-hoy-pleno-diciembre-n6019181",
-   "medio": "Los Andes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "warriors - nuggets",
-   "busquedas": "2000+",
-   "nota": "Golden State Warriors vs. Denver Nuggets - 2nd Half Highlights",
-   "nota_url": "https://www.nba.com/watch/video/golden-state-warriors-vs-denver-nuggets-2nd-half-highlights-3?plsrc=nba&collection=steph-curry",
-   "medio": "NBA.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "bel powley",
+   "tema": "clima posadas",
    "busquedas": "200+",
-   "nota": "Bel Powley on Petunia's Jealousy of Harry in the 'Harry Potter' Series, Exploring Privet Drive & Filming the Zoo Scene",
-   "nota_url": "https://www.tvinsider.com/1345878/harry-potter-tv-show-bel-powley-petunia-dursley-interview/",
-   "medio": "TV Insider",
+   "nota": "Clima en Posadas hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/misiones/posadas/clima-en-posadas-hoy-cual-es-el-pronostico-del-tiempo-para-el-24-de-diciembre-de-2026-nid23122026/",
+   "medio": "La Nación",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "cuba",
+   "tema": "fulham - brighton",
    "busquedas": "1000+",
-   "nota": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-   "nota_url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
-   "medio": "The Guardian",
+   "nota": "Teams In: Brighton and Hove Albion Unchanged vs Fulham",
+   "nota_url": "https://sports.yahoo.com/soccer/articles/teams-brighton-hove-albion-unchanged-135739366.html",
+   "medio": "Yahoo Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "julia roberts",
+   "tema": "ipswich - brentford",
    "busquedas": "500+",
-   "nota": "Julia Roberts Prepares for Broadway as Danny Moder Pursues Projects",
-   "nota_url": "https://cwibc.co.id/en/roberts-broadway-moder-projects",
-   "medio": "cwibc.co.id",
+   "nota": "Ex-Eagles forward Aluko to become first African to manage an EPL team",
+   "nota_url": "https://www.thecable.ng/ex-eagles-forward-aluko-to-become-first-african-to-manage-an-epl-team/",
+   "medio": "TheCable",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "epec",
-   "busquedas": "5000+",
-   "nota": "Apagón masivo en Córdoba capital: distintas zonas recuperaron la luz y Epec investiga el motivo",
-   "nota_url": "https://eldoce.tv/actualidad/2026/12/25/corte-masivo-de-luz-en-cordoba-multiples-barrios-afectados/",
-   "medio": "eldoce",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "brasil",
+   "tema": "everton - sunderland afc",
    "busquedas": "500+",
-   "nota": "Previsão do tempo fim de semana: 38°C no Vale e alerta de tempestade",
-   "nota_url": "https://metrovalenoticias.com.br/noticias/previsao-tempo-fim-de-semana-38-graus-alerta-tempestade-vale-2512/",
-   "medio": "Metrovale Notícias",
+   "nota": "Everton vs Sunderland LIVE: Latest Premier League updates",
+   "nota_url": "https://www.thesun.co.uk/sport/41466732/everton-vs-sunderland-live-score-result-premier-league-updates/",
+   "medio": "The Sun",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "gonzalo klusener",
-   "busquedas": "200+",
-   "nota": "Se retiró un legendario goleador del ascenso que pasó por 3 equipos del fútbol mendocino",
-   "nota_url": "https://www.diariouno.com.ar/ovacion/futbol/se-retiro-un-legendario-goleador-del-ascenso-que-paso-3-equipos-del-futbol-mendocino-n1629586",
-   "medio": "Diario UNO",
+   "tema": "tottenham - bournemouth",
+   "busquedas": "2000+",
+   "nota": "Confirmed line-ups | Spurs vs AFC Bournemouth",
+   "nota_url": "https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026",
+   "medio": "Tottenham Hotspur",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "brad pitt",
+   "tema": "quiniela chaqueña",
    "busquedas": "200+",
-   "nota": "Brad Pitt’s Christmas Wish Revealed As Insider Calls Distance From His Children ‘Heartbreaking’",
-   "nota_url": "https://www.yahoo.com/entertainment/celebrity/articles/brad-pitt-christmas-wish-revealed-163000760.html",
-   "medio": "Yahoo",
+   "nota": "La Poceada entregó su tercer 0 km y se prepara para sortear $ 700 millones",
+   "nota_url": "https://www.diariochaco.com/702245-la-poceada-entrego-su-tercer-0-km-y-se-prepara-para-sortear-700-millones",
+   "medio": "Diario Chaco",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "club brujas - charleroi",
+   "busquedas": "100+",
+   "nota": "Club Brugge vs Charleroi Prediction and Betting Tips | December 26th 2026",
+   "nota_url": "https://www.sportskeeda.com/football/club-brugge-vs-charleroi-prediction-betting-tips-december-26th-2026",
+   "medio": "Sportskeeda",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "anses",
+   "busquedas": "10000+",
+   "nota": "Cuánto van a cobrar los jubilados de la mínima con bono en enero de 2027",
+   "nota_url": "https://www.laarena.com.ar/la-region/cuanto-van-a-cobrar-los-jubilados-de-la-minima-con-bono-en-enero-de-2027-20261225165000",
+   "medio": "La Arena",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "quiniela de hoy",
+   "busquedas": "2000+",
+   "nota": "Quiniela Nacional: todos los números ganadores del jueves 24 de diciembre",
+   "nota_url": "https://www.corrienteshoy.com/nacionales/quiniela-nacional-todos-los-numeros-ganadores-del-jueves-24-de-diciembre.htm",
+   "medio": "Corrientes Hoy",
    "relevante": false,
    "temas": []
   }
