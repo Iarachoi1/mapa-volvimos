@@ -1,10 +1,16 @@
 {
- "actualizado": "25/12 22:57",
+ "actualizado": "26/12 05:11",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Feliz Navidad",
    "url": "https://x.com/search?q=Feliz%20Navidad",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Harry Potter",
+   "url": "https://x.com/search?q=Harry%20Potter",
    "relevante": false,
    "temas": []
   },
@@ -15,9 +21,15 @@
    "temas": []
   },
   {
-   "tema": "Harry Potter",
-   "url": "https://x.com/search?q=Harry%20Potter",
+   "tema": "Snape",
+   "url": "https://x.com/search?q=Snape",
    "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Milei",
+   "url": "https://x.com/search?q=Milei",
+   "relevante": true,
    "temas": []
   },
   {
@@ -33,26 +45,8 @@
    "temas": []
   },
   {
-   "tema": "Milei",
-   "url": "https://x.com/search?q=Milei",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "Snape",
-   "url": "https://x.com/search?q=Snape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Lali",
-   "url": "https://x.com/search?q=Lali",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Faustino",
-   "url": "https://x.com/search?q=Faustino",
+   "tema": "Cuba",
+   "url": "https://x.com/search?q=Cuba",
    "relevante": false,
    "temas": []
   },
@@ -63,8 +57,8 @@
    "temas": []
   },
   {
-   "tema": "Paredes",
-   "url": "https://x.com/search?q=Paredes",
+   "tema": "EPEC",
+   "url": "https://x.com/search?q=EPEC",
    "relevante": false,
    "temas": []
   },
@@ -75,143 +69,149 @@
    "temas": []
   },
   {
+   "tema": "Faustino",
+   "url": "https://x.com/search?q=Faustino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Paredes",
+   "url": "https://x.com/search?q=Paredes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Neville",
+   "url": "https://x.com/search?q=Neville",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Dumbledore",
+   "url": "https://x.com/search?q=Dumbledore",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Lali",
+   "url": "https://x.com/search?q=Lali",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hedwig",
+   "url": "https://x.com/search?q=Hedwig",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Voldemort",
+   "url": "https://x.com/search?q=Voldemort",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Alan Rickman",
+   "url": "https://x.com/search?q=Alan%20Rickman",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Pedrito",
    "url": "https://x.com/search?q=Pedrito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "LeBron",
-   "url": "https://x.com/search?q=LeBron",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Rosemblat",
-   "url": "https://x.com/search?q=Rosemblat",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Gonzalo RÃ­os",
-   "url": "https://x.com/search?q=Gonzalo%20R%C3%83%C2%ADos",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Coldplay",
-   "url": "https://x.com/search?q=Coldplay",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Josh Allen",
-   "url": "https://x.com/search?q=Josh%20Allen",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#AvenidaBrasil2",
-   "url": "https://x.com/search?q=%23AvenidaBrasil2",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Libra",
-   "url": "https://x.com/search?q=Libra",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "puma rodriguez",
-   "busquedas": "200+",
-   "nota": "Las hijas del Puma Rodríguez están de luto: “Nos dejas el corazón roto”",
-   "nota_url": "https://www.ciudad.com.ar/espectaculos/2026/12/24/las-hijas-del-puma-rodriguez-estan-de-luto-nos-dejas-el-corazon-roto/",
-   "medio": "Ciudad Magazine",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "zonda",
-   "busquedas": "200+",
-   "nota": "Llega el viento sur a San Juan: qué dice el SMN y cuánto bajaría la temperatura",
-   "nota_url": "https://www.canal13sanjuan.com/san-juan/llega-el-viento-sur-a-san-juan--que-dice-el-smn-y-cuanto-bajaria-la-temperatura_a6b2f0d9981a7620217362010",
-   "medio": "Diario 13 San Juan",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "satoshi nakamoto",
-   "busquedas": "200+",
-   "nota": "Bitcoin crash alert: What happens if Satoshi Nakamoto moves his Bitcoin? Analyst warns of a possible 10% BTC USD drop",
-   "nota_url": "https://m.economictimes.com/world/business/bitcoin-crash-alert-what-happens-if-satoshi-nakamoto-moves-his-bitcoin-analyst-warns-of-a-possible-10-btc-usd-drop/articleshow/136932836.cms",
-   "medio": "The Economic Times",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "rodrigo de paul",
-   "busquedas": "500+",
-   "nota": "Qué significa el ritual de la trenza inspitado en “Enredados” que utilizó Tini Stoessel en su casamiento con Rodrigo De Paul",
-   "nota_url": "https://radiomitre.cienradios.com/espectaculos/que-significa-el-ritual-de-la-trenza-inspitado-en-enredados-que-utilizo-tini-stoessel-en-su-casamiento-con-rodrigo-de-paul/",
-   "medio": "Radio Mitre",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "psicología",
-   "busquedas": "200+",
-   "nota": "Qué significa que no te guste festejar la Navidad, según la psicología",
-   "nota_url": "https://www.lagaceta.com.ar/nota/1168429/sociedad/que-significa-no-te-guste-festejar-navidad-segun-psicologia.html",
-   "medio": "La Gaceta",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "timberwolves - thunder",
-   "busquedas": "500+",
-   "nota": "Prediction and betting odds for Thunder vs. Timberwolves",
-   "nota_url": "https://www.miamiherald.com/sports/article318728637.html",
-   "medio": "Miami Herald",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "las nuevas desventuras de cliff booth",
-   "busquedas": "200+",
-   "nota": "Brad Pitt brilla en Netflix con \"Las nuevas desventuras de Cliff Booth\", líder mundial en reproducciones",
-   "nota_url": "https://www.a24.com/trends/brad-pitt-brilla-netflix-las-nuevas-desventuras-cliff-booth-lider-mundial-reproducciones-n1629534",
-   "medio": "A24.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "alerta meteorológica",
-   "busquedas": "50000+",
-   "nota": "Tras el diluvio, el SMN elevó a naranja el alerta por tormentas para el AMBA y otras cinco provincias",
-   "nota_url": "https://www.lanacion.com.ar/sociedad/diluvio-en-buenos-aires-hay-alerta-naranja-por-tormentas-en-el-amba-y-amarilla-en-otras-ocho-nid25122026/",
-   "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lautaro di lollo",
+   "tema": "clima santiago del estero",
    "busquedas": "100+",
-   "nota": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes",
-   "nota_url": "https://www.infobae.com/deportes/2026/12/25/la-navidad-de-las-figuras-de-boca-juniors-y-river-plate-la-fiesta-de-di-lollo-el-asado-de-otamendi-y-la-foto-familiar-de-paredes/",
-   "medio": "Infobae",
+   "nota": "El tiempo en Santiago del Estero para este sábado 26 de diciembre de 2026: alerta naranja por tormentas y un marcado descenso de temperatura",
+   "nota_url": "https://www.diariopanorama.com/noticia/577445/tiempo-santiago-estero-para-este-sabado-26-diciembre-2026-alerta-naranja-tormentas-marcado-descenso-temperatura",
+   "medio": "Diario Panorama",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "tasa",
+   "tema": "viento",
+   "busquedas": "2000+",
+   "nota": "Alerta por Zonda e intenso calor en Navidad: el viento reaparece hoy en pleno diciembre",
+   "nota_url": "https://www.losandes.com.ar/sociedad/alerta-zonda-e-intenso-calor-navidad-el-viento-reaparece-hoy-pleno-diciembre-n6019181",
+   "medio": "Los Andes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "warriors - nuggets",
+   "busquedas": "2000+",
+   "nota": "Golden State Warriors vs. Denver Nuggets - 2nd Half Highlights",
+   "nota_url": "https://www.nba.com/watch/video/golden-state-warriors-vs-denver-nuggets-2nd-half-highlights-3?plsrc=nba&collection=steph-curry",
+   "medio": "NBA.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "bel powley",
+   "busquedas": "200+",
+   "nota": "Bel Powley on Petunia's Jealousy of Harry in the 'Harry Potter' Series, Exploring Privet Drive & Filming the Zoo Scene",
+   "nota_url": "https://www.tvinsider.com/1345878/harry-potter-tv-show-bel-powley-petunia-dursley-interview/",
+   "medio": "TV Insider",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cuba",
    "busquedas": "1000+",
-   "nota": "Vacaciones en Brasil 2027: cuánto deberán pagar los argentinos por la nueva tasa turística de Río de Janeiro",
-   "nota_url": "https://www.ambito.com/informacion-general/vacaciones-brasil-2027-cuanto-deberan-pagar-los-argentinos-la-nueva-tasa-turistica-rio-janeiro-n6359750",
-   "medio": "Ambito",
-   "relevante": true,
+   "nota": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+   "nota_url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
+   "medio": "The Guardian",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "julia roberts",
+   "busquedas": "500+",
+   "nota": "Julia Roberts Prepares for Broadway as Danny Moder Pursues Projects",
+   "nota_url": "https://cwibc.co.id/en/roberts-broadway-moder-projects",
+   "medio": "cwibc.co.id",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "epec",
+   "busquedas": "5000+",
+   "nota": "Apagón masivo en Córdoba capital: distintas zonas recuperaron la luz y Epec investiga el motivo",
+   "nota_url": "https://eldoce.tv/actualidad/2026/12/25/corte-masivo-de-luz-en-cordoba-multiples-barrios-afectados/",
+   "medio": "eldoce",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "brasil",
+   "busquedas": "500+",
+   "nota": "Previsão do tempo fim de semana: 38°C no Vale e alerta de tempestade",
+   "nota_url": "https://metrovalenoticias.com.br/noticias/previsao-tempo-fim-de-semana-38-graus-alerta-tempestade-vale-2512/",
+   "medio": "Metrovale Notícias",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "gonzalo klusener",
+   "busquedas": "200+",
+   "nota": "Se retiró un legendario goleador del ascenso que pasó por 3 equipos del fútbol mendocino",
+   "nota_url": "https://www.diariouno.com.ar/ovacion/futbol/se-retiro-un-legendario-goleador-del-ascenso-que-paso-3-equipos-del-futbol-mendocino-n1629586",
+   "medio": "Diario UNO",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "brad pitt",
+   "busquedas": "200+",
+   "nota": "Brad Pitt’s Christmas Wish Revealed As Insider Calls Distance From His Children ‘Heartbreaking’",
+   "nota_url": "https://www.yahoo.com/entertainment/celebrity/articles/brad-pitt-christmas-wish-revealed-163000760.html",
+   "medio": "Yahoo",
+   "relevante": false,
    "temas": []
   }
  ],
