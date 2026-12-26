@@ -1,5 +1,5 @@
 {
- "actualizado": "26/12 12:26",
+ "actualizado": "26/12 16:51",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -11,6 +11,12 @@
   {
    "tema": "Harry Potter",
    "url": "https://x.com/search?q=Harry%20Potter",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Cuba",
+   "url": "https://x.com/search?q=Cuba",
    "relevante": false,
    "temas": []
   },
@@ -27,26 +33,20 @@
    "temas": []
   },
   {
-   "tema": "Cuba",
-   "url": "https://x.com/search?q=Cuba",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Milei",
    "url": "https://x.com/search?q=Milei",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "JesÃºs",
-   "url": "https://x.com/search?q=Jes%C3%83%C2%BAs",
+   "tema": "Jimena BarÃ³n",
+   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Noel",
-   "url": "https://x.com/search?q=Noel",
+   "tema": "Valu Cervantes",
+   "url": "https://x.com/search?q=Valu%20Cervantes",
    "relevante": false,
    "temas": []
   },
@@ -57,14 +57,20 @@
    "temas": []
   },
   {
-   "tema": "Hermione",
-   "url": "https://x.com/search?q=Hermione",
+   "tema": "JesÃºs",
+   "url": "https://x.com/search?q=Jes%C3%83%C2%BAs",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "valu cervantes",
-   "url": "https://x.com/search?q=valu%20cervantes",
+   "tema": "Enzo",
+   "url": "https://x.com/search?q=Enzo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hermione",
+   "url": "https://x.com/search?q=Hermione",
    "relevante": false,
    "temas": []
   },
@@ -75,26 +81,20 @@
    "temas": []
   },
   {
+   "tema": "Noel",
+   "url": "https://x.com/search?q=Noel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hull City",
+   "url": "https://x.com/search?q=Hull%20City",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Faustino",
    "url": "https://x.com/search?q=Faustino",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Leeds",
-   "url": "https://x.com/search?q=Leeds",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenSabado",
-   "url": "https://x.com/search?q=%23BuenSabado",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Paredes",
-   "url": "https://x.com/search?q=Paredes",
    "relevante": false,
    "temas": []
   },
@@ -105,14 +105,14 @@
    "temas": []
   },
   {
-   "tema": "Jimena BarÃ³n",
-   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
+   "tema": "Isak",
+   "url": "https://x.com/search?q=Isak",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Hogwarts",
-   "url": "https://x.com/search?q=Hogwarts",
+   "tema": "Paredes",
+   "url": "https://x.com/search?q=Paredes",
    "relevante": false,
    "temas": []
   },
@@ -125,93 +125,93 @@
  ],
  "google": [
   {
-   "tema": "cerrillos",
+   "tema": "julio duplaa",
    "busquedas": "100+",
-   "nota": "VIDEO. Un violento aguacero azotó el Valle de Lerma",
-   "nota_url": "https://www.eltribuno.com/municipios/2026-12-26-10-27-0-video-un-violento-aguacero-azoto-el-valle-de-lerma",
-   "medio": "El Tribuno",
+   "nota": "Murió Julio Dupláa, el papa de Nancy: la desgarradora despedida de la actriz",
+   "nota_url": "https://radiomitre.cienradios.com/espectaculos/murio-julio-duplaa-el-papa-de-nancy-la-desgarradora-despedida-de-la-actriz/",
+   "medio": "Radio Mitre",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima posadas",
-   "busquedas": "200+",
-   "nota": "Clima en Posadas hoy: cuál es el pronóstico del tiempo para el 24 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/misiones/posadas/clima-en-posadas-hoy-cual-es-el-pronostico-del-tiempo-para-el-24-de-diciembre-de-2026-nid23122026/",
-   "medio": "La Nación",
+   "tema": "newcastle - manchester city",
+   "busquedas": "5000+",
+   "nota": "Maresca warns Man City must find consistency to catch Arsenal",
+   "nota_url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-warns-man-city-must-find-consistency-to-catch-arsenal-2026-12-26",
+   "medio": "beIN SPORTS",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "fulham - brighton",
+   "tema": "terremoto",
    "busquedas": "1000+",
-   "nota": "Teams In: Brighton and Hove Albion Unchanged vs Fulham",
-   "nota_url": "https://sports.yahoo.com/soccer/articles/teams-brighton-hove-albion-unchanged-135739366.html",
-   "medio": "Yahoo Sports",
+   "nota": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+   "nota_url": "https://www.infobae.com/america/agencias/2026/12/25/venezolanos-honran-en-nochebuena-a-victimas-de-los-sismos-en-devastada-region-de-la-guaira/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ipswich - brentford",
+   "tema": "maximiliano zalazar",
    "busquedas": "500+",
-   "nota": "Ex-Eagles forward Aluko to become first African to manage an EPL team",
-   "nota_url": "https://www.thecable.ng/ex-eagles-forward-aluko-to-become-first-african-to-manage-an-epl-team/",
-   "medio": "TheCable",
+   "nota": "Atlético Tucumán, a un paso de sumar a un delantero de Boca que estuvo cerca de jugar en Europa",
+   "nota_url": "https://www.lagaceta.com.ar/nota/1168484/deportes/atletico-tucuman-paso-sumar-delantero-boca-estuvo-cerca-jugar-europa.html",
+   "medio": "La Gaceta",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "everton - sunderland afc",
-   "busquedas": "500+",
-   "nota": "Everton vs Sunderland LIVE: Latest Premier League updates",
-   "nota_url": "https://www.thesun.co.uk/sport/41466732/everton-vs-sunderland-live-score-result-premier-league-updates/",
-   "medio": "The Sun",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tottenham - bournemouth",
-   "busquedas": "2000+",
-   "nota": "Confirmed line-ups | Spurs vs AFC Bournemouth",
-   "nota_url": "https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026",
-   "medio": "Tottenham Hotspur",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quiniela chaqueña",
+   "tema": "alberdi",
    "busquedas": "200+",
-   "nota": "La Poceada entregó su tercer 0 km y se prepara para sortear $ 700 millones",
-   "nota_url": "https://www.diariochaco.com/702245-la-poceada-entrego-su-tercer-0-km-y-se-prepara-para-sortear-700-millones",
-   "medio": "Diario Chaco",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "club brujas - charleroi",
-   "busquedas": "100+",
-   "nota": "Club Brugge vs Charleroi Prediction and Betting Tips | December 26th 2026",
-   "nota_url": "https://www.sportskeeda.com/football/club-brugge-vs-charleroi-prediction-betting-tips-december-26th-2026",
-   "medio": "Sportskeeda",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "anses",
-   "busquedas": "10000+",
-   "nota": "Cuánto van a cobrar los jubilados de la mínima con bono en enero de 2027",
-   "nota_url": "https://www.laarena.com.ar/la-region/cuanto-van-a-cobrar-los-jubilados-de-la-minima-con-bono-en-enero-de-2027-20261225165000",
-   "medio": "La Arena",
+   "nota": "Intendente de Alberdi pide evacuar: \"No dejen para último momento\"",
+   "nota_url": "https://www.elcomercial.com.ar/59645-intendente-de-alberdi-pide-evacuar-no-dejen-para-ultimo-momento",
+   "medio": "El Comercial",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "quiniela de hoy",
-   "busquedas": "2000+",
-   "nota": "Quiniela Nacional: todos los números ganadores del jueves 24 de diciembre",
-   "nota_url": "https://www.corrienteshoy.com/nacionales/quiniela-nacional-todos-los-numeros-ganadores-del-jueves-24-de-diciembre.htm",
-   "medio": "Corrientes Hoy",
+   "tema": "wizards - trail blazers",
+   "busquedas": "500+",
+   "nota": "WATCH Trail Blazers vs Wizards Live Free Score Updates, Stats and NBA Play-by-Play 27 December 2026",
+   "nota_url": "https://steady.page/en/a85b65b2-c85f-4a29-92ac-ebbea3c9ee12/posts/fa4bea08-4262-45a6-893c-652b3532036c?hlu",
+   "medio": "Steady",
    "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "fernando iglesias",
+   "busquedas": "200+",
+   "nota": "Quién fue el primer invitado de Milei a Olivos tras la Nochebuena y de qué hablaron",
+   "nota_url": "https://www.eldia.com/politica-y-economia/quien-fue-el-primer-invitado-de-milei-a-olivos-tras-la-nochebuena-y-de-que-hablaron-politica-y-economia_1798236323",
+   "medio": "Diario El Día de La Plata",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "hija de gualberto ibarreto",
+   "busquedas": "100+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "estadio alberto j. armando \"la bombonera\"",
+   "busquedas": "500+",
+   "nota": "",
+   "nota_url": "",
+   "medio": "",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ministro de economía",
+   "busquedas": "200+",
+   "nota": "El Gobierno eliminó 127 áreas del ministerio de Economía y ahorrará más de $5.000 millones",
+   "nota_url": "https://www.iprofesional.com/politica/473309-el-gobierno-elimino-127-areas-del-ministerio-de-economia-y-ahorrara-mas-de-5000-millones",
+   "medio": "iProfesional",
+   "relevante": true,
    "temas": []
   }
  ],
