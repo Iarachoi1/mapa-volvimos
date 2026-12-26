@@ -1,5 +1,5 @@
 {
- "actualizado": "25/12 18:49",
+ "actualizado": "25/12 22:57",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -57,8 +57,8 @@
    "temas": []
   },
   {
-   "tema": "Pedrito",
-   "url": "https://x.com/search?q=Pedrito",
+   "tema": "Hagrid",
+   "url": "https://x.com/search?q=Hagrid",
    "relevante": false,
    "temas": []
   },
@@ -69,14 +69,32 @@
    "temas": []
   },
   {
+   "tema": "Hermione",
+   "url": "https://x.com/search?q=Hermione",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Pedrito",
+   "url": "https://x.com/search?q=Pedrito",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "LeBron",
+   "url": "https://x.com/search?q=LeBron",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Rosemblat",
    "url": "https://x.com/search?q=Rosemblat",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Di Cesare",
-   "url": "https://x.com/search?q=Di%20Cesare",
+   "tema": "Gonzalo RÃ­os",
+   "url": "https://x.com/search?q=Gonzalo%20R%C3%83%C2%ADos",
    "relevante": false,
    "temas": []
   },
@@ -87,8 +105,14 @@
    "temas": []
   },
   {
-   "tema": "Hagrid",
-   "url": "https://x.com/search?q=Hagrid",
+   "tema": "Josh Allen",
+   "url": "https://x.com/search?q=Josh%20Allen",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#AvenidaBrasil2",
+   "url": "https://x.com/search?q=%23AvenidaBrasil2",
    "relevante": false,
    "temas": []
   },
@@ -97,121 +121,97 @@
    "url": "https://x.com/search?q=Libra",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "Neville",
-   "url": "https://x.com/search?q=Neville",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Olimpia",
-   "url": "https://x.com/search?q=Olimpia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "La Navidad",
-   "url": "https://x.com/search?q=La%20Navidad",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "PerÃ³n",
-   "url": "https://x.com/search?q=Per%C3%83%C2%B3n",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "knicks contra spurs",
+   "tema": "puma rodriguez",
    "busquedas": "200+",
-   "nota": "La versión Disney del partido navideño de la NBA",
-   "nota_url": "https://www.ole.com.ar/basquet/version-disney-partido-navideno-nba_3_VJnITFWUX4.html",
-   "medio": "Olé",
+   "nota": "Las hijas del Puma Rodríguez están de luto: “Nos dejas el corazón roto”",
+   "nota_url": "https://www.ciudad.com.ar/espectaculos/2026/12/24/las-hijas-del-puma-rodriguez-estan-de-luto-nos-dejas-el-corazon-roto/",
+   "medio": "Ciudad Magazine",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "misil",
+   "tema": "zonda",
+   "busquedas": "200+",
+   "nota": "Llega el viento sur a San Juan: qué dice el SMN y cuánto bajaría la temperatura",
+   "nota_url": "https://www.canal13sanjuan.com/san-juan/llega-el-viento-sur-a-san-juan--que-dice-el-smn-y-cuanto-bajaria-la-temperatura_a6b2f0d9981a7620217362010",
+   "medio": "Diario 13 San Juan",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "satoshi nakamoto",
+   "busquedas": "200+",
+   "nota": "Bitcoin crash alert: What happens if Satoshi Nakamoto moves his Bitcoin? Analyst warns of a possible 10% BTC USD drop",
+   "nota_url": "https://m.economictimes.com/world/business/bitcoin-crash-alert-what-happens-if-satoshi-nakamoto-moves-his-bitcoin-analyst-warns-of-a-possible-10-btc-usd-drop/articleshow/136932836.cms",
+   "medio": "The Economic Times",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "rodrigo de paul",
+   "busquedas": "500+",
+   "nota": "Qué significa el ritual de la trenza inspitado en “Enredados” que utilizó Tini Stoessel en su casamiento con Rodrigo De Paul",
+   "nota_url": "https://radiomitre.cienradios.com/espectaculos/que-significa-el-ritual-de-la-trenza-inspitado-en-enredados-que-utilizo-tini-stoessel-en-su-casamiento-con-rodrigo-de-paul/",
+   "medio": "Radio Mitre",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "psicología",
+   "busquedas": "200+",
+   "nota": "Qué significa que no te guste festejar la Navidad, según la psicología",
+   "nota_url": "https://www.lagaceta.com.ar/nota/1168429/sociedad/que-significa-no-te-guste-festejar-navidad-segun-psicologia.html",
+   "medio": "La Gaceta",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "timberwolves - thunder",
+   "busquedas": "500+",
+   "nota": "Prediction and betting odds for Thunder vs. Timberwolves",
+   "nota_url": "https://www.miamiherald.com/sports/article318728637.html",
+   "medio": "Miami Herald",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "las nuevas desventuras de cliff booth",
+   "busquedas": "200+",
+   "nota": "Brad Pitt brilla en Netflix con \"Las nuevas desventuras de Cliff Booth\", líder mundial en reproducciones",
+   "nota_url": "https://www.a24.com/trends/brad-pitt-brilla-netflix-las-nuevas-desventuras-cliff-booth-lider-mundial-reproducciones-n1629534",
+   "medio": "A24.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "alerta meteorológica",
+   "busquedas": "50000+",
+   "nota": "Tras el diluvio, el SMN elevó a naranja el alerta por tormentas para el AMBA y otras cinco provincias",
+   "nota_url": "https://www.lanacion.com.ar/sociedad/diluvio-en-buenos-aires-hay-alerta-naranja-por-tormentas-en-el-amba-y-amarilla-en-otras-ocho-nid25122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lautaro di lollo",
    "busquedas": "100+",
-   "nota": "Finlandia identificó que el objeto derribado en su territorio como un posible misil de crucero ruso Kh-101",
-   "nota_url": "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/",
+   "nota": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes",
+   "nota_url": "https://www.infobae.com/deportes/2026/12/25/la-navidad-de-las-figuras-de-boca-juniors-y-river-plate-la-fiesta-de-di-lollo-el-asado-de-otamendi-y-la-foto-familiar-de-paredes/",
    "medio": "Infobae",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "lakers - 76ers",
-   "busquedas": "200+",
-   "nota": "How to watch 76ers vs. Lakers: TV channel and streaming options for December 25 - The Athletic",
-   "nota_url": "https://www.nytimes.com/athletic/7888197/2026/12/25/76ers-vs-lakers-stream-how-to-watch-dec-25/",
-   "medio": "The New York Times",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "juez",
-   "busquedas": "200+",
-   "nota": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso de liquidación",
-   "nota_url": "https://www.perfil.com/economia/quiebra-de-sancor-la-justicia-rechazo-un-pedido-de-recusacion-del-juez-y-destrabo-el-proceso-de-liquidacion-azsqA8k43ePl",
-   "medio": "Perfil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "pauny",
-   "busquedas": "200+",
-   "nota": "Pauny vendió un tractor y abonó parte de la deuda salarial a 417 trabajadores",
-   "nota_url": "https://www.radiocanal.com.ar/noticia/pauny-vendio-un-tractor-y-abono-parte-de-la-deuda-salarial-a-417-trabajadores-188203",
-   "medio": "Radiocanal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "barra brava independiente",
-   "busquedas": "200+",
-   "nota": "Detuvieron a Mario Nadalich, jefe de la barra de Independiente: de qué se lo acusa y cómo queda la interna",
-   "nota_url": "https://442.perfil.com/noticias/futbol/detuvieron-a-mario-nadalich-jefe-de-la-barra-de-independiente-de-que-se-lo-acusa-y-como-queda-la-interna.phtml",
-   "medio": "Perfil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "soledad aquino",
-   "busquedas": "200+",
-   "nota": "Marcelo Tinelli festejó Navidad con Soledad Aquino y sus hijas Micaela y Candelaria: \"Después de 30 años nos volvimos a encontrar los 4 solos\"",
-   "nota_url": "https://www.losandes.com.ar/espectaculos/marcelo-tinelli-festejo-navidad-soledad-aquino-y-sus-hijas-micaela-y-candelaria-despues-30-anos-nos-volvimos-encontrar-los-4-solos-n6019219",
-   "medio": "Los Andes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "agustín ruberto",
-   "busquedas": "100+",
-   "nota": "Ponzio festeja: el \"refuerzo\" poco recordado por los hinchas que tendrá a disposición en 2027",
-   "nota_url": "https://www.dobleamarilla.com.ar/liga-/ponzio-festeja--el--refuerzo--poco-recordado-por-los-hinchas-que-tendra-a-disposicion-en-2027_a6b2cd36b68b690d177ec004d",
-   "medio": "Doble Amarilla",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "netflix",
-   "busquedas": "500+",
-   "nota": "Netflix has the cure for your Dead Week",
-   "nota_url": "https://www.themanual.com/culture/netflix-has-the-cure-for-your-dead-week/",
-   "medio": "The Manual",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "airbnb",
-   "busquedas": "500+",
-   "nota": "Landlord of Old Montreal building where fatal fire took place sues Airbnb, tenant for $22.5M",
-   "nota_url": "https://www.cbc.ca/news/canada/montreal/old-montreal-fire-lawsuit-9.7474064",
-   "medio": "CBC",
-   "relevante": false,
+   "tema": "tasa",
+   "busquedas": "1000+",
+   "nota": "Vacaciones en Brasil 2027: cuánto deberán pagar los argentinos por la nueva tasa turística de Río de Janeiro",
+   "nota_url": "https://www.ambito.com/informacion-general/vacaciones-brasil-2027-cuanto-deberan-pagar-los-argentinos-la-nueva-tasa-turistica-rio-janeiro-n6359750",
+   "medio": "Ambito",
+   "relevante": true,
    "temas": []
   }
  ],
