@@ -1,7 +1,13 @@
 {
- "actualizado": "26/12 20:16",
+ "actualizado": "27/12 00:43",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "Cuba",
+   "url": "https://x.com/search?q=Cuba",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Harry Potter",
    "url": "https://x.com/search?q=Harry%20Potter",
@@ -15,26 +21,8 @@
    "temas": []
   },
   {
-   "tema": "Cuba",
-   "url": "https://x.com/search?q=Cuba",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Snape",
    "url": "https://x.com/search?q=Snape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Donnarumma",
-   "url": "https://x.com/search?q=Donnarumma",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Christmas",
-   "url": "https://x.com/search?q=Christmas",
    "relevante": false,
    "temas": []
   },
@@ -51,6 +39,24 @@
    "temas": []
   },
   {
+   "tema": "Enzo",
+   "url": "https://x.com/search?q=Enzo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Christmas",
+   "url": "https://x.com/search?q=Christmas",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Donnarumma",
+   "url": "https://x.com/search?q=Donnarumma",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "EPEC",
    "url": "https://x.com/search?q=EPEC",
    "relevante": false,
@@ -63,50 +69,8 @@
    "temas": []
   },
   {
-   "tema": "Enzo",
-   "url": "https://x.com/search?q=Enzo",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "JesÃºs",
-   "url": "https://x.com/search?q=Jes%C3%83%C2%BAs",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Hagrid",
    "url": "https://x.com/search?q=Hagrid",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Doku",
-   "url": "https://x.com/search?q=Doku",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Tartu",
-   "url": "https://x.com/search?q=Tartu",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Maresca",
-   "url": "https://x.com/search?q=Maresca",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Voldemort",
-   "url": "https://x.com/search?q=Voldemort",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Faustino",
-   "url": "https://x.com/search?q=Faustino",
    "relevante": false,
    "temas": []
   },
@@ -117,100 +81,136 @@
    "temas": []
   },
   {
+   "tema": "Voldemort",
+   "url": "https://x.com/search?q=Voldemort",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Slytherin",
+   "url": "https://x.com/search?q=Slytherin",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Dumbledore",
    "url": "https://x.com/search?q=Dumbledore",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#IWillAlwaysSaveYouEP2",
+   "url": "https://x.com/search?q=%23IWillAlwaysSaveYouEP2",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Marzolini",
+   "url": "https://x.com/search?q=Marzolini",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ravenclaw",
+   "url": "https://x.com/search?q=Ravenclaw",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Rowling",
+   "url": "https://x.com/search?q=Rowling",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "selección de fútbol de inglaterra",
+   "tema": "la nación",
+   "busquedas": "500+",
+   "nota": "\"Le deja margen\": el diario La Nación anticipa un fallo de la Corte Suprema a favor de Jaldo",
+   "nota_url": "https://www.eltucumano.com/noticia/actualidad/329902/le-deja-margen-el-diario-la-nacion-anticipa-un-fallo-de-la-corte-suprema-a-favor-de-jaldo",
+   "medio": "el tucumano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "johnny galecki",
+   "busquedas": "200+",
+   "nota": "National Lampoon's Christmas Vacation cast now - from transformations to Hollywood axes",
+   "nota_url": "https://www.aol.com/articles/national-lampoons-christmas-vacation-cast-100000000.html",
+   "medio": "AOL.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "2027",
+   "busquedas": "1000+",
+   "nota": "Axios readers' 2027 economic forecasts are surprisingly steady",
+   "nota_url": "https://www.axios.com/2026/12/23/macro-readers-economic-projections-2027",
+   "medio": "Axios",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "diciembre",
    "busquedas": "100+",
-   "nota": "«¡Nuestra calidad no ha bajado!»: Lammens promete salvar al Manchester United del descenso pese a ser colista",
-   "nota_url": "https://www.goal.com/es/noticias/nuestra-calidad-no-ha-bajado-lammens-promete-salvar-al-manchester-united-del-descenso-pese-a-ser-colista/bltb082cfbe6bfd9206",
-   "medio": "Goal.com",
+   "nota": "Quiniela turista: conocé los números ganadores de hoy sábado 26 de diciembre.",
+   "nota_url": "https://www.cadena3.com/noticia/sociedad/quiniela-turista-conoce-los-numeros-ganadores-de-hoy-sabado-26-de-diciembre_625234",
+   "medio": "Cadena 3 Argentina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "río dulce",
+   "tema": "noticia",
+   "busquedas": "500+",
+   "nota": "Lanús: Abrió la preinscripción para la colonia de verano inclusiva",
+   "nota_url": "https://lanoticiasur.com.ar/lanus-abrio-la-preinscripcion-para-la-colonia-de-verano-inclusiva-2/",
+   "medio": "La Noticia Sur",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mavericks - suns",
+   "busquedas": "500+",
+   "nota": "MMBets: Dallas looks to keep things rolling against Phoenix at home",
+   "nota_url": "https://www.mavsmoneyball.com/mavericks-analysis/64936/dallas-mavericks-vs-phoenix-suns-nba-game-preview-2026-27-fanduel-sportsbook",
+   "medio": "Mavs Moneyball",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pablo moyano",
+   "busquedas": "500+",
+   "nota": "Pablo Moyano lanzó fuertes críticas contra Javier Milei y la conducción de la CGT",
+   "nota_url": "https://elecos.com.ar/pablo-moyano-lanzo-fuertes-criticas-contra-javier-milei-y-la-conduccion-de-la-cgt",
+   "medio": "Ecos Diarios Necochea",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "reglamento",
+   "busquedas": "200+",
+   "nota": "Atención Alianza Lima y Universitario: Conmebol modifica el reglamento de la Copa Libertadores 2027",
+   "nota_url": "https://libero.pe/futbol-internacional/copa-libertadores/2026/12/21/atencion-alianza-lima-universitario-conmebol-modifica-reglamento-de-copa-libertadores-2027-1398810",
+   "medio": "Diario Libero",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "poceada chaqueña",
+   "busquedas": "1000+",
+   "nota": "PUERTO VILELAS: La Camioneta 0 Km. De Poceada Chaqueña Extraordinaria Salió En La Localidad.",
+   "nota_url": "http://www.noticiasdelparana.com.ar/NuevaEdicion/2026/12/24/puerto-vilelas-la-camioneta-0-km-de-poceada-chaquena-extraordinaria-salio-en-la-localidad/",
+   "medio": "Noticias del paraná",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "loteria nacional nocturna de hoy",
    "busquedas": "100+",
-   "nota": "Desbordó el Canal Sur en Tucumán y preocupa el impacto que podría tener en el río Dulce",
-   "nota_url": "https://www.diariopanorama.com/noticia/577519/desbordo-canal-sur-tucuman-preocupa-impacto-podria-tener-rio-dulce",
-   "medio": "Diario Panorama",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "ciclón",
-   "busquedas": "200+",
-   "nota": "Una “nor’easter” traerá más lluvia, nieve y viento tras la reciente tormenta de Navidad",
-   "nota_url": "https://cnnespanol.cnn.com/2026/12/26/clima-y-tiempo/noreaster-lluvia-nieve-viento-tormenta-navidad-trax",
-   "medio": "CNN en Español",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "álex arce",
-   "busquedas": "200+",
-   "nota": "Fue el goleador de la Libertadores y Vila le puso precio para River",
-   "nota_url": "https://elintransigente.com/2026/12/26/alex-arce-river-independiente-rivadavia-liga-de-quito-porcentaje-vila/",
-   "medio": "El Intransigente",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "buque de guerra",
-   "busquedas": "200+",
-   "nota": "Donald Trump fijó un plazo de dos semanas para definir una intervención militar en Cuba",
-   "nota_url": "https://www.lanueva.com/puntaalta/nota/2026-12-26-9-50-0-donald-trump-fijo-un-plazo-de-dos-semanas-para-definir-una-intervencion-militar-en-cuba",
-   "medio": "La Nueva Provincia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "río paraguay",
-   "busquedas": "200+",
-   "nota": "Frontera de Posadas: sin demoras para vehículos particulares, persiste la extensísima fila de camiones hacia Encarnación por el cierre del paso en Clorinda - Falcón",
-   "nota_url": "https://misionesonline.net/2026/12/26/frontera-de-posadas-sin-demoras-para-vehiculos-particulares/",
-   "medio": "MisionesOnline",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "jazz - pacers",
-   "busquedas": "200+",
-   "nota": "(LIVESTREAMs!)! Utah Jazz vs Indiana Pacers Live Free NBA 26, December 2026",
-   "nota_url": "https://steady.page/en/df3dfcba-1291-47a8-9f14-c4d51b9af5b5/posts/6bf0eef0-66f7-4055-9729-369a6a763ac8",
-   "medio": "Steady",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "macaulay culkin",
-   "busquedas": "100+",
-   "nota": "Inside Macaulay Culkin's bittersweet Home Alone sequel return after family abuse, Jacko friendship and drug arrest",
-   "nota_url": "https://www.thesun.co.uk/tvandshowbiz/41319111/macaulay-culkin-home-alone-sequel-family-turmoil/",
-   "medio": "The Sun",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "dólar hoy",
-   "busquedas": "100+",
-   "nota": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre",
-   "nota_url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-26-de-diciembre-nid26122026/",
+   "nota": "Todos los resultados de la quiniela y loteria de hoy, sábado 26 de diciembre",
+   "nota_url": "https://www.lanacion.com.ar/loterias/todos-los-resultados-de-la-quiniela-y-loteria-de-hoy-sabado-26-de-diciembre-nid26122026/",
    "medio": "La Nación",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "goleador",
-   "busquedas": "200+",
-   "nota": "El club que compró Messi tendrá un refuerzo argentino: viene de ser el goleador del fútbol nacional",
-   "nota_url": "https://www.lmneuquen.com/deportes/el-club-que-compro-messi-tendra-un-refuerzo-argentino-viene-ser-el-goleador-del-futbol-nacional-n1266261",
-   "medio": "Lmneuquen.com",
    "relevante": false,
    "temas": []
   }
