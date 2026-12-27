@@ -1,5 +1,5 @@
 {
- "actualizado": "27/12 14:13",
+ "actualizado": "27/12 18:45",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -11,6 +11,12 @@
   {
    "tema": "Harry Potter",
    "url": "https://x.com/search?q=Harry%20Potter",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Arsenal",
+   "url": "https://x.com/search?q=Arsenal",
    "relevante": false,
    "temas": []
   },
@@ -33,12 +39,6 @@
    "temas": []
   },
   {
-   "tema": "Joao Pedro",
-   "url": "https://x.com/search?q=Joao%20Pedro",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Jimena BarÃ³n",
    "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
    "relevante": false,
@@ -51,32 +51,8 @@
    "temas": []
   },
   {
-   "tema": "#EsteFinde",
-   "url": "https://x.com/search?q=%23EsteFinde",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Feliz Navidad",
    "url": "https://x.com/search?q=Feliz%20Navidad",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Chelsea",
-   "url": "https://x.com/search?q=Chelsea",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Morgan Rogers",
-   "url": "https://x.com/search?q=Morgan%20Rogers",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenDomingo",
-   "url": "https://x.com/search?q=%23BuenDomingo",
    "relevante": false,
    "temas": []
   },
@@ -87,14 +63,44 @@
    "temas": []
   },
   {
-   "tema": "Hermione",
-   "url": "https://x.com/search?q=Hermione",
+   "tema": "#estefinde",
+   "url": "https://x.com/search?q=%23estefinde",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "EPEC",
-   "url": "https://x.com/search?q=EPEC",
+   "tema": "Merino",
+   "url": "https://x.com/search?q=Merino",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Palace",
+   "url": "https://x.com/search?q=Palace",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Slytherin",
+   "url": "https://x.com/search?q=Slytherin",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Havertz",
+   "url": "https://x.com/search?q=Havertz",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Joao Pedro",
+   "url": "https://x.com/search?q=Joao%20Pedro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#BuenDomingo",
+   "url": "https://x.com/search?q=%23BuenDomingo",
    "relevante": false,
    "temas": []
   },
@@ -105,113 +111,107 @@
    "temas": []
   },
   {
-   "tema": "Henderson",
-   "url": "https://x.com/search?q=Henderson",
+   "tema": "Jets",
+   "url": "https://x.com/search?q=Jets",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Fofana",
-   "url": "https://x.com/search?q=Fofana",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Donnarumma",
-   "url": "https://x.com/search?q=Donnarumma",
+   "tema": "Arteta",
+   "url": "https://x.com/search?q=Arteta",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "genk",
+   "tema": "ana rosenfeld",
    "busquedas": "100+",
-   "nota": "Genk v Lommel Odds",
-   "nota_url": "https://sportsbook.fanduel.com/soccer/belgian-pro-league/genk-v-lommel-36458594",
-   "medio": "FanDuel Sportsbook",
+   "nota": "Preocupación por Ana Rosenfeld: sufrió un grave accidente en Uruguay y tuvo que ser operada de urgencia",
+   "nota_url": "https://www.a24.com/primiciasya/preocupacion-ana-rosenfeld-sufrio-un-grave-accidente-uruguay-y-tuvo-que-ser-operada-urgencia-n1629833",
+   "medio": "A24.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "evacuación",
+   "tema": "reino unido",
    "busquedas": "200+",
-   "nota": "El río Paraná alcanzó el nivel de evacuación en el puerto local y ya son 396 las personas asistidas en tres centros",
-   "nota_url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-niveldeevacuacion-municipalidaddesantafe-evacuados_0_mXOHthsIH2.html",
-   "medio": "El Litoral",
+   "nota": "Vodafone Reino Unido, nueva víctima de la oleada de ciberataques",
+   "nota_url": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/27/vodafone-reino-unido-nueva-victima-oleada-ciberataques.html",
+   "medio": "Expansión",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "joão pedro",
-   "busquedas": "100+",
-   "nota": "Chelsea domina o Coventry City e vence pelo Campeonato Inglês",
-   "nota_url": "https://placar.com.br/campeonato-ingles/chelsea-domina-o-coventry-city-e-vence-pelo-campeonato-ingles/",
-   "medio": "Revista PLACAR",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "hábito",
-   "busquedas": "100+",
-   "nota": "Ni gimnasios caros ni rutinas imposibles: el sencillo hábito de diez minutos que comparten las personas más felices cada mañana",
-   "nota_url": "https://viapais.com.ar/vida/gimnasios-caros-rutinas-imposibles-sencillo-habito-minutos-comparten-personas-felices-manana_0_yxD2fqHVCH.html",
-   "medio": "Vía País",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "dia de los inocentes",
-   "busquedas": "100+",
-   "nota": "¿Por qué gastamos bromas el 28 de diciembre? La triste historia que hay detrás de las inocentadas",
-   "nota_url": "https://elfarodelapalma.es/por-que-gastamos-bromas-28-de-diciembre-santos-inocentes/",
-   "medio": "El Faro de La Palma",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "manchester united - nottingham forest",
-   "busquedas": "20000+",
-   "nota": "Mauricio Pochettino confirms DOUBLE Man Utd injury blow as six stars sidelined for Nottingham Forest clash",
-   "nota_url": "https://www.goal.com/en/news/mauricio-pochettino-man-utd-injury-six-stars-nottingham-forest/blt83da6e59097cf6cf",
-   "medio": "Goal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "2025",
+   "tema": "río paraguay",
    "busquedas": "500+",
-   "nota": "Autos 0 km sin vender en Argentina: por qué preocupa el stock de 140.000 unidades",
-   "nota_url": "https://www.elliberal.com.ar/nota/102407/2026/12/autos-0-km-sin-vender-en-argentina--por-que-preocupa-el-stock-de-140000-unidades",
-   "medio": "El Liberal",
+   "nota": "CÁMARA DE COMERCIO, INDUSTRIA Y PRODUCCIÓN DE CLORINDA",
+   "nota_url": "https://www.elcomercial.com.ar/59672-camara-de-comercio-industria-y-produccion-de-clorinda",
+   "medio": "El Comercial",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "enzo francescoli",
+   "tema": "fuerza aérea de los estados unidos",
+   "busquedas": "100+",
+   "nota": "Un informe revela que EE UU no estaba preparado para atacar Irán",
+   "nota_url": "https://www.elcorreo.com/internacional/eeuu/informe-revela-preparado-atacar-iran-20261227195755-ntrc.html",
+   "medio": "El Correo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mercado cambiario",
+   "busquedas": "500+",
+   "nota": "Mercados. Dólar blue hoy en Córdoba: cuál es el valor de referencia de este domingo 27 de diciembre",
+   "nota_url": "https://www.lavoz.com.ar/negocios/dolar-blue-hoy-cordoba-valor-referencia-domingo-27-diciembre_0_ptBP6VtKLm.html",
+   "medio": "La Voz del Interior",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "tomás aranda",
+   "busquedas": "100+",
+   "nota": "Las vacaciones de Tomás Aranda en Brasil: anduvo en monopatín eléctrico y sorprendió a los hinchas de Boca con un cambio de look",
+   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/26/las-vacaciones-de-tomas-aranda-en-brasil-anduvo-en-monopatin-electrico-y-sorprendio-a-los-hinchas-de-boca-con-un-cambio-de-look/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "aerolíneas argentinas",
    "busquedas": "200+",
-   "nota": "Francescoli sobre Longoria: \"Es alguien que necesitábamos desde lo organizativo, que es algo que me falta\"",
-   "nota_url": "https://www.ole.com.ar/river-plate/francescoli-longoria-alguien-necesitabamos-organizativo-falta_3_Rks0w25Cy3.html",
-   "medio": "Olé",
+   "nota": "Desde el 1 de enero Aerolíneas Argentinas suspende vuelos a Bogotá y refuerza Cartagena",
+   "nota_url": "https://www.expreso.info/noticias/transporte/116187_desde_el_1_de_enero_aerolineas_argentinas_suspende_vuelos_bogota_y",
+   "medio": "Expreso - Diario de viajes y turismo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "al-nassr - al wasl",
-   "busquedas": "5000+",
-   "nota": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
-   "nota_url": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6",
-   "medio": "Bolavip US",
+   "tema": "rockets - thunder",
+   "busquedas": "500+",
+   "nota": "Best bets today for all sports: Sunday's picks include Thunder vs. Rockets NBA play [12/27/2026]",
+   "nota_url": "https://www.dimers.com/news/best-bets-12-27-2026-ac",
+   "medio": "Dimers",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "golpe de estado",
+   "tema": "martín demichelis",
+   "busquedas": "500+",
+   "nota": "Familia Menem (Punta del Este): Navidad y Año Nuevo con celebración de cumpleaños.",
+   "nota_url": "https://cadenadelmar.uy/espectaculo/familia-menem-punta-del-este-navidad-y-ano-nuevo-con-celebracion-de-cumpleanos-27851",
+   "medio": "Cadena del Mar",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lily collins",
    "busquedas": "200+",
-   "nota": "“Se está haciendo un trabajo para que la Justicia sea un orgullo para los argentinos”, señaló Milei",
-   "nota_url": "https://www.clarin.com/videos/haciendo-trabajo-justicia-orgullo-argentinos-senalo-milei_3_1nfJbOic11.html",
-   "medio": "Clarín",
-   "relevante": true,
+   "nota": "Eagle-eyed viewers ask 'could they not afford a stunt double' after 'dummy' seen in Emily in Paris",
+   "nota_url": "https://www.newsbreak.com/the-mirror-us-1900780/5091760565852-eagle-eyed-viewers-ask-could-they-not-afford-a-stunt-double-after-dummy-seen-in-emily-in-paris",
+   "medio": "NewsBreak: Local News & Alerts",
+   "relevante": false,
    "temas": []
   }
  ],
