@@ -1,5 +1,5 @@
 {
- "actualizado": "27/12 18:45",
+ "actualizado": "27/12 22:52",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -11,12 +11,6 @@
   {
    "tema": "Harry Potter",
    "url": "https://x.com/search?q=Harry%20Potter",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Arsenal",
-   "url": "https://x.com/search?q=Arsenal",
    "relevante": false,
    "temas": []
   },
@@ -33,8 +27,8 @@
    "temas": []
   },
   {
-   "tema": "Valu Cervantes",
-   "url": "https://x.com/search?q=Valu%20Cervantes",
+   "tema": "Slytherin",
+   "url": "https://x.com/search?q=Slytherin",
    "relevante": false,
    "temas": []
   },
@@ -45,14 +39,14 @@
    "temas": []
   },
   {
-   "tema": "Enzo",
-   "url": "https://x.com/search?q=Enzo",
+   "tema": "Feliz Navidad",
+   "url": "https://x.com/search?q=Feliz%20Navidad",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Feliz Navidad",
-   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "tema": "Valu Cervantes",
+   "url": "https://x.com/search?q=Valu%20Cervantes",
    "relevante": false,
    "temas": []
   },
@@ -63,44 +57,44 @@
    "temas": []
   },
   {
-   "tema": "#estefinde",
-   "url": "https://x.com/search?q=%23estefinde",
+   "tema": "Ravenclaw",
+   "url": "https://x.com/search?q=Ravenclaw",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Merino",
-   "url": "https://x.com/search?q=Merino",
+   "tema": "Recalde",
+   "url": "https://x.com/search?q=Recalde",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Palace",
-   "url": "https://x.com/search?q=Palace",
+   "tema": "#arrocitosrecalentado",
+   "url": "https://x.com/search?q=%23arrocitosrecalentado",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Slytherin",
-   "url": "https://x.com/search?q=Slytherin",
+   "tema": "Hufflepuff",
+   "url": "https://x.com/search?q=Hufflepuff",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Havertz",
-   "url": "https://x.com/search?q=Havertz",
+   "tema": "Enzo",
+   "url": "https://x.com/search?q=Enzo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Joao Pedro",
-   "url": "https://x.com/search?q=Joao%20Pedro",
+   "tema": "La Habana",
+   "url": "https://x.com/search?q=La%20Habana",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#BuenDomingo",
-   "url": "https://x.com/search?q=%23BuenDomingo",
+   "tema": "Venezuela",
+   "url": "https://x.com/search?q=Venezuela",
    "relevante": false,
    "temas": []
   },
@@ -111,22 +105,37 @@
    "temas": []
   },
   {
-   "tema": "Jets",
-   "url": "https://x.com/search?q=Jets",
+   "tema": "EspaÃ±a",
+   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Arteta",
-   "url": "https://x.com/search?q=Arteta",
+   "tema": "Trump",
+   "url": "https://x.com/search?q=Trump",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Gryffindor",
+   "url": "https://x.com/search?q=Gryffindor",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "ana rosenfeld",
-   "busquedas": "100+",
+   "tema": "lakers - grizzlies",
+   "busquedas": "200+",
+   "nota": "Grizzlies vs. Lakers odds and predictions: Memphis at 54% with Luka Doncic, Austin Reaves in doubt",
+   "nota_url": "https://news.kalshi.com/p/grizzlies-vs-lakers-odds-december-27-2026",
+   "medio": "Kalshi News",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "ana rosenfeld accidente",
+   "busquedas": "1000+",
    "nota": "Preocupación por Ana Rosenfeld: sufrió un grave accidente en Uruguay y tuvo que ser operada de urgencia",
    "nota_url": "https://www.a24.com/primiciasya/preocupacion-ana-rosenfeld-sufrio-un-grave-accidente-uruguay-y-tuvo-que-ser-operada-urgencia-n1629833",
    "medio": "A24.com",
@@ -134,83 +143,74 @@
    "temas": []
   },
   {
-   "tema": "reino unido",
-   "busquedas": "200+",
-   "nota": "Vodafone Reino Unido, nueva víctima de la oleada de ciberataques",
-   "nota_url": "https://www.expansion.com/empresas/telecomunicaciones/2026/12/27/vodafone-reino-unido-nueva-victima-oleada-ciberataques.html",
-   "medio": "Expansión",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "río paraguay",
-   "busquedas": "500+",
-   "nota": "CÁMARA DE COMERCIO, INDUSTRIA Y PRODUCCIÓN DE CLORINDA",
-   "nota_url": "https://www.elcomercial.com.ar/59672-camara-de-comercio-industria-y-produccion-de-clorinda",
-   "medio": "El Comercial",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fuerza aérea de los estados unidos",
+   "tema": "morgan freeman",
    "busquedas": "100+",
-   "nota": "Un informe revela que EE UU no estaba preparado para atacar Irán",
-   "nota_url": "https://www.elcorreo.com/internacional/eeuu/informe-revela-preparado-atacar-iran-20261227195755-ntrc.html",
-   "medio": "El Correo",
+   "nota": "2 big things we're watching in the stock market in the week ahead",
+   "nota_url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "medio": "CNBC",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "mercado cambiario",
-   "busquedas": "500+",
-   "nota": "Mercados. Dólar blue hoy en Córdoba: cuál es el valor de referencia de este domingo 27 de diciembre",
-   "nota_url": "https://www.lavoz.com.ar/negocios/dolar-blue-hoy-cordoba-valor-referencia-domingo-27-diciembre_0_ptBP6VtKLm.html",
-   "medio": "La Voz del Interior",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tomás aranda",
+   "tema": "apolo 8",
    "busquedas": "100+",
-   "nota": "Las vacaciones de Tomás Aranda en Brasil: anduvo en monopatín eléctrico y sorprendió a los hinchas de Boca con un cambio de look",
-   "nota_url": "https://tn.com.ar/deportes/futbol/2026/12/26/las-vacaciones-de-tomas-aranda-en-brasil-anduvo-en-monopatin-electrico-y-sorprendio-a-los-hinchas-de-boca-con-un-cambio-de-look/",
-   "medio": "TN",
+   "nota": "Apolo 8: la misión que llevó por primera vez seres humanos a la órbita lunar",
+   "nota_url": "https://www.cadena3.com/noticia/ars-magna/apolo-8-la-mision-que-llevo-por-primera-vez-seres-humanos-a-la-orbita-lunar_625319",
+   "medio": "Cadena 3 Argentina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "aerolíneas argentinas",
-   "busquedas": "200+",
-   "nota": "Desde el 1 de enero Aerolíneas Argentinas suspende vuelos a Bogotá y refuerza Cartagena",
-   "nota_url": "https://www.expreso.info/noticias/transporte/116187_desde_el_1_de_enero_aerolineas_argentinas_suspende_vuelos_bogota_y",
-   "medio": "Expreso - Diario de viajes y turismo",
+   "tema": "loteria de santa fe",
+   "busquedas": "1000+",
+   "nota": "Resultados del Quini 6: sorteo 3.438 dejó pozos vacantes y 62 ganadores en Siempre Sale",
+   "nota_url": "https://www.cadena3.com/noticia/sociedad/resultados-del-quini-6-sorteo-3438-dejo-pozos-vacantes-y-62-ganadores-en-siempre-sale_625399",
+   "medio": "Cadena 3 Argentina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "rockets - thunder",
+   "tema": "warriors - timberwolves",
    "busquedas": "500+",
-   "nota": "Best bets today for all sports: Sunday's picks include Thunder vs. Rockets NBA play [12/27/2026]",
-   "nota_url": "https://www.dimers.com/news/best-bets-12-27-2026-ac",
-   "medio": "Dimers",
+   "nota": "Player Props, Picks & Injury Reports for T-wolves vs Warriors",
+   "nota_url": "https://www.sportsbettingdime.com/news/nba/player-props-picks-injury-reports-t-wolves-vs-warriors/",
+   "medio": "Sports Betting Dime",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "martín demichelis",
-   "busquedas": "500+",
-   "nota": "Familia Menem (Punta del Este): Navidad y Año Nuevo con celebración de cumpleaños.",
-   "nota_url": "https://cadenadelmar.uy/espectaculo/familia-menem-punta-del-este-navidad-y-ano-nuevo-con-celebracion-de-cumpleanos-27851",
-   "medio": "Cadena del Mar",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lily collins",
+   "tema": "nuggets - pacers",
    "busquedas": "200+",
-   "nota": "Eagle-eyed viewers ask 'could they not afford a stunt double' after 'dummy' seen in Emily in Paris",
-   "nota_url": "https://www.newsbreak.com/the-mirror-us-1900780/5091760565852-eagle-eyed-viewers-ask-could-they-not-afford-a-stunt-double-after-dummy-seen-in-emily-in-paris",
-   "medio": "NewsBreak: Local News & Alerts",
+   "nota": "Denver faces Indiana, aims for 4th straight win",
+   "nota_url": "https://www.foxsports.com/articles/nba/denver-faces-indiana-aims-for-4th-straight-win",
+   "medio": "FOX Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "armada paraguaya",
+   "busquedas": "100+",
+   "nota": "Argentina autorizó el ingreso de buques paraguayos para asistir a los afectados por las inundaciones",
+   "nota_url": "https://www.perfil.com/internacional/argentina-autorizo-el-ingreso-de-buques-paraguayos-para-asistir-a-los-afectados-por-las-inundaciones-aXqYF9W6SYQW",
+   "medio": "Perfil",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "denosh bennett",
+   "busquedas": "100+",
+   "nota": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+   "nota_url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+   "medio": "Variety",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "aterrizaje",
+   "busquedas": "100+",
+   "nota": "AAC dice incidente de avioneta que se salió de la pista en Ahuachapán no provocó lesionados",
+   "nota_url": "https://diario.elmundo.sv/nacionales/aac-dice-incidente-de-avioneta-que-se-salio-de-la-pista-en-ahuachapan-no-provoco-lesionados",
+   "medio": "Diario El Mundo",
    "relevante": false,
    "temas": []
   }
