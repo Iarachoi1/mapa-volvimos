@@ -1,5 +1,5 @@
 {
- "actualizado": "27/12 22:52",
+ "actualizado": "28/12 06:09",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,98 +15,8 @@
    "temas": []
   },
   {
-   "tema": "frank ocean",
-   "url": "https://x.com/search?q=frank%20ocean",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Snape",
-   "url": "https://x.com/search?q=Snape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Slytherin",
-   "url": "https://x.com/search?q=Slytherin",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Jimena BarÃ³n",
-   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Feliz Navidad",
-   "url": "https://x.com/search?q=Feliz%20Navidad",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Valu Cervantes",
-   "url": "https://x.com/search?q=Valu%20Cervantes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "CataluÃ±a",
-   "url": "https://x.com/search?q=Catalu%C3%83%C2%B1a",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Ravenclaw",
-   "url": "https://x.com/search?q=Ravenclaw",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Recalde",
-   "url": "https://x.com/search?q=Recalde",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#arrocitosrecalentado",
-   "url": "https://x.com/search?q=%23arrocitosrecalentado",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Hufflepuff",
-   "url": "https://x.com/search?q=Hufflepuff",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Enzo",
-   "url": "https://x.com/search?q=Enzo",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "La Habana",
    "url": "https://x.com/search?q=La%20Habana",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Venezuela",
-   "url": "https://x.com/search?q=Venezuela",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Castro",
-   "url": "https://x.com/search?q=Castro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "EspaÃ±a",
-   "url": "https://x.com/search?q=Espa%C3%83%C2%B1a",
    "relevante": false,
    "temas": []
   },
@@ -117,100 +27,190 @@
    "temas": []
   },
   {
+   "tema": "frank ocean",
+   "url": "https://x.com/search?q=frank%20ocean",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Slytherin",
+   "url": "https://x.com/search?q=Slytherin",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ravenclaw",
+   "url": "https://x.com/search?q=Ravenclaw",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Snape",
+   "url": "https://x.com/search?q=Snape",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Hufflepuff",
+   "url": "https://x.com/search?q=Hufflepuff",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Feliz Navidad",
+   "url": "https://x.com/search?q=Feliz%20Navidad",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Recalde",
+   "url": "https://x.com/search?q=Recalde",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "CataluÃ±a",
+   "url": "https://x.com/search?q=Catalu%C3%83%C2%B1a",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Castro",
+   "url": "https://x.com/search?q=Castro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Jimena BarÃ³n",
+   "url": "https://x.com/search?q=Jimena%20Bar%C3%83%C2%B3n",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "Gryffindor",
    "url": "https://x.com/search?q=Gryffindor",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "valu cervantes",
+   "url": "https://x.com/search?q=valu%20cervantes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "EEUU",
+   "url": "https://x.com/search?q=EEUU",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#buendomingo",
+   "url": "https://x.com/search?q=%23buendomingo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Enzo",
+   "url": "https://x.com/search?q=Enzo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Camilota",
+   "url": "https://x.com/search?q=Camilota",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "lakers - grizzlies",
+   "tema": "milei",
+   "busquedas": "1000+",
+   "nota": "Milei dijo que apoyar la liberación de Cuba es una “obligación moral” y viaja a EE.UU. para mostrarse con Trump",
+   "nota_url": "https://www.lanacion.com.ar/politica/convocado-por-trump-milei-analiza-viajar-a-estados-unidos-para-la-cumbre-del-escudo-de-las-americas-nid27122026/",
+   "medio": "La Nación",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "marta fort",
    "busquedas": "200+",
-   "nota": "Grizzlies vs. Lakers odds and predictions: Memphis at 54% with Luka Doncic, Austin Reaves in doubt",
-   "nota_url": "https://news.kalshi.com/p/grizzlies-vs-lakers-odds-december-27-2026",
-   "medio": "Kalshi News",
+   "nota": "Marta Fort renovó su look con reflejos rosados: el cambio de color que anticipa el verano",
+   "nota_url": "https://www.parati.com.ar/belleza/marta-fort-renovo-su-look-con-reflejos-rosados-el-cambio-de-color-que-anticipa-el-verano/",
+   "medio": "Revista Para Ti",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "ana rosenfeld accidente",
-   "busquedas": "1000+",
-   "nota": "Preocupación por Ana Rosenfeld: sufrió un grave accidente en Uruguay y tuvo que ser operada de urgencia",
-   "nota_url": "https://www.a24.com/primiciasya/preocupacion-ana-rosenfeld-sufrio-un-grave-accidente-uruguay-y-tuvo-que-ser-operada-urgencia-n1629833",
-   "medio": "A24.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "morgan freeman",
-   "busquedas": "100+",
-   "nota": "2 big things we're watching in the stock market in the week ahead",
-   "nota_url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "medio": "CNBC",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "apolo 8",
-   "busquedas": "100+",
-   "nota": "Apolo 8: la misión que llevó por primera vez seres humanos a la órbita lunar",
-   "nota_url": "https://www.cadena3.com/noticia/ars-magna/apolo-8-la-mision-que-llevo-por-primera-vez-seres-humanos-a-la-orbita-lunar_625319",
-   "medio": "Cadena 3 Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "loteria de santa fe",
-   "busquedas": "1000+",
-   "nota": "Resultados del Quini 6: sorteo 3.438 dejó pozos vacantes y 62 ganadores en Siempre Sale",
-   "nota_url": "https://www.cadena3.com/noticia/sociedad/resultados-del-quini-6-sorteo-3438-dejo-pozos-vacantes-y-62-ganadores-en-siempre-sale_625399",
-   "medio": "Cadena 3 Argentina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "warriors - timberwolves",
+   "tema": "tsunami meteorológico brasil",
    "busquedas": "500+",
-   "nota": "Player Props, Picks & Injury Reports for T-wolves vs Warriors",
-   "nota_url": "https://www.sportsbettingdime.com/news/nba/player-props-picks-injury-reports-t-wolves-vs-warriors/",
-   "medio": "Sports Betting Dime",
+   "nota": "Vendaval mobilizou equipes de sete quartéis do Corpo de Bombeiros no Sul de SC",
+   "nota_url": "https://engeplus.com.br/noticia/vendaval-mobilizou-equipes-de-sete-quarteis-do-corpo-de-bombeiros-no-sul-de-sc",
+   "medio": "Portal Engeplus",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "nuggets - pacers",
+   "tema": "imanol machuca",
+   "busquedas": "100+",
+   "nota": "Luchó con AFA para lograr su habilitación en el Clausura y Gustavo Álvarez lo echó de Independiente",
+   "nota_url": "https://elintransigente.com/2026/12/26/lucho-afa-lograr-habilitacion-clausura-gustavo-alvarez-echo-independiente/",
+   "medio": "El Intransigente",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "cuando es el dia de los inocentes",
    "busquedas": "200+",
-   "nota": "Denver faces Indiana, aims for 4th straight win",
-   "nota_url": "https://www.foxsports.com/articles/nba/denver-faces-indiana-aims-for-4th-straight-win",
-   "medio": "FOX Sports",
+   "nota": "¡Feliz Día de los Santos Inocentes! 25 frases para enviar por WhatsApp a tu familia y amigos",
+   "nota_url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-28/1qrt-feliz-dia-santos-inocentes-frases-enviar-whatsapp-familia-amigos_4493196/",
+   "medio": "El Confidencial",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "armada paraguaya",
-   "busquedas": "100+",
-   "nota": "Argentina autorizó el ingreso de buques paraguayos para asistir a los afectados por las inundaciones",
-   "nota_url": "https://www.perfil.com/internacional/argentina-autorizo-el-ingreso-de-buques-paraguayos-para-asistir-a-los-afectados-por-las-inundaciones-aXqYF9W6SYQW",
-   "medio": "Perfil",
+   "tema": "gaspi",
+   "busquedas": "1000+",
+   "nota": "El emotivo homenaje a Gaspi en Párense de Manos IV",
+   "nota_url": "https://www.mdzol.com/mdz-show/2026/12/19/el-emotivo-homenaje-a-gaspi-en-parense-de-manos-iv-2003321.html",
+   "medio": "MDZ Online",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "denosh bennett",
-   "busquedas": "100+",
-   "nota": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-   "nota_url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
-   "medio": "Variety",
+   "tema": "mendoza",
+   "busquedas": "1000+",
+   "nota": "Mendoza: qué día llegarán las tormentas y cuándo refresca",
+   "nota_url": "https://elnueve.com/mendoza/mendoza-que-dia-llegaran-las-tormentas-y-cuando-refresca_20261227/",
+   "medio": "Canal 9 Televida",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "aterrizaje",
+   "tema": "clippers - 76ers",
+   "busquedas": "500+",
+   "nota": "Game Recap: 76ers 119, Clippers 117 (Dec. 27)",
+   "nota_url": "https://www.nba.com/watch/video/game-recap-76ers-119-clippers-117-dec-27",
+   "medio": "NBA.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lucas blondel",
    "busquedas": "100+",
-   "nota": "AAC dice incidente de avioneta que se salió de la pista en Ahuachapán no provocó lesionados",
-   "nota_url": "https://diario.elmundo.sv/nacionales/aac-dice-incidente-de-avioneta-que-se-salio-de-la-pista-en-ahuachapan-no-provoco-lesionados",
-   "medio": "Diario El Mundo",
+   "nota": "Úbeda no lo quiso, vuelve a Boca en 2027 y Argentinos lo quiere",
+   "nota_url": "https://urgente24.com/golazo24/ubeda-no-lo-quiso-vuelve-boca-2027-y-argentinos-lo-quiere-n639286",
+   "medio": "Urgente24",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "corrupción",
+   "busquedas": "100+",
+   "nota": "La Justicia ordenó nuevas medidas en la causa por la mansión que salpica a Tapia",
+   "nota_url": "https://elintransigente.com/2026/12/27/justicia-ordeno-nuevas-medidas-causa-mansion-salpica-tapia/",
+   "medio": "El Intransigente",
    "relevante": false,
    "temas": []
   }
