@@ -1,5 +1,5 @@
 {
- "actualizado": "29/12 00:21",
+ "actualizado": "29/12 08:53",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -15,14 +15,14 @@
    "temas": []
   },
   {
-   "tema": "Miami",
-   "url": "https://x.com/search?q=Miami",
+   "tema": "#BuenMartes",
+   "url": "https://x.com/search?q=%23BuenMartes",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#MasterChefCelebrity",
-   "url": "https://x.com/search?q=%23MasterChefCelebrity",
+   "tema": "Miami",
+   "url": "https://x.com/search?q=Miami",
    "relevante": false,
    "temas": []
   },
@@ -39,20 +39,26 @@
    "temas": []
   },
   {
-   "tema": "AmÃ©rica Latina",
-   "url": "https://x.com/search?q=Am%C3%83%C2%A9rica%20Latina",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "lana",
    "url": "https://x.com/search?q=lana",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "La Toretto",
-   "url": "https://x.com/search?q=La%20Toretto",
+   "tema": "#FelizMartes",
+   "url": "https://x.com/search?q=%23FelizMartes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "AmÃ©rica Latina",
+   "url": "https://x.com/search?q=Am%C3%83%C2%A9rica%20Latina",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ethel",
+   "url": "https://x.com/search?q=Ethel",
    "relevante": false,
    "temas": []
   },
@@ -63,8 +69,8 @@
    "temas": []
   },
   {
-   "tema": "ethel",
-   "url": "https://x.com/search?q=ethel",
+   "tema": "La Toretto",
+   "url": "https://x.com/search?q=La%20Toretto",
    "relevante": false,
    "temas": []
   },
@@ -87,43 +93,82 @@
    "temas": []
   },
   {
-   "tema": "Walter Armand",
-   "url": "https://x.com/search?q=Walter%20Armand",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Felicitas Alvite",
-   "url": "https://x.com/search?q=Felicitas%20Alvite",
-   "relevante": false,
-   "temas": []
-  },
-  {
    "tema": "Francia",
    "url": "https://x.com/search?q=Francia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CataluÃ±a",
-   "url": "https://x.com/search?q=Catalu%C3%83%C2%B1a",
+   "tema": "#CatalanChanta",
+   "url": "https://x.com/search?q=%23CatalanChanta",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "IrÃ¡n",
-   "url": "https://x.com/search?q=Ir%C3%83%C2%A1n",
+   "tema": "#ElClubDelMoro",
+   "url": "https://x.com/search?q=%23ElClubDelMoro",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Marco Rubio",
-   "url": "https://x.com/search?q=Marco%20Rubio",
+   "tema": "MuniSim",
+   "url": "https://x.com/search?q=MuniSim",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Napalm",
+   "url": "https://x.com/search?q=%23Napalm",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
+  {
+   "tema": "keanu reeves",
+   "busquedas": "100+",
+   "nota": "Keanu Reeves’ Action Masterpiece Is About to Disappear From Free Streaming",
+   "nota_url": "https://www.polygon.com/john-wick-leaving-tubi-december-2026/",
+   "medio": "Polygon.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "unicornio negro",
+   "busquedas": "500+",
+   "nota": "¿Vale la pena ser influencer?",
+   "nota_url": "https://lucesdelsiglo.com/2026/12/28/vale-la-pena-ser-influencer-opinion/",
+   "medio": "Luces del Siglo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "camarones",
+   "busquedas": "100+",
+   "nota": "Invasión de 'camaroncitos' en playas marplatenses: recomiendan no comerlos",
+   "nota_url": "https://www.continental.com.ar/2026-12-28/invasion-de-camaroncitos-en-playas-marplatenses-recomiendan-no-comerlos-153454/",
+   "medio": "Radio Continental",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "nuggets - timberwolves",
+   "busquedas": "1000+",
+   "nota": "Wolves snap two-game skid in team effort vs Denver",
+   "nota_url": "https://sports.yahoo.com/general/videos/wolves-snap-two-game-skid-064101298.html",
+   "medio": "Yahoo Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "carlos presti",
+   "busquedas": "200+",
+   "nota": "Denuncian un hackeo a los sistemas del Ejército",
+   "nota_url": "https://www.eltribuno.com/nacionales/2026-12-29-0-0-0-denuncian-un-hackeo-a-los-sistemas-del-ejercito",
+   "medio": "El Tribuno",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "mpox",
    "busquedas": "100+",
@@ -134,11 +179,20 @@
    "temas": []
   },
   {
+   "tema": "julián andrés quiñones",
+   "busquedas": "1000+",
+   "nota": "Julián Quiñones celebra Navidad en México tras un 2026 de récords",
+   "nota_url": "https://panoramaecuador.com/deportes/julian-quinones-celebra-navidad-mexico-goleador-2026-20261225.html",
+   "medio": "Panorama Ecuador",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "boston celtics",
-   "busquedas": "100+",
-   "nota": "What to watch for when Seahawks face Rams, plus Bob Condotta’s prediction",
-   "nota_url": "https://www.seattletimes.com/sports/seahawks/seahawks-vs-rams-what-to-watch-prediction-for-week-16-christmas-game/",
-   "medio": "The Seattle Times",
+   "busquedas": "200+",
+   "nota": "Streaking Celtics, led by Jayson Tatum, have found fast cohesion following Jaylen Brown trade",
+   "nota_url": "https://www.foxsports.com/articles/nba/streaking-celtics-led-by-jayson-tatum-have-found-fast-cohesion-following-jaylen-brown-trade",
+   "medio": "FOX Sports",
    "relevante": false,
    "temas": []
   },
@@ -154,63 +208,9 @@
   {
    "tema": "cooperativa",
    "busquedas": "100+",
-   "nota": "El presidente de la CEB le puso al año un \"once\" y anunció inversión en producir energía barilochense",
-   "nota_url": "https://baribache3000.com.ar/nota/7548/el-presidente-de-la-ceb-le-puso-al-ano-un-once-y-anuncio-inversion-en-producir-energia-barilochense/",
-   "medio": "Bache3000",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "29 de diciembre",
-   "busquedas": "200+",
-   "nota": "Feriado oficial por el Gobierno de la Provincia | Declaran descanso obligatorio para el próximo martes 29 de diciembre y no habrá jornada laboral para estos habitantes de Coronel Dorrego",
-   "nota_url": "https://www.cronista.com/informacion-gral/feriado-oficial-por-el-gobierno-de-la-provincia-declaran-descanso-obligatorio-para-el-proximo-martes-29-de-diciembre-y-no-habra-jornada-laboral-para-estos-habitantes-de-coronel-dorrego/",
-   "medio": "El Cronista",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "miriam lanzoni",
-   "busquedas": "100+",
-   "nota": "El polémico episodio que vivió una actriz de El Trece contra sus vecinos: \"Hijo de re mil p...\"",
-   "nota_url": "https://www.eldestapeweb.com/espectaculos/polemico-episodio-vivio-actriz-trece-vecinos-hijo-re-mil-p-20261228133656",
-   "medio": "El Destape",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "guillermo coppola",
-   "busquedas": "500+",
-   "nota": "Internaron de urgencia a Guillermo Coppola",
-   "nota_url": "https://www.ellitoral.com/show/guillermocoppola-lauraubfal-insuficienciacardiaca-diegomaradona-anamaferreira-futbolargentino-ciudadmagazine_0_dpuvi1Gzja.html",
-   "medio": "El Litoral",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "mi telefe en vivo",
-   "busquedas": "200+",
-   "nota": "La PDI detuvo a un joven de 21 años y secuestró una moto robada tras un violento asalto a mano armada",
-   "nota_url": "https://radiorafaela.com.ar/policiales/la-pdi-detuvo-a-un-joven-de-21-anos-y-secuestro-una-moto-robada-tras-un-violento-asalto-a-mano-armada",
-   "medio": "Radio Rafaela",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "suns - warriors",
-   "busquedas": "1000+",
-   "nota": "Experts Love These Prop Bets for Suns vs Warriors",
-   "nota_url": "https://www.si.com/nba/suns/onsi/experts-love-these-prop-bets-phoenix-suns-golden-state-warriors",
-   "medio": "Sports Illustrated",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "fuego",
-   "busquedas": "200+",
-   "nota": "Incendio en Cipolletti: bomberos trabajan en el galpón de Imaz y el viento dificulta las tareas",
-   "nota_url": "https://www.cipo360.com.ar/noticias/2026/12/28/89610-incendio-en-cipolletti-bomberos-trabajan-en-el-galpon-de-imaz-y-el-viento-dificulta-las-tareas",
-   "medio": "Cipo360",
+   "nota": "La Cooperativa Eléctrica realizará un corte de energía este martes en una zona",
+   "nota_url": "https://despertarentrerriano.com/la-cooperativa-electrica-realizara-un-corte-de-energia-este-martes-en-una-zona-de-concordia/",
+   "medio": "Despertar Entrerriano",
    "relevante": false,
    "temas": []
   }
