@@ -1,5 +1,5 @@
 {
- "actualizado": "29/12 22:03",
+ "actualizado": "30/12 05:52",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,14 +9,20 @@
    "temas": []
   },
   {
-   "tema": "#HAPPYVDAY",
-   "url": "https://x.com/search?q=%23HAPPYVDAY",
+   "tema": "#patagoniatwt",
+   "url": "https://x.com/search?q=%23patagoniatwt",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "La Habana",
-   "url": "https://x.com/search?q=La%20Habana",
+   "tema": "baekhyun",
+   "url": "https://x.com/search?q=baekhyun",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#HAPPYVDAY",
+   "url": "https://x.com/search?q=%23HAPPYVDAY",
    "relevante": false,
    "temas": []
   },
@@ -33,20 +39,32 @@
    "temas": []
   },
   {
-   "tema": "#integracionharrypotter",
-   "url": "https://x.com/search?q=%23integracionharrypotter",
+   "tema": "CÃ³rdoba",
+   "url": "https://x.com/search?q=C%C3%83%C2%B3rdoba",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#potterhead",
-   "url": "https://x.com/search?q=%23potterhead",
+   "tema": "La Habana",
+   "url": "https://x.com/search?q=La%20Habana",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "River",
-   "url": "https://x.com/search?q=River",
+   "tema": "MuniSim",
+   "url": "https://x.com/search?q=MuniSim",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "FELIZ CUMPLEAÃOS SOL",
+   "url": "https://x.com/search?q=FELIZ%20CUMPLEA%C3%83%C2%91OS%20SOL",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "chanyeol",
+   "url": "https://x.com/search?q=chanyeol",
    "relevante": false,
    "temas": []
   },
@@ -57,160 +75,142 @@
    "temas": []
   },
   {
-   "tema": "#hptwt",
-   "url": "https://x.com/search?q=%23hptwt",
+   "tema": "#integracionharrypotter",
+   "url": "https://x.com/search?q=%23integracionharrypotter",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Munisim",
-   "url": "https://x.com/search?q=Munisim",
+   "tema": "#MasterChefCelebrity",
+   "url": "https://x.com/search?q=%23MasterChefCelebrity",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Fidel",
-   "url": "https://x.com/search?q=Fidel",
+   "tema": "AmÃ©ricas",
+   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rusia",
-   "url": "https://x.com/search?q=Rusia",
+   "tema": "Medina",
+   "url": "https://x.com/search?q=Medina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Adorni",
-   "url": "https://x.com/search?q=Adorni",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "IrÃ­a",
-   "url": "https://x.com/search?q=Ir%C3%83%C2%ADa",
+   "tema": "Montoro",
+   "url": "https://x.com/search?q=Montoro",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Aldao",
-   "url": "https://x.com/search?q=Aldao",
+   "tema": "Castro",
+   "url": "https://x.com/search?q=Castro",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rulli",
-   "url": "https://x.com/search?q=Rulli",
+   "tema": "Escudo",
+   "url": "https://x.com/search?q=Escudo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Lito",
-   "url": "https://x.com/search?q=Lito",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "UATRE",
-   "url": "https://x.com/search?q=UATRE",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "CONICET",
-   "url": "https://x.com/search?q=CONICET",
+   "tema": "Xiumin",
+   "url": "https://x.com/search?q=Xiumin",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "pronóstico",
-   "busquedas": "500+",
-   "nota": "Alerta meteorológica amarilla por lluvias y tormentas para las próximas horas",
-   "nota_url": "https://diarioelinformante.com.ar/alerta-meteorologica-amarilla-por-lluvias-y-tormentas-para-las-proximas-horas/",
-   "medio": "El Informante",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "diogenes vinicius",
-   "busquedas": "200+",
-   "nota": "Desaparecimento de Diógenes: goleiro dos Santos brilhou em clássico e virou titular na reta final da temporada",
-   "nota_url": "https://www.terra.com.br/esportes/santos/desaparecimento-de-diogenes-goleiro-dos-santos-brilhou-em-classico-e-virou-titular-na-reta-final-da-temporada,02a856f5abea867975c2910476b85d36duhzcmks.html",
-   "medio": "Terra",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "la voz del interior",
+   "tema": "encontraron a facundo herrera",
    "busquedas": "1000+",
-   "nota": "EN VIVO l La tormenta llegó con fuertes ráfagas y lluvia a Córdoba en medio del alerta",
-   "nota_url": "https://eldoce.tv/actualidad/2026/12/29/alerta-en-cordoba-la-tormenta-llego-con-fuertes-rafagas-a-la-capital/",
-   "medio": "eldoce",
+   "nota": "“Cuando se cayó, cambiaron gente a otro barco”: el relato del padre de Facundo sobre la búsqueda en el río Luján",
+   "nota_url": "https://www.clarin.com/videos/cayo-cambiaron-gente-barco-relato-padre-facundo-busqueda-rio-lujan_3_i1UJ9F74Oo.html",
+   "medio": "Clarin.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima rio cuarto",
+   "tema": "clima rosario",
    "busquedas": "100+",
-   "nota": "Clima en Río Cuarto hoy: cuál es el pronóstico del tiempo para el 29 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/cordoba/rio-cuarto/clima-en-rio-cuarto-hoy-cual-es-el-pronostico-del-tiempo-para-el-29-de-diciembre-de-2026-nid28122026/",
-   "medio": "La Nación",
+   "nota": "El SMN anticipa ráfagas de hasta 75 km/h para el miércoles en el sur santafesino",
+   "nota_url": "https://region360.com.ar/2026/12/29/el-smn-anticipa-rafagas-de-hasta-75-km-h-para-el-miercoles-en-el-sur-santafesino/",
+   "medio": "Región 360",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "grizzlies - spurs",
+   "tema": "angel de brito",
    "busquedas": "200+",
-   "nota": "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
-   "nota_url": "https://sports.yahoo.com/nba/articles/grizzlies-await-victor-wembanyama-spurs-194512594.html",
-   "medio": "Yahoo Sports",
+   "nota": "Su futuro. Ángel de Brito dejó LAM y compartió un mensaje en X alimentó rumores",
+   "nota_url": "https://www.lavoz.com.ar/espectaculos/angel-brito-dejo-lam-compartio-mensaje-x-alimento-rumores_0_QSMHxUBJcp.html",
+   "medio": "La Voz del Interior",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "todo noticias",
+   "tema": "trail blazers - nets",
+   "busquedas": "200+",
+   "nota": "Nets can’t come back vs the Trail Blazers, lose 132-118",
+   "nota_url": "https://www.netsdaily.com/nets-scores-results/118414/nets-vs-trail-blazers-132-118-julius-randle-mikel-brown-jr",
+   "medio": "NetsDaily",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "nicole neumann y manu urcera",
+   "busquedas": "200+",
+   "nota": "Aseguran que Nicole Neumann y Manu Urcera se separaron y revelaron escandalosos detalles: \"Es un bandido\"",
+   "nota_url": "https://www.a24.com/primiciasya/aseguran-que-nicole-neumann-y-manu-urcera-se-separaron-y-revelaron-escandalosos-detalles-es-un-bandido-n1630615",
+   "medio": "A24.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "exo",
+   "busquedas": "100+",
+   "nota": "EXO-CBX to Leave EXO Jan. 8 as SM Contracts End After Three-Year Dispute [Breakthrough]",
+   "nota_url": "https://www.mk.co.kr/en/musics/12246168",
+   "medio": "매일경제",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "miami heat",
+   "busquedas": "100+",
+   "nota": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
+   "nota_url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets",
+   "medio": "Fox News",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "kings - 76ers",
    "busquedas": "500+",
-   "nota": "“Agarró a mis bebés y me los tiró al piso”: el estremecedor relato de la madre de los mellizos asesinados en Misiones",
-   "nota_url": "https://tn.com.ar/policiales/2026/12/29/agarro-a-mis-bebes-y-me-los-tiro-al-piso-el-estremecedor-relato-de-la-madre-de-los-mellizos-asesinados-en-misiones/",
-   "medio": "TN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "hornets - magic",
-   "busquedas": "200+",
-   "nota": "Orlando Magic at Charlotte Hornets: Game Preview",
-   "nota_url": "https://orlandomagic.com/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+   "nota": "Sacramento Kings vs. Philadelphia 76ers - 2nd Half Highlights",
+   "nota_url": "https://www.nba.com/watch/video/sacramento-kings-vs-philadelphia-76ers-2nd-half-highlights-2?plsrc=nba&collection=lebron-james",
    "medio": "NBA.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima merlo",
-   "busquedas": "100+",
-   "nota": "Clima en Morón hoy: cuál es el pronóstico del tiempo para el 29 de diciembre de 2026",
-   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/moron/clima-en-moron-hoy-cual-es-el-pronostico-del-tiempo-para-el-29-de-diciembre-de-2026-nid28122026/",
-   "medio": "La Nación",
+   "tema": "cromañon",
+   "busquedas": "500+",
+   "nota": "A 22 años de Cromañón: movilización desde Plaza de Mayo y recital con Fontanet en La Paternal",
+   "nota_url": "https://www.perfil.com/sociedad/a-22-anos-de-cromanon-movilizacion-desde-plaza-de-mayo-y-recital-con-fontanet-en-la-paternal-az0N10W9A8i3",
+   "medio": "Perfil",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "pacers - clippers",
-   "busquedas": "200+",
-   "nota": "Pacers Host Clippers After 125-102 Loss to Nuggets",
-   "nota_url": "https://bvmsports.com/2026/12/28/pacers-host-clippers-after-125-102-loss-to-nuggets/",
-   "medio": "BVM Sports",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "eduardo taiano",
-   "busquedas": "100+",
-   "nota": "La PIA apeló ante la Cámara de Casación los sobreseimientos en la causa $LIBRA",
-   "nota_url": "https://www.infobae.com/judiciales/2026/12/29/la-pia-apelo-ante-la-camara-de-casacion-los-sobreseimientos-en-la-causa-libra/",
-   "medio": "Infobae",
+   "tema": "lakers - rockets",
+   "busquedas": "2000+",
+   "nota": "Luka Doncic News: Cooks for 40-point double-double",
+   "nota_url": "https://www.rotowire.com/basketball/headlines/luka-doncic-news-cooks-for-40-point-double-double-546211",
+   "medio": "RotoWire",
    "relevante": false,
    "temas": []
   }
