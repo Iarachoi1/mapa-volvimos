@@ -1,10 +1,22 @@
 {
- "actualizado": "30/12 05:52",
+ "actualizado": "30/12 13:43",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Cuba",
    "url": "https://x.com/search?q=Cuba",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Trump",
+   "url": "https://x.com/search?q=Trump",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#espinozagobernador",
+   "url": "https://x.com/search?q=%23espinozagobernador",
    "relevante": false,
    "temas": []
   },
@@ -15,14 +27,32 @@
    "temas": []
   },
   {
-   "tema": "baekhyun",
-   "url": "https://x.com/search?q=baekhyun",
+   "tema": "CÃ³rdoba",
+   "url": "https://x.com/search?q=C%C3%83%C2%B3rdoba",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#HAPPYVDAY",
-   "url": "https://x.com/search?q=%23HAPPYVDAY",
+   "tema": "EEUU",
+   "url": "https://x.com/search?q=EEUU",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Facundo Herrera",
+   "url": "https://x.com/search?q=Facundo%20Herrera",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "KNOW TEASER IMAGES 2",
+   "url": "https://x.com/search?q=KNOW%20TEASER%20IMAGES%202",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "baekhyun",
+   "url": "https://x.com/search?q=baekhyun",
    "relevante": false,
    "temas": []
   },
@@ -33,26 +63,8 @@
    "temas": []
   },
   {
-   "tema": "#HappyBirthdayTaehyung",
-   "url": "https://x.com/search?q=%23HappyBirthdayTaehyung",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "CÃ³rdoba",
-   "url": "https://x.com/search?q=C%C3%83%C2%B3rdoba",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "La Habana",
-   "url": "https://x.com/search?q=La%20Habana",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "MuniSim",
-   "url": "https://x.com/search?q=MuniSim",
+   "tema": "AmÃ©ricas",
+   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
    "relevante": false,
    "temas": []
   },
@@ -63,50 +75,32 @@
    "temas": []
   },
   {
-   "tema": "chanyeol",
-   "url": "https://x.com/search?q=chanyeol",
+   "tema": "CromaÃ±Ã³n",
+   "url": "https://x.com/search?q=Croma%C3%83%C2%B1%C3%83%C2%B3n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Miami",
-   "url": "https://x.com/search?q=Miami",
+   "tema": "CONICET",
+   "url": "https://x.com/search?q=CONICET",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#integracionharrypotter",
-   "url": "https://x.com/search?q=%23integracionharrypotter",
+   "tema": "#HAPPYVDAY",
+   "url": "https://x.com/search?q=%23HAPPYVDAY",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#MasterChefCelebrity",
-   "url": "https://x.com/search?q=%23MasterChefCelebrity",
+   "tema": "BÃºzios",
+   "url": "https://x.com/search?q=B%C3%83%C2%BAzios",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "AmÃ©ricas",
-   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Medina",
-   "url": "https://x.com/search?q=Medina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Montoro",
-   "url": "https://x.com/search?q=Montoro",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Castro",
-   "url": "https://x.com/search?q=Castro",
+   "tema": "DiÃ³genes Vinicius",
+   "url": "https://x.com/search?q=Di%C3%83%C2%B3genes%20Vinicius",
    "relevante": false,
    "temas": []
   },
@@ -117,100 +111,106 @@
    "temas": []
   },
   {
-   "tema": "Xiumin",
-   "url": "https://x.com/search?q=Xiumin",
+   "tema": "#ElClubDelMoro",
+   "url": "https://x.com/search?q=%23ElClubDelMoro",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#integracionharrypotter",
+   "url": "https://x.com/search?q=%23integracionharrypotter",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "encontraron a facundo herrera",
-   "busquedas": "1000+",
-   "nota": "“Cuando se cayó, cambiaron gente a otro barco”: el relato del padre de Facundo sobre la búsqueda en el río Luján",
-   "nota_url": "https://www.clarin.com/videos/cayo-cambiaron-gente-barco-relato-padre-facundo-busqueda-rio-lujan_3_i1UJ9F74Oo.html",
+   "tema": "alvaro montoro",
+   "busquedas": "100+",
+   "nota": "Video Leonardo Ponzio: “A Tagliafico y Medina los tenemos en la órbita”",
+   "nota_url": "https://www.clarin.com/videos/leonardo-ponzio-tagliafico-medina-orbita_3_3daIPZ9sMM.html",
    "medio": "Clarin.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "clima rosario",
-   "busquedas": "100+",
-   "nota": "El SMN anticipa ráfagas de hasta 75 km/h para el miércoles en el sur santafesino",
-   "nota_url": "https://region360.com.ar/2026/12/29/el-smn-anticipa-rafagas-de-hasta-75-km-h-para-el-miercoles-en-el-sur-santafesino/",
-   "medio": "Región 360",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "angel de brito",
+   "tema": "gta 6",
    "busquedas": "200+",
-   "nota": "Su futuro. Ángel de Brito dejó LAM y compartió un mensaje en X alimentó rumores",
-   "nota_url": "https://www.lavoz.com.ar/espectaculos/angel-brito-dejo-lam-compartio-mensaje-x-alimento-rumores_0_QSMHxUBJcp.html",
-   "medio": "La Voz del Interior",
+   "nota": "GTA 6 LIVE: Rockstar Games makes major change to relationship system",
+   "nota_url": "https://www.indy100.com/gaming/gta-6-live-relationship-jason-lucia",
+   "medio": "Indy100",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "trail blazers - nets",
+   "tema": "río negro",
    "busquedas": "200+",
-   "nota": "Nets can’t come back vs the Trail Blazers, lose 132-118",
-   "nota_url": "https://www.netsdaily.com/nets-scores-results/118414/nets-vs-trail-blazers-132-118-julius-randle-mikel-brown-jr",
-   "medio": "NetsDaily",
-   "relevante": false,
+   "nota": "Quién es el diputado libertario al que le bajaron su candidatura a gobernador",
+   "nota_url": "https://noticias.perfil.com/noticias/politica/quien-es-el-diputado-libertario-al-que-le-bajaron-su-candidatura-a-gobernador.phtml",
+   "medio": "Revista Noticias",
+   "relevante": true,
    "temas": []
   },
   {
-   "tema": "nicole neumann y manu urcera",
+   "tema": "policía",
+   "busquedas": "100+",
+   "nota": "Detuvieron a un policía por el crimen del abogado: investigan una deuda de 50 mil dólares",
+   "nota_url": "https://www.pagina12.com.ar/2026/12/29/detuvieron-a-un-policia-por-el-crimen-del-abogado-investigan-una-deuda-de-50-mil-dolares/",
+   "medio": "Página|12",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "subsidio",
    "busquedas": "200+",
-   "nota": "Aseguran que Nicole Neumann y Manu Urcera se separaron y revelaron escandalosos detalles: \"Es un bandido\"",
-   "nota_url": "https://www.a24.com/primiciasya/aseguran-que-nicole-neumann-y-manu-urcera-se-separaron-y-revelaron-escandalosos-detalles-es-un-bandido-n1630615",
-   "medio": "A24.com",
+   "nota": "Tarifas de luz y gas: el Gobierno fijó el esquema de subsidios focalizados para 2027",
+   "nota_url": "https://tn.com.ar/economia/2026/12/29/el-gobierno-establecio-el-esquema-de-subsidios-que-tendran-las-tarifas-de-luz-y-gas-en-2027/",
+   "medio": "TN",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "club atlético newell's old boys",
+   "busquedas": "200+",
+   "nota": "Milton Casco vuelve a Gimnasia luego de 15 años: acuerdo de palabra y el sueño de jugar con su hijo",
+   "nota_url": "https://www.ole.com.ar/gimnasia-y-esgrima/gimnasia-lp-milton-casco-vuelta-regreso-atletico-nacional_0_vrm6nSpSxS.html",
+   "medio": "Olé",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "exo",
-   "busquedas": "100+",
-   "nota": "EXO-CBX to Leave EXO Jan. 8 as SM Contracts End After Three-Year Dispute [Breakthrough]",
-   "nota_url": "https://www.mk.co.kr/en/musics/12246168",
-   "medio": "매일경제",
+   "tema": "allanamiento",
+   "busquedas": "200+",
+   "nota": "Dos aprehendidos tras un allanamiento en barrio La Cortada por robo",
+   "nota_url": "https://www.vialibre.ar/128122-dos-aprehendidos-tras-un-allanamiento-en-barrio-la-cortada-por-robo",
+   "medio": "Via Libre",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "miami heat",
-   "busquedas": "100+",
-   "nota": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
-   "nota_url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets",
-   "medio": "Fox News",
+   "tema": "salario",
+   "busquedas": "200+",
+   "nota": "APMs: nuevos sueldos navideños",
+   "nota_url": "https://www.pharmabiz.net/apms-nuevos-sueldos-navidenos/",
+   "medio": "Pharmabiz.NET",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "kings - 76ers",
-   "busquedas": "500+",
-   "nota": "Sacramento Kings vs. Philadelphia 76ers - 2nd Half Highlights",
-   "nota_url": "https://www.nba.com/watch/video/sacramento-kings-vs-philadelphia-76ers-2nd-half-highlights-2?plsrc=nba&collection=lebron-james",
-   "medio": "NBA.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "cromañon",
-   "busquedas": "500+",
-   "nota": "A 22 años de Cromañón: movilización desde Plaza de Mayo y recital con Fontanet en La Paternal",
-   "nota_url": "https://www.perfil.com/sociedad/a-22-anos-de-cromanon-movilizacion-desde-plaza-de-mayo-y-recital-con-fontanet-en-la-paternal-az0N10W9A8i3",
-   "medio": "Perfil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lakers - rockets",
+   "tema": "mar",
    "busquedas": "2000+",
-   "nota": "Luka Doncic News: Cooks for 40-point double-double",
-   "nota_url": "https://www.rotowire.com/basketball/headlines/luka-doncic-news-cooks-for-40-point-double-double-546211",
-   "medio": "RotoWire",
+   "nota": "Netanyahu denies knowing about any Cuban threat to the US or briefing Trump on issue",
+   "nota_url": "https://www.timesofisrael.com/netanyahu-denies-knowing-about-any-cuban-threat-to-the-us-or-briefing-trump-on-issue/",
+   "medio": "The Times of Israel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "dólar",
+   "busquedas": "1000+",
+   "nota": "🔴 Cotización dólar oficial hoy, EN VIVO: los precios en el Banco Nación y a cuánto se vendió el dólar blue este martes 29 de diciembre",
+   "nota_url": "https://tn.com.ar/economia/2026/12/29/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-martes-29-de-diciembre/",
+   "medio": "TN",
    "relevante": false,
    "temas": []
   }
