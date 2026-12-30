@@ -1,16 +1,10 @@
 {
- "actualizado": "29/12 16:29",
+ "actualizado": "29/12 22:03",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Cuba",
    "url": "https://x.com/search?q=Cuba",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "La Habana",
-   "url": "https://x.com/search?q=La%20Habana",
    "relevante": false,
    "temas": []
   },
@@ -21,15 +15,15 @@
    "temas": []
   },
   {
-   "tema": "Villarruel",
-   "url": "https://x.com/search?q=Villarruel",
-   "relevante": true,
+   "tema": "La Habana",
+   "url": "https://x.com/search?q=La%20Habana",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "Miami",
-   "url": "https://x.com/search?q=Miami",
-   "relevante": false,
+   "tema": "Villarruel",
+   "url": "https://x.com/search?q=Villarruel",
+   "relevante": true,
    "temas": []
   },
   {
@@ -39,8 +33,44 @@
    "temas": []
   },
   {
-   "tema": "Draymond",
-   "url": "https://x.com/search?q=Draymond",
+   "tema": "#integracionharrypotter",
+   "url": "https://x.com/search?q=%23integracionharrypotter",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#potterhead",
+   "url": "https://x.com/search?q=%23potterhead",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "River",
+   "url": "https://x.com/search?q=River",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Miami",
+   "url": "https://x.com/search?q=Miami",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#hptwt",
+   "url": "https://x.com/search?q=%23hptwt",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Munisim",
+   "url": "https://x.com/search?q=Munisim",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Fidel",
+   "url": "https://x.com/search?q=Fidel",
    "relevante": false,
    "temas": []
   },
@@ -51,32 +81,14 @@
    "temas": []
   },
   {
-   "tema": "Castro",
-   "url": "https://x.com/search?q=Castro",
-   "relevante": false,
+   "tema": "Adorni",
+   "url": "https://x.com/search?q=Adorni",
+   "relevante": true,
    "temas": []
   },
   {
-   "tema": "UATRE",
-   "url": "https://x.com/search?q=UATRE",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Bielsa",
-   "url": "https://x.com/search?q=Bielsa",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#HappyBirthdayV",
-   "url": "https://x.com/search?q=%23HappyBirthdayV",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "MuniSim",
-   "url": "https://x.com/search?q=MuniSim",
+   "tema": "IrÃ­a",
+   "url": "https://x.com/search?q=Ir%C3%83%C2%ADa",
    "relevante": false,
    "temas": []
   },
@@ -87,130 +99,118 @@
    "temas": []
   },
   {
-   "tema": "Cypher 4",
-   "url": "https://x.com/search?q=Cypher%204",
+   "tema": "Rulli",
+   "url": "https://x.com/search?q=Rulli",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "lana",
-   "url": "https://x.com/search?q=lana",
+   "tema": "Lito",
+   "url": "https://x.com/search?q=Lito",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "La Toretto",
-   "url": "https://x.com/search?q=La%20Toretto",
+   "tema": "UATRE",
+   "url": "https://x.com/search?q=UATRE",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#BuenMartes",
-   "url": "https://x.com/search?q=%23BuenMartes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "AmÃ©rica Latina",
-   "url": "https://x.com/search?q=Am%C3%83%C2%A9rica%20Latina",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Epstein",
-   "url": "https://x.com/search?q=Epstein",
+   "tema": "CONICET",
+   "url": "https://x.com/search?q=CONICET",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "hull city",
-   "busquedas": "100+",
-   "nota": "Hull City - Leeds derbisini izlemek için 5 süper neden!",
-   "nota_url": "https://www.sporx.com/hull-city-leeds-derbisini-izlemek-icin-5-super-neden-SXHBQ1189148SXQ",
-   "medio": "Sporx.com",
+   "tema": "pronóstico",
+   "busquedas": "500+",
+   "nota": "Alerta meteorológica amarilla por lluvias y tormentas para las próximas horas",
+   "nota_url": "https://diarioelinformante.com.ar/alerta-meteorologica-amarilla-por-lluvias-y-tormentas-para-las-proximas-horas/",
+   "medio": "El Informante",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "calentamiento súbito estratosférico",
-   "busquedas": "100+",
-   "nota": "¿Qué tiempo espera a Castilla-La Mancha los primeros días de 2027?: un fenómeno en el Ártico podría traer frío extremo",
-   "nota_url": "https://www.elespanol.com/eldigitalcastillalamancha/region/20261229/tiempo-espera-castilla-la-mancha-primeros-dias-fenomeno-artico-podria-traer-frio-extremo/1003744509669_0.html",
-   "medio": "El Español",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "complejo cultural atlas",
+   "tema": "diogenes vinicius",
    "busquedas": "200+",
-   "nota": "Triste despedida: a los 76 años, murió Rodolfo Agustín Maggi, ex concejal de Rosario y artífice del Complejo Cultural Atlas",
-   "nota_url": "https://elciudadanoweb.com/triste-despedida-a-los-76-anos-murio-rodolfo-agustin-maggi-ex-concejal-de-rosario-y-artifice-del-complejo-cultural-atlas/",
-   "medio": "El Ciudadano",
+   "nota": "Desaparecimento de Diógenes: goleiro dos Santos brilhou em clássico e virou titular na reta final da temporada",
+   "nota_url": "https://www.terra.com.br/esportes/santos/desaparecimento-de-diogenes-goleiro-dos-santos-brilhou-em-classico-e-virou-titular-na-reta-final-da-temporada,02a856f5abea867975c2910476b85d36duhzcmks.html",
+   "medio": "Terra",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "anthony davis",
-   "busquedas": "200+",
-   "nota": "Suns, Hawks Were Reportedly In Mix For Anthony Davis",
-   "nota_url": "https://dallassportsjournal.com/phoenix-suns-atlanta-hawks-in-mix-anthony-davis-before-golden-state-warriors-agreement/",
-   "medio": "dallassportsjournal.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "bautista kociubinski",
-   "busquedas": "100+",
-   "nota": "Otro equipo grande del continente consultó por Gastón Benedetti",
-   "nota_url": "https://diariohoy.net/el-clasico/otro-equipo-grande-del-continente-consulto-por-gaston-benedetti-291737",
-   "medio": "Diario Hoy En la noticia",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "clima tandil",
-   "busquedas": "200+",
-   "nota": "¿Mesa adentro o afuera? Cómo estará el tiempo en Tandil en Nochebuena y Navidad",
-   "nota_url": "https://www.lu22.com.ar/2026/12/24/mesa-adentro-o-afuera--como-estara-el-tiempo-en-tandil-en-nochebuena-y-navidad",
-   "medio": "LU22 Radio Tandil",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "incendio",
-   "busquedas": "100+",
-   "nota": "La inesperada escena que se vio durante un móvil de Puro Show : fuego y humo en el puerto de Punta del Este",
-   "nota_url": "https://www.eltrecetv.com.ar/videos/puro-show/2026/12/29/la-inesperada-escena-que-se-vio-durante-un-movil-de-puro-show-fuego-y-humo-en-el-puerto-de-punta-del-este/",
-   "medio": "eltrecetv",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "tottenham - brighton",
-   "busquedas": "2000+",
-   "nota": "HERE’S!!*(WAY) TO Watch Brighton vs Tottenham Hotspur livestreams ｌｉｖｅ 𝒮𝓉𝓇𝑒𝒶𝓂𝓈*FREE",
-   "nota_url": "https://steady.page/en/epltvsd/posts/11e03f52-788a-4694-a897-8d9596bbdeb8",
-   "medio": "Steady",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "hull city - leeds",
+   "tema": "la voz del interior",
    "busquedas": "1000+",
-   "nota": "Hull vs Leeds Confirmed Lineups",
-   "nota_url": "https://www.whoscored.com/news/9enchVih20KPaEC4V7h_4A/show/cng112-20261229-hull-vs-leeds-confirmed-lineup-1798568791",
-   "medio": "WhoScored.com",
+   "nota": "EN VIVO l La tormenta llegó con fuertes ráfagas y lluvia a Córdoba en medio del alerta",
+   "nota_url": "https://eldoce.tv/actualidad/2026/12/29/alerta-en-cordoba-la-tormenta-llego-con-fuertes-rafagas-a-la-capital/",
+   "medio": "eldoce",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "wrexham - blackburn rovers",
+   "tema": "clima rio cuarto",
    "busquedas": "100+",
-   "nota": "Wrexham boss Parkinson's winning mindset leaves no time to look back, says Jones",
-   "nota_url": "https://www.leaderlive.co.uk/sport/26850200.no-time-look-back-phil-says-dave-jones/",
-   "medio": "Leader Live",
+   "nota": "Clima en Río Cuarto hoy: cuál es el pronóstico del tiempo para el 29 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/cordoba/rio-cuarto/clima-en-rio-cuarto-hoy-cual-es-el-pronostico-del-tiempo-para-el-29-de-diciembre-de-2026-nid28122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "grizzlies - spurs",
+   "busquedas": "200+",
+   "nota": "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
+   "nota_url": "https://sports.yahoo.com/nba/articles/grizzlies-await-victor-wembanyama-spurs-194512594.html",
+   "medio": "Yahoo Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "todo noticias",
+   "busquedas": "500+",
+   "nota": "“Agarró a mis bebés y me los tiró al piso”: el estremecedor relato de la madre de los mellizos asesinados en Misiones",
+   "nota_url": "https://tn.com.ar/policiales/2026/12/29/agarro-a-mis-bebes-y-me-los-tiro-al-piso-el-estremecedor-relato-de-la-madre-de-los-mellizos-asesinados-en-misiones/",
+   "medio": "TN",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "hornets - magic",
+   "busquedas": "200+",
+   "nota": "Orlando Magic at Charlotte Hornets: Game Preview",
+   "nota_url": "https://orlandomagic.com/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
+   "medio": "NBA.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "clima merlo",
+   "busquedas": "100+",
+   "nota": "Clima en Morón hoy: cuál es el pronóstico del tiempo para el 29 de diciembre de 2026",
+   "nota_url": "https://www.lanacion.com.ar/clima/buenos-aires/moron/clima-en-moron-hoy-cual-es-el-pronostico-del-tiempo-para-el-29-de-diciembre-de-2026-nid28122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pacers - clippers",
+   "busquedas": "200+",
+   "nota": "Pacers Host Clippers After 125-102 Loss to Nuggets",
+   "nota_url": "https://bvmsports.com/2026/12/28/pacers-host-clippers-after-125-102-loss-to-nuggets/",
+   "medio": "BVM Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "eduardo taiano",
+   "busquedas": "100+",
+   "nota": "La PIA apeló ante la Cámara de Casación los sobreseimientos en la causa $LIBRA",
+   "nota_url": "https://www.infobae.com/judiciales/2026/12/29/la-pia-apelo-ante-la-camara-de-casacion-los-sobreseimientos-en-la-causa-libra/",
+   "medio": "Infobae",
    "relevante": false,
    "temas": []
   }
