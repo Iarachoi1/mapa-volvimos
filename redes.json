@@ -1,10 +1,16 @@
 {
- "actualizado": "30/12 19:36",
+ "actualizado": "31/12 00:17",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
    "tema": "Cuba",
    "url": "https://x.com/search?q=Cuba",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#patagoniatwt",
+   "url": "https://x.com/search?q=%23patagoniatwt",
    "relevante": false,
    "temas": []
   },
@@ -21,14 +27,8 @@
    "temas": []
   },
   {
-   "tema": "#patagoniatwt",
-   "url": "https://x.com/search?q=%23patagoniatwt",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#CatalanPayaso",
-   "url": "https://x.com/search?q=%23CatalanPayaso",
+   "tema": "Zamora",
+   "url": "https://x.com/search?q=Zamora",
    "relevante": false,
    "temas": []
   },
@@ -39,38 +39,8 @@
    "temas": []
   },
   {
-   "tema": "Zamora",
-   "url": "https://x.com/search?q=Zamora",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "EEUU",
-   "url": "https://x.com/search?q=EEUU",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Liverpool",
-   "url": "https://x.com/search?q=Liverpool",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "FELIZ CUMPLEAÃOS SOL",
-   "url": "https://x.com/search?q=FELIZ%20CUMPLEA%C3%83%C2%91OS%20SOL",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Facundo Herrera",
-   "url": "https://x.com/search?q=Facundo%20Herrera",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "baekhyun",
-   "url": "https://x.com/search?q=baekhyun",
+   "tema": "#PatioTrasero",
+   "url": "https://x.com/search?q=%23PatioTrasero",
    "relevante": false,
    "temas": []
   },
@@ -81,20 +51,44 @@
    "temas": []
   },
   {
-   "tema": "AmÃ©ricas",
-   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
+   "tema": "#MasterChefCelebrity",
+   "url": "https://x.com/search?q=%23MasterChefCelebrity",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Rashford",
-   "url": "https://x.com/search?q=Rashford",
+   "tema": "Wanda",
+   "url": "https://x.com/search?q=Wanda",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CONICET",
-   "url": "https://x.com/search?q=CONICET",
+   "tema": "EEUU",
+   "url": "https://x.com/search?q=EEUU",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "FELIZ CUMPLEAÃOS SOL",
+   "url": "https://x.com/search?q=FELIZ%20CUMPLEA%C3%83%C2%91OS%20SOL",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Feliz 2027",
+   "url": "https://x.com/search?q=Feliz%202027",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "AÃ±o Nuevo",
+   "url": "https://x.com/search?q=A%C3%83%C2%B1o%20Nuevo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "baekhyun",
+   "url": "https://x.com/search?q=baekhyun",
    "relevante": false,
    "temas": []
   },
@@ -105,82 +99,43 @@
    "temas": []
   },
   {
-   "tema": "Villarruel",
-   "url": "https://x.com/search?q=Villarruel",
-   "relevante": true,
+   "tema": "Espinoza",
+   "url": "https://x.com/search?q=Espinoza",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "#EspinozaGobernador",
-   "url": "https://x.com/search?q=%23EspinozaGobernador",
-   "relevante": true,
+   "tema": "Facundo Herrera",
+   "url": "https://x.com/search?q=Facundo%20Herrera",
+   "relevante": false,
    "temas": []
   },
   {
-   "tema": "Bruno Fernandes",
-   "url": "https://x.com/search?q=Bruno%20Fernandes",
+   "tema": "AmÃ©ricas",
+   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#INTEGRACIONK4OTICA",
+   "url": "https://x.com/search?q=%23INTEGRACIONK4OTICA",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "san lorenzo",
+   "tema": "kevin feige",
    "busquedas": "100+",
-   "nota": "Racing ofreció diez jugadores por dos refuerzos y Guillermo puede borrar nombres",
-   "nota_url": "https://elintransigente.com/2026/12/29/san-lorenzo-racing-ofrecio-diez-jugadores-dos-refuerzos-guillermo-puede-borrar-nombres/",
-   "medio": "El Intransigente",
+   "nota": "Marvel Studios Has a Solution to All Those MCU Plot Holes But It’s Already Too Late",
+   "nota_url": "https://comicbook.com/movies/news/marvel-studios-has-a-solution-to-all-those-mcu-plot-holes-but-its-already-too-late/",
+   "medio": "ComicBook.com",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "alexis mac allister",
-   "busquedas": "200+",
-   "nota": "Fuerte. El campeón del mundo que habló de la selección sin Messi: \"Es triste no tenerlo\"",
-   "nota_url": "https://www.lavoz.com.ar/deportes/campeon-mundo-hablo-seleccion-messi-triste-tenerlo_0_gvH5ovYOZ2.html",
-   "medio": "La Voz del Interior",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "posiciones de premier league",
+   "tema": "valentín yankelevich",
    "busquedas": "100+",
-   "nota": "Los perseguidores del Arsenal se acercaron a la punta: cómo seguirá la Premier League esta semana",
-   "nota_url": "https://www.lmneuquen.com/deportes/los-perseguidores-del-arsenal-se-acercaron-la-punta-como-seguira-la-premier-league-esta-semana-n1266401",
-   "medio": "Lmneuquen.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "pensión no contributiva",
-   "busquedas": "200+",
-   "nota": "De cuánto serán las Pensiones No Contributivas de ANSES en enero 2027",
-   "nota_url": "https://www.infobae.com/economia/2026/12/29/de-cuanto-seran-las-pensiones-no-contributivas-de-anses-en-enero-2027/",
-   "medio": "Infobae",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "gianluigi buffon",
-   "busquedas": "500+",
-   "nota": "Goalkeeping legend Buffon studying to get high-school diploma",
-   "nota_url": "https://www.ansa.it/english/news/sports/2026/12/30/goalkeeping-legend-buffon-studying-to-get-high-school-diploma_55c1b67e-b099-45dd-9fb9-dc53fd5b46d3.html",
-   "medio": "ANSA",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "valeria mazza",
-   "busquedas": "200+",
-   "nota": "Uma Thurman sorprendió sin maquillaje en José Ignacio: el look de la famosa actriz en Punta del Este",
-   "nota_url": "https://www.ciudad.com.ar/espectaculos/2026/12/28/uma-thurman-sorprendio-sin-maquillaje-en-jose-ignacio-el-look-de-la-famosa-actriz-en-punta-del-este/",
-   "medio": "Ciudad Magazine",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "financiación",
-   "busquedas": "500+",
    "nota": "",
    "nota_url": "",
    "medio": "",
@@ -188,29 +143,74 @@
    "temas": []
   },
   {
-   "tema": "antonela roccuzzo",
+   "tema": "warriors - rockets",
    "busquedas": "500+",
-   "nota": "De Antonela Roccuzzo a Juliana Awada: cómo llevar pantalones blancos este verano",
-   "nota_url": "https://marieclaire.perfil.com/noticias/moda/de-antonela-roccuzzo-a-juliana-awada-como-llevar-pantalones-blancos-este-verano.phtml",
-   "medio": "Perfil",
+   "nota": "Preview: Warriors host Rockets on day one without Draymond",
+   "nota_url": "https://sports.yahoo.com/nba/articles/preview-warriors-host-rockets-day-205518460.html",
+   "medio": "Yahoo Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "premier league hoy",
+   "tema": "jazz - knicks",
    "busquedas": "200+",
-   "nota": "El elogio de Maresca a Rulli por su debut con valla invicta en la Premier League: \"Confiamos en él...\" :: Olé - ole.com.ar",
-   "nota_url": "https://www.ole.com.ar/futbol-internacional/maresca-elogios-rulli-debut-valla-invicta_0_70uclFDfga.html",
-   "medio": "Olé",
+   "nota": "I traced all 17 of Keyonte George’s assists against the Knicks",
+   "nota_url": "https://sports.yahoo.com/nba/articles/traced-17-keyonte-george-assists-142100202.html",
+   "medio": "Yahoo Sports",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "gualeguaychú",
+   "tema": "suns - 76ers",
+   "busquedas": "500+",
+   "nota": "3 Best Bets For Suns-Sixers",
+   "nota_url": "https://www.si.com/nba/suns/onsi/3-best-bets-phoenix-suns-philadelphia-76ers",
+   "medio": "Sports Illustrated",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "maru botana",
+   "busquedas": "200+",
+   "nota": "De Dafne Cejas y Evangelina Bomparola a Eduardo Costantini y Benicio Gravier: las mejores fotos del exclusivo...",
+   "nota_url": "https://caras.perfil.com/noticias/celebridades/dafne-cejas-evangelina-bomparola-eduardo-costantini-benicio-gravier-mejores-fotos-exclusivo-evento-la-huella.phtml",
+   "medio": "Caras",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "lotería de santa fe",
+   "busquedas": "2000+",
+   "nota": "Dos correntinos ganaron más de $7 millones cada uno en el Quini 6",
+   "nota_url": "https://www.diarioepoca.com/1398642-dos-correntinos-ganaron-mas-de-7-millones-cada-uno-en-el-quini-6",
+   "medio": "Diario Época Corrientes",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "loteria de cordoba",
    "busquedas": "100+",
-   "nota": "El camino a Ñandubaysal permanece transitable y hay asistencia municipal en la zona",
-   "nota_url": "https://maximaonline.com.ar/guale/el-camino-a-niandubaysal-permanece-transitable-y-hay-asistencia-municipal-en-la-zona.htm",
-   "medio": "Máxima Online",
+   "nota": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, martes 29 de diciembre",
+   "nota_url": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-martes-29-diciembre_0_4i72AQlLwj.html",
+   "medio": "Clarin.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "mls",
+   "busquedas": "100+",
+   "nota": "Galaxy face roster uncertainty as general manager’s contract nears expiration",
+   "nota_url": "https://www.latimes.com/sports/soccer/galaxy/story/2026-12-28/galaxy-face-roster-uncertainty-as-gms-contract-nears-expiration",
+   "medio": "Los Angeles Times",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "río paraguay",
+   "busquedas": "200+",
+   "nota": "Video. Paraguay River hits record levels, forcing evacuations",
+   "nota_url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
+   "medio": "Euronews.com",
    "relevante": false,
    "temas": []
   }
