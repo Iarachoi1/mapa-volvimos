@@ -1,7 +1,13 @@
 {
- "actualizado": "31/12 00:17",
+ "actualizado": "31/12 08:48",
  "fuentes_con_error": [],
  "tendencias_x": [
+  {
+   "tema": "#BuenJueves",
+   "url": "https://x.com/search?q=%23BuenJueves",
+   "relevante": false,
+   "temas": []
+  },
   {
    "tema": "Cuba",
    "url": "https://x.com/search?q=Cuba",
@@ -15,14 +21,14 @@
    "temas": []
   },
   {
-   "tema": "Trump",
-   "url": "https://x.com/search?q=Trump",
+   "tema": "Retegui",
+   "url": "https://x.com/search?q=Retegui",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Retegui",
-   "url": "https://x.com/search?q=Retegui",
+   "tema": "Trump",
+   "url": "https://x.com/search?q=Trump",
    "relevante": false,
    "temas": []
   },
@@ -33,14 +39,26 @@
    "temas": []
   },
   {
+   "tema": "Feliz 2027",
+   "url": "https://x.com/search?q=Feliz%202027",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Mauro",
+   "url": "https://x.com/search?q=Mauro",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "CÃ³rdoba",
    "url": "https://x.com/search?q=C%C3%83%C2%B3rdoba",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#PatioTrasero",
-   "url": "https://x.com/search?q=%23PatioTrasero",
+   "tema": "Migueles",
+   "url": "https://x.com/search?q=Migueles",
    "relevante": false,
    "temas": []
   },
@@ -51,14 +69,8 @@
    "temas": []
   },
   {
-   "tema": "#MasterChefCelebrity",
-   "url": "https://x.com/search?q=%23MasterChefCelebrity",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Wanda",
-   "url": "https://x.com/search?q=Wanda",
+   "tema": "Tu Lectura Completa",
+   "url": "https://x.com/search?q=Tu%20Lectura%20Completa",
    "relevante": false,
    "temas": []
   },
@@ -69,20 +81,8 @@
    "temas": []
   },
   {
-   "tema": "FELIZ CUMPLEAÃOS SOL",
-   "url": "https://x.com/search?q=FELIZ%20CUMPLEA%C3%83%C2%91OS%20SOL",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Feliz 2027",
-   "url": "https://x.com/search?q=Feliz%202027",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "AÃ±o Nuevo",
-   "url": "https://x.com/search?q=A%C3%83%C2%B1o%20Nuevo",
+   "tema": "Wanda",
+   "url": "https://x.com/search?q=Wanda",
    "relevante": false,
    "temas": []
   },
@@ -93,8 +93,26 @@
    "temas": []
   },
   {
+   "tema": "#catalanpayaso",
+   "url": "https://x.com/search?q=%23catalanpayaso",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Estados Unidos",
+   "url": "https://x.com/search?q=Estados%20Unidos",
+   "relevante": false,
+   "temas": []
+  },
+  {
    "tema": "#StayWithSeungmin",
    "url": "https://x.com/search?q=%23StayWithSeungmin",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Medina",
+   "url": "https://x.com/search?q=Medina",
    "relevante": false,
    "temas": []
   },
@@ -103,39 +121,57 @@
    "url": "https://x.com/search?q=Espinoza",
    "relevante": false,
    "temas": []
-  },
-  {
-   "tema": "Facundo Herrera",
-   "url": "https://x.com/search?q=Facundo%20Herrera",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "AmÃ©ricas",
-   "url": "https://x.com/search?q=Am%C3%83%C2%A9ricas",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#INTEGRACIONK4OTICA",
-   "url": "https://x.com/search?q=%23INTEGRACIONK4OTICA",
-   "relevante": false,
-   "temas": []
   }
  ],
  "google": [
   {
-   "tema": "kevin feige",
-   "busquedas": "100+",
-   "nota": "Marvel Studios Has a Solution to All Those MCU Plot Holes But It’s Already Too Late",
-   "nota_url": "https://comicbook.com/movies/news/marvel-studios-has-a-solution-to-all-those-mcu-plot-holes-but-its-already-too-late/",
-   "medio": "ComicBook.com",
+   "tema": "peter walker actor",
+   "busquedas": "500+",
+   "nota": "Peter Walker Dead at 99: Did the Marlboro Man Smoke?",
+   "nota_url": "https://www.mensjournal.com/news/peter-walker-dead-at-99-did-the-marlboro-man-smoke",
+   "medio": "Men's Journal",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "valentín yankelevich",
+   "tema": "loto plus",
+   "busquedas": "500+",
+   "nota": "Loto Plus, sorteo hoy miércoles 23 de diciembre",
+   "nota_url": "https://entreriosya.com.ar/loto-plus-sorteo-hoy-miercoles-23-de-diciembre/",
+   "medio": "entreriosya",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "vélez",
+   "busquedas": "1000+",
+   "nota": "Confirmaron días y horarios de los 3 amistosos de pretemporada del Talleres de Kudelka en Uruguay",
+   "nota_url": "https://eldoce.tv/deportes/2026/12/29/confirmaron-dias-y-horarios-de-los-3-amistosos-de-pretemporada-del-talleres-de-kudelka-en-uruguay/",
+   "medio": "eldoce",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "unión tranviarios automotor",
    "busquedas": "100+",
+   "nota": "Colectivos en Capital: choferes en alerta a la espera del pago de aguinaldos",
+   "nota_url": "https://www.radiosudamericana.com/m/sociedad/354299-Colectivos-en-Capital--choferes-en-alerta-a-la-espera-del-pago-de-aguinaldos.htm",
+   "medio": "Radio Sudamericana",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "icardi",
+   "busquedas": "500+",
+   "nota": "He is returning! Icardi is coming to play with the Süper Lig's settings.",
+   "nota_url": "https://en.haberler.com/he-is-returning-icardi-is-coming-to-play-with-the-2367926/",
+   "medio": "Haberler.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "crecida del río de la plata",
+   "busquedas": "200+",
    "nota": "",
    "nota_url": "",
    "medio": "",
@@ -143,74 +179,38 @@
    "temas": []
   },
   {
-   "tema": "warriors - rockets",
-   "busquedas": "500+",
-   "nota": "Preview: Warriors host Rockets on day one without Draymond",
-   "nota_url": "https://sports.yahoo.com/nba/articles/preview-warriors-host-rockets-day-205518460.html",
-   "medio": "Yahoo Sports",
+   "tema": "ruleta",
+   "busquedas": "100+",
+   "nota": "Ruleta rusa, golpes y abuso sexual: el calvario de un hombre que estuvo secuestrado dos días",
+   "nota_url": "https://www.lacapitalmdp.com/ruleta-rusa-golpes-y-abuso-sexual-el-calvario-de-un-hombre-que-estuvo-secuestrado/",
+   "medio": "Diario La Capital de Mar del Plata",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "jazz - knicks",
-   "busquedas": "200+",
-   "nota": "I traced all 17 of Keyonte George’s assists against the Knicks",
-   "nota_url": "https://sports.yahoo.com/nba/articles/traced-17-keyonte-george-assists-142100202.html",
-   "medio": "Yahoo Sports",
+   "tema": "warriors",
+   "busquedas": "100+",
+   "nota": "Bogdan Bogdanović scores 11 in Houston's NBA defeat",
+   "nota_url": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
+   "medio": "KarloBag.eu",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "suns - 76ers",
-   "busquedas": "500+",
-   "nota": "3 Best Bets For Suns-Sixers",
-   "nota_url": "https://www.si.com/nba/suns/onsi/3-best-bets-phoenix-suns-philadelphia-76ers",
-   "medio": "Sports Illustrated",
+   "tema": "new year's eve",
+   "busquedas": "1000+",
+   "nota": "Historical landmarks to light up Thailand’s New Year celebrations",
+   "nota_url": "https://www.bangkokpost.com/thailand/general/3379058/historical-landmarks-to-light-up-thailands-new-year-celebrations",
+   "medio": "Bangkok Post",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "maru botana",
-   "busquedas": "200+",
-   "nota": "De Dafne Cejas y Evangelina Bomparola a Eduardo Costantini y Benicio Gravier: las mejores fotos del exclusivo...",
-   "nota_url": "https://caras.perfil.com/noticias/celebridades/dafne-cejas-evangelina-bomparola-eduardo-costantini-benicio-gravier-mejores-fotos-exclusivo-evento-la-huella.phtml",
-   "medio": "Caras",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "lotería de santa fe",
+   "tema": "quini 6 sorteo 3439",
    "busquedas": "2000+",
-   "nota": "Dos correntinos ganaron más de $7 millones cada uno en el Quini 6",
-   "nota_url": "https://www.diarioepoca.com/1398642-dos-correntinos-ganaron-mas-de-7-millones-cada-uno-en-el-quini-6",
-   "medio": "Diario Época Corrientes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "loteria de cordoba",
-   "busquedas": "100+",
-   "nota": "Quiniela de Córdoba: resultado del sorteo de la Matutina de hoy, martes 29 de diciembre",
-   "nota_url": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-matutina-hoy-martes-29-diciembre_0_4i72AQlLwj.html",
-   "medio": "Clarin.com",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "mls",
-   "busquedas": "100+",
-   "nota": "Galaxy face roster uncertainty as general manager’s contract nears expiration",
-   "nota_url": "https://www.latimes.com/sports/soccer/galaxy/story/2026-12-28/galaxy-face-roster-uncertainty-as-gms-contract-nears-expiration",
-   "medio": "Los Angeles Times",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "río paraguay",
-   "busquedas": "200+",
-   "nota": "Video. Paraguay River hits record levels, forcing evacuations",
-   "nota_url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
-   "medio": "Euronews.com",
+   "nota": "QUINI 6 de HOY: sorteo, controlar cartón y los resultados del domingo 27 de diciembre",
+   "nota_url": "https://www.tycsports.com/interes-general/quini-6-de-hoy-sorteo-controlar-carton-y-los-resultados-del-domingo-27-de-diciembre-id776442.html",
+   "medio": "TyC Sports",
    "relevante": false,
    "temas": []
   }
