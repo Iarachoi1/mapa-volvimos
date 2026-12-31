@@ -1,43 +1,7 @@
 {
- "actualizado": "31/12 08:48",
+ "actualizado": "31/12 16:20",
  "fuentes_con_error": [],
  "tendencias_x": [
-  {
-   "tema": "#BuenJueves",
-   "url": "https://x.com/search?q=%23BuenJueves",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Cuba",
-   "url": "https://x.com/search?q=Cuba",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#patagoniatwt",
-   "url": "https://x.com/search?q=%23patagoniatwt",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Retegui",
-   "url": "https://x.com/search?q=Retegui",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Trump",
-   "url": "https://x.com/search?q=Trump",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Zamora",
-   "url": "https://x.com/search?q=Zamora",
-   "relevante": false,
-   "temas": []
-  },
   {
    "tema": "Feliz 2027",
    "url": "https://x.com/search?q=Feliz%202027",
@@ -45,132 +9,195 @@
    "temas": []
   },
   {
-   "tema": "Mauro",
-   "url": "https://x.com/search?q=Mauro",
+   "tema": "Happy New Year",
+   "url": "https://x.com/search?q=Happy%20New%20Year",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CÃ³rdoba",
-   "url": "https://x.com/search?q=C%C3%83%C2%B3rdoba",
+   "tema": "Feliz AÃ±o Nuevo",
+   "url": "https://x.com/search?q=Feliz%20A%C3%83%C2%B1o%20Nuevo",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Migueles",
-   "url": "https://x.com/search?q=Migueles",
+   "tema": "Brandoni",
+   "url": "https://x.com/search?q=Brandoni",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "CromaÃ±Ã³n",
-   "url": "https://x.com/search?q=Croma%C3%83%C2%B1%C3%83%C2%B3n",
+   "tema": "Gonzalo RÃ­os",
+   "url": "https://x.com/search?q=Gonzalo%20R%C3%83%C2%ADos",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Tu Lectura Completa",
-   "url": "https://x.com/search?q=Tu%20Lectura%20Completa",
+   "tema": "Gracias 2026",
+   "url": "https://x.com/search?q=Gracias%202026",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "EEUU",
-   "url": "https://x.com/search?q=EEUU",
+   "tema": "Rey de AmÃ©rica",
+   "url": "https://x.com/search?q=Rey%20de%20Am%C3%83%C2%A9rica",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Wanda",
-   "url": "https://x.com/search?q=Wanda",
+   "tema": "Buen 2027",
+   "url": "https://x.com/search?q=Buen%202027",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Landriscina",
+   "url": "https://x.com/search?q=Landriscina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "baekhyun",
-   "url": "https://x.com/search?q=baekhyun",
+   "tema": "Australia",
+   "url": "https://x.com/search?q=Australia",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#catalanpayaso",
-   "url": "https://x.com/search?q=%23catalanpayaso",
+   "tema": "sohee",
+   "url": "https://x.com/search?q=sohee",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Estados Unidos",
-   "url": "https://x.com/search?q=Estados%20Unidos",
+   "tema": "Grido",
+   "url": "https://x.com/search?q=Grido",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "#StayWithSeungmin",
-   "url": "https://x.com/search?q=%23StayWithSeungmin",
+   "tema": "anton",
+   "url": "https://x.com/search?q=anton",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Medina",
-   "url": "https://x.com/search?q=Medina",
+   "tema": "Leandro Paredes",
+   "url": "https://x.com/search?q=Leandro%20Paredes",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Espinoza",
-   "url": "https://x.com/search?q=Espinoza",
+   "tema": "Chau 2026",
+   "url": "https://x.com/search?q=Chau%202026",
    "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Coroniti",
+   "url": "https://x.com/search?q=Coroniti",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#Intrusos",
+   "url": "https://x.com/search?q=%23Intrusos",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "#mideseoentn",
+   "url": "https://x.com/search?q=%23mideseoentn",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "STEP OUT 2027",
+   "url": "https://x.com/search?q=STEP%20OUT%202027",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "Happy 2027",
+   "url": "https://x.com/search?q=Happy%202027",
+   "relevante": true,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "peter walker actor",
+   "tema": "javier milei",
    "busquedas": "500+",
-   "nota": "Peter Walker Dead at 99: Did the Marlboro Man Smoke?",
-   "nota_url": "https://www.mensjournal.com/news/peter-walker-dead-at-99-did-the-marlboro-man-smoke",
-   "medio": "Men's Journal",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "loto plus",
-   "busquedas": "500+",
-   "nota": "Loto Plus, sorteo hoy miércoles 23 de diciembre",
-   "nota_url": "https://entreriosya.com.ar/loto-plus-sorteo-hoy-miercoles-23-de-diciembre/",
-   "medio": "entreriosya",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "vélez",
-   "busquedas": "1000+",
-   "nota": "Confirmaron días y horarios de los 3 amistosos de pretemporada del Talleres de Kudelka en Uruguay",
-   "nota_url": "https://eldoce.tv/deportes/2026/12/29/confirmaron-dias-y-horarios-de-los-3-amistosos-de-pretemporada-del-talleres-de-kudelka-en-uruguay/",
-   "medio": "eldoce",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "unión tranviarios automotor",
-   "busquedas": "100+",
-   "nota": "Colectivos en Capital: choferes en alerta a la espera del pago de aguinaldos",
-   "nota_url": "https://www.radiosudamericana.com/m/sociedad/354299-Colectivos-en-Capital--choferes-en-alerta-a-la-espera-del-pago-de-aguinaldos.htm",
-   "medio": "Radio Sudamericana",
+   "nota": "Knesset speaker, Argentinian ambassador discuss strengthening bilateral ties",
+   "nota_url": "https://www.jns.org/news/israel-news/knesset-speaker-argentinian-ambassador-discuss-strengthening-bilateral-ties",
+   "medio": "JNS",
    "relevante": true,
    "temas": []
   },
   {
-   "tema": "icardi",
+   "tema": "decreto",
+   "busquedas": "200+",
+   "nota": "Extienden la vigencia del programa Puente al Empleo en 2027",
+   "nota_url": "https://www.primeraedicion.com.ar/nota/101172912/extienden-vigencia-del-programa-puente-al-empleo-2027/",
+   "medio": "Primera Edición",
+   "relevante": true,
+   "temas": []
+  },
+  {
+   "tema": "giuliano simeone",
    "busquedas": "500+",
-   "nota": "He is returning! Icardi is coming to play with the Süper Lig's settings.",
-   "nota_url": "https://en.haberler.com/he-is-returning-icardi-is-coming-to-play-with-the-2367926/",
-   "medio": "Haberler.com",
+   "nota": "El descanso del General: Otamendi disfruta de sus vacaciones en la playa",
+   "nota_url": "https://www.noticiasdebariloche.com.ar/el-descanso-del-general-otamendi-disfruta-de-sus-vacaciones-en-la-playa/",
+   "medio": "Noticias de Bariloche",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "crecida del río de la plata",
+   "tema": "andrea bocelli",
+   "busquedas": "200+",
+   "nota": "Andrea Bocelli Sued After Guests Staying at His Tuscany Villa Claim They Were Robbed of Over $500,000 in Jewelry, Cash and Luxury Goods",
+   "nota_url": "https://people.com/andrea-bocelli-italian-villa-guests-sue-singer-for-500000-over-alleged-burglary-12432707",
+   "medio": "People.com",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "al ittihad",
+   "busquedas": "200+",
+   "nota": "Al Ittihad coach: “En-Nesyri is a role model for the rest of the players and has a major role inside the team”",
+   "nota_url": "https://www.elbotola.com/en/article/2026-12-31-11-15-706.html",
+   "medio": "Elbotola",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "hornets - spurs",
+   "busquedas": "2000+",
+   "nota": "Stephon Castle Reveals Secret to Spurs' Winning Streak",
+   "nota_url": "https://sports.yahoo.com/nba/articles/stephon-castle-reveals-secret-spurs-135020307.html",
+   "medio": "Yahoo Sports",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "al ittihad - al taawon",
+   "busquedas": "500+",
+   "nota": "Al Taawoun Lose El Bahraoui for Al Ittihad Clash",
+   "nota_url": "https://cwibc.co.id/en/al-taawoun-el-bahraoui-absence",
+   "medio": "cwibc.co.id",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "epic",
+   "busquedas": "100+",
+   "nota": "Payday 3 Is Free on the Epic Games Store as the Final Holiday 2026 Giveaway",
+   "nota_url": "https://twistedvoxel.com/payday-3-free-epic-games-store/",
+   "medio": "TwistedVoxel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "aerolínea",
    "busquedas": "200+",
    "nota": "",
    "nota_url": "",
@@ -179,39 +206,12 @@
    "temas": []
   },
   {
-   "tema": "ruleta",
-   "busquedas": "100+",
-   "nota": "Ruleta rusa, golpes y abuso sexual: el calvario de un hombre que estuvo secuestrado dos días",
-   "nota_url": "https://www.lacapitalmdp.com/ruleta-rusa-golpes-y-abuso-sexual-el-calvario-de-un-hombre-que-estuvo-secuestrado/",
-   "medio": "Diario La Capital de Mar del Plata",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "warriors",
-   "busquedas": "100+",
-   "nota": "Bogdan Bogdanović scores 11 in Houston's NBA defeat",
-   "nota_url": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
-   "medio": "KarloBag.eu",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "new year's eve",
-   "busquedas": "1000+",
-   "nota": "Historical landmarks to light up Thailand’s New Year celebrations",
-   "nota_url": "https://www.bangkokpost.com/thailand/general/3379058/historical-landmarks-to-light-up-thailands-new-year-celebrations",
-   "medio": "Bangkok Post",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "quini 6 sorteo 3439",
+   "tema": "manuel adorni",
    "busquedas": "2000+",
-   "nota": "QUINI 6 de HOY: sorteo, controlar cartón y los resultados del domingo 27 de diciembre",
-   "nota_url": "https://www.tycsports.com/interes-general/quini-6-de-hoy-sorteo-controlar-carton-y-los-resultados-del-domingo-27-de-diciembre-id776442.html",
-   "medio": "TyC Sports",
-   "relevante": false,
+   "nota": "La Justicia inhibió los bienes de Manuel Adorni y su esposa y les prohibió salir del país",
+   "nota_url": "https://www.eldiarioar.com/politica/justicia-inhibio-bienes-manuel-adorni-esposa-les-prohibio-salir-pais_1_13765351.html",
+   "medio": "elDiarioAR.com",
+   "relevante": true,
    "temas": []
   }
  ],
