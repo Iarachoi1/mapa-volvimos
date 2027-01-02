@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01 20:04",
+ "actualizado": "02/01 01:19",
  "fuentes_con_error": [],
  "tendencias_x": [
   {
@@ -9,20 +9,68 @@
    "temas": []
   },
   {
-   "tema": "Leeds",
-   "url": "https://x.com/search?q=Leeds",
+   "tema": "IrÃ¡n",
+   "url": "https://x.com/search?q=Ir%C3%83%C2%A1n",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Everton",
-   "url": "https://x.com/search?q=Everton",
+   "tema": "AMIA",
+   "url": "https://x.com/search?q=AMIA",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Gracias 2026",
-   "url": "https://x.com/search?q=Gracias%202026",
+   "tema": "Tel Aviv",
+   "url": "https://x.com/search?q=Tel%20Aviv",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "MOAB",
+   "url": "https://x.com/search?q=MOAB",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Medio Oriente",
+   "url": "https://x.com/search?q=Medio%20Oriente",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Russo",
+   "url": "https://x.com/search?q=Russo",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Guardia Revolucionaria",
+   "url": "https://x.com/search?q=Guardia%20Revolucionaria",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Ahmad Vahidi",
+   "url": "https://x.com/search?q=Ahmad%20Vahidi",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "TeherÃ¡n",
+   "url": "https://x.com/search?q=Teher%C3%83%C2%A1n",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Manzano",
+   "url": "https://x.com/search?q=Manzano",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "Mashhad",
+   "url": "https://x.com/search?q=Mashhad",
    "relevante": false,
    "temas": []
   },
@@ -39,20 +87,20 @@
    "temas": []
   },
   {
-   "tema": "Rigamonti",
-   "url": "https://x.com/search?q=Rigamonti",
+   "tema": "Netanyahu",
+   "url": "https://x.com/search?q=Netanyahu",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Ledesma",
-   "url": "https://x.com/search?q=Ledesma",
+   "tema": "Gracias 2026",
+   "url": "https://x.com/search?q=Gracias%202026",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Icardi",
-   "url": "https://x.com/search?q=Icardi",
+   "tema": "Saeed Jalili",
+   "url": "https://x.com/search?q=Saeed%20Jalili",
    "relevante": false,
    "temas": []
   },
@@ -63,154 +111,106 @@
    "temas": []
   },
   {
-   "tema": "Grido",
-   "url": "https://x.com/search?q=Grido",
+   "tema": "#Pasapalabra",
+   "url": "https://x.com/search?q=%23Pasapalabra",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "Mar del Plata",
-   "url": "https://x.com/search?q=Mar%20del%20Plata",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Manzano",
-   "url": "https://x.com/search?q=Manzano",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "#BuenViernes",
-   "url": "https://x.com/search?q=%23BuenViernes",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Yutiel",
-   "url": "https://x.com/search?q=Yutiel",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Saralegui",
-   "url": "https://x.com/search?q=Saralegui",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Playa Grande",
-   "url": "https://x.com/search?q=Playa%20Grande",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Brandoni",
-   "url": "https://x.com/search?q=Brandoni",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Dana",
-   "url": "https://x.com/search?q=Dana",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "Mide 1,60",
-   "url": "https://x.com/search?q=Mide%201%2C60",
+   "tema": "GBU-43",
+   "url": "https://x.com/search?q=GBU-43",
    "relevante": false,
    "temas": []
   }
  ],
  "google": [
   {
-   "tema": "iran",
-   "busquedas": "100+",
-   "nota": "Trump expected to meet with senior officials to discuss next steps as he says Iran is ‘misbehaving’",
-   "nota_url": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
-   "medio": "CNN",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "estados unidos",
-   "busquedas": "100+",
-   "nota": "Security Alert: U.S. Embassy Havana, Cuba, December 30, 2026",
-   "nota_url": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/",
-   "medio": "U.S. Embassy in Cuba (.gov)",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "trabajo",
+   "tema": "jazz - celtics",
    "busquedas": "500+",
-   "nota": "La IA cambió el empleo en Argentina: cuáles son los puestos y habilidades que buscan las empresas",
-   "nota_url": "https://www.cronista.com/infotechnology/actualidad/la-ia-cambio-el-empleo-en-argentina-cuales-son-los-puestos-y-habilidades-que-buscan-las-empresas/",
-   "medio": "El Cronista",
-   "relevante": false,
+   "nota": "Best bets today for all sports: New Year's Day picks include Celtics vs. Jazz NBA play [1/1/2027]",
+   "nota_url": "https://www.dimers.com/news/best-bets-01-01-2027-ac",
+   "medio": "Dimers",
+   "relevante": true,
    "temas": []
   },
   {
-   "tema": "copa libertadores 2027",
+   "tema": "eeuu ataque iran",
    "busquedas": "200+",
-   "nota": "Copa Libertadores 2027: cuándo empieza y qué equipos argentinos la jugarán",
-   "nota_url": "https://es-us.noticias.yahoo.com/deportes/copa-libertadores-2027-cu%C3%A1ndo-empieza-185855089.html",
-   "medio": "Yahoo",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "todo noticias",
-   "busquedas": "1000+",
-   "nota": "La Justicia ordenó la inhibición de bienes de Manuel Adorni y le prohibió salir del país",
-   "nota_url": "https://www.clarin.com/politica/justicia-ordeno-inhibicion-bienes-manuel-adorni-prohibio-salir-pais_0_9XEF2LmXac.html",
+   "nota": "El antes y el después del ataque estadounidense en Cuba: así quedaron las instalaciones militares bombardeadas",
+   "nota_url": "https://www.clarin.com/mundo/despues-ataque-estadounidense-cuba-quedaron-instalaciones-militares-bombardeadas_0_iXgxUybXsx.html",
    "medio": "Clarin.com",
-   "relevante": true,
-   "temas": []
-  },
-  {
-   "tema": "mamá de tini",
-   "busquedas": "1000+",
-   "nota": "Yanina Latorre reveló la actitud de la madre de Tini Stoessel tras el casamiento: \"Se la pasa insultando gente...",
-   "nota_url": "https://exitoina.perfil.com/noticias/escandalo/yanina-latorre-actitud-madre-tini-stoessel-tras-casamiento-se-la-pasa-insultando-gente.phtml",
-   "medio": "Exitoina",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "antónio damásio",
-   "busquedas": "100+",
-   "nota": "",
-   "nota_url": "",
-   "medio": "",
-   "relevante": false,
-   "temas": []
-  },
-  {
-   "tema": "wizards - spurs",
+   "tema": "rincón de los sauces",
    "busquedas": "2000+",
-   "nota": "Spurs Face Wizards as Washington Adjusts After Davis Trade",
-   "nota_url": "https://bsinews.id/en/spurs-face-wizards-davis-trade",
-   "medio": "bsinews.id",
+   "nota": "Zoonosis de Trelew advirtió por la cantidad de perros perdidos durante Navidad y pidió reforzar los cuidados",
+   "nota_url": "https://radiochubut.com/perros-perdidos/",
+   "medio": "LU20 - Radio Chubut",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "montoro",
+   "tema": "rockets - mavericks",
    "busquedas": "500+",
-   "nota": "Ponzio quiere a una joya que mira el Napoli y Di Carlo propuso pagarla recién en 2028",
-   "nota_url": "https://elintransigente.com/2026/12/29/river-ponzio-quiere-joya-mira-napoli-di-carlo-propuso-pagarla-recien-2028/",
-   "medio": "El Intransigente",
+   "nota": "Polymarket Promo Code WCPVIP: Get $25 Bonus for Mavericks vs. Rockets (Jan. 1)",
+   "nota_url": "https://washingtoncitypaper.com/article/801262/polymarket-promo-code-wcpvip-25-bonus-mavericks-vs-rockets-january-1-2027/",
+   "medio": "Washington City Paper",
    "relevante": false,
    "temas": []
   },
   {
-   "tema": "rodrigo rey",
+   "tema": "aeropuerto internacional de fort lauderdale-hollywood",
+   "busquedas": "200+",
+   "nota": "Video shows JetBlue plane's crash-landing at Fort Lauderdale-Hollywood International Airport",
+   "nota_url": "https://www.nbcmiami.com/news/local/video-jetblue-plane-crash-land-fort-lauderdale-airport/3906440/",
+   "medio": "NBC 6 South Florida",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "artemis ii",
+   "busquedas": "200+",
+   "nota": "Space Florida marks 20 years with $7.4B aerospace project pipeline",
+   "nota_url": "https://www.wesh.com/article/space-florida-20-years-aerospace-pipeline/74811500",
+   "medio": "WESH",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "artemis 2",
+   "busquedas": "500+",
+   "nota": "“Una vista majestuosa”: la emoción de Reid Wiseman al observar la Tierra desde el espacio",
+   "nota_url": "https://www.lanacion.com.ar/el-mundo/una-vista-majestuosa-la-emocion-de-reid-wiseman-al-observar-la-tierra-desde-el-espacio-nid23122026/",
+   "medio": "La Nación",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "pistons - magic",
+   "busquedas": "200+",
+   "nota": "Beede’s Breakdown: Magic run out of gas, can’t overcome deficit at Detroit",
+   "nota_url": "https://www.orlandosentinel.com/2027/01/01/orlando-magic-detroit-pistons-desmond-bane-jalen-suggs-wendell-carter-nba-game-recap-little-caesars-arena-sean-sweeney/",
+   "medio": "Orlando Sentinel",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "playstation",
+   "busquedas": "100+",
+   "nota": "PS4, PS5 Exclusive Action Game Shutting Down After 9 Years",
+   "nota_url": "https://www.playstationlifestyle.net/2026/12/29/ps5-action-game-mobile-suit-gundam-bo2-shutting-down",
+   "medio": "PlayStation LifeStyle",
+   "relevante": false,
+   "temas": []
+  },
+  {
+   "tema": "bucks - 76ers",
    "busquedas": "1000+",
-   "nota": "Se fue Rey y suena Icardi en Independiente: así Nakis rompió el silencio en TyC",
-   "nota_url": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
-   "medio": "TyC Sports",
+   "nota": "Observations after Sixers wrap up 4-1 road trip with star-led win over Bucks",
+   "nota_url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-bucks-analysis-tyrese-maxey-jaylen-brown/4520183/",
+   "medio": "NBC10 Philadelphia",
    "relevante": false,
    "temas": []
   }
